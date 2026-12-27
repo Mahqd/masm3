@@ -1,0 +1,1534 @@
+[
+ {
+  "id": "334-ab",
+  "t": "AB",
+  "m": "abortion",
+  "a": "إجهاض",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "da23614e0246",
+  "aliases": [],
+  "full": [
+   "abortion"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-aids",
+  "t": "AIDS",
+  "m": "acquired immunodeficiency syndrome",
+  "a": "متلازمة نقص المناعة المكتسب",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "3c649185ca41",
+  "aliases": [],
+  "full": [
+   "acquired immunodeficiency syndrome"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-asd",
+  "t": "ASD",
+  "m": "atrial septal defect",
+  "a": "عيب الحاجز الأذيني",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "f10e2821bbbe",
+  "aliases": [],
+  "full": [
+   "atrial septal defect"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-bmt",
+  "t": "BMT",
+  "m": "bone marrow transplant",
+  "a": "زرع نخاع العظم",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "732595c8b64e",
+  "aliases": [],
+  "full": [
+   "bone marrow transplant"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-bp",
+  "t": "BP",
+  "m": "blood pressure",
+  "a": "ضغط الدم",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "0691a664b24b",
+  "aliases": [
+   "B/P"
+  ],
+  "full": [
+   "blood pressure"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-bse",
+  "t": "BSE",
+  "m": "breast self-examination",
+  "a": "الفحص الذاتي للثدي",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "cd7705dd26a4",
+  "aliases": [],
+  "full": [
+   "breast self-examination"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-bso",
+  "t": "BSO",
+  "m": "bilateral salpingo-oophorectomy",
+  "a": "استئصال البوقين والمبيضين",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "a94c0219328e",
+  "aliases": [],
+  "full": [
+   "bilateral salpingo-oophorectomy"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-bw",
+  "t": "BW",
+  "m": "birth weight",
+  "a": "وزن الولادة",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "8a85c06c4eba",
+  "aliases": [],
+  "full": [
+   "birth weight"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-bx",
+  "t": "Bx",
+  "m": "biopsy",
+  "a": "خزعة",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "1f7e33de15e2",
+  "aliases": [
+   "bx"
+  ],
+  "full": [
+   "biopsy"
+  ],
+  "accept": []
+ },
+ {
+  "id": "334-cad",
+  "t": "CAD",
+  "m": "coronary artery disease",
+  "a": "مرض الشريان التاجي",
+  "k": "abbr",
+  "pages": [
+   334
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "462c18d5b890",
+  "aliases": [],
+  "full": [
+   "coronary artery disease"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-cbc",
+  "t": "CBC",
+  "m": "complete blood count",
+  "a": "تعداد الدم الكامل",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "41db5f59263a",
+  "aliases": [],
+  "full": [
+   "complete blood count"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-ccu",
+  "t": "CCU",
+  "m": "coronary care unit; critical care unit",
+  "a": "وحدة العناية التاجية؛ وحدة الرعاية الحرجة",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "12952c18bab0",
+  "aliases": [],
+  "full": [
+   "coronary care unit",
+   "critical care unit"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-chf",
+  "t": "CHF",
+  "m": "congestive heart failure",
+  "a": "قصور القلب الاحتقاني",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "3f93e2eb5fbf",
+  "aliases": [],
+  "full": [
+   "congestive heart failure"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-ckd",
+  "t": "CKD",
+  "m": "chronic kidney disease",
+  "a": "مرض الكلى المزمن",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "b0b5c94c1b2d",
+  "aliases": [],
+  "full": [
+   "chronic kidney disease"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-cll",
+  "t": "CLL",
+  "m": "chronic lymphocytic leukemia",
+  "a": "ابيضاض الدم اللمفاوي المزمن",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "bc1425956fc9",
+  "aliases": [],
+  "full": [
+   "chronic lymphocytic leukemia"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-cns",
+  "t": "CNS",
+  "m": "central nervous system",
+  "a": "الجهاز العصبي المركزي",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "a9dd5e2f1f83",
+  "aliases": [],
+  "full": [
+   "central nervous system"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-copd",
+  "t": "COPD",
+  "m": "chronic obstructive pulmonary disease",
+  "a": "مرض الانسداد الرئوي المزمن",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "40052fd8eaad",
+  "aliases": [],
+  "full": [
+   "chronic obstructive pulmonary disease"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-cp",
+  "t": "CP",
+  "m": "cerebral palsy; chest pain",
+  "a": "الشلل الدماغي؛ ألم الصدر",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "3f81e91d69a8",
+  "aliases": [],
+  "full": [
+   "cerebral palsy",
+   "chest pain"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-cpr",
+  "t": "CPR",
+  "m": "cardiopulmonary resuscitation",
+  "a": "الإنعاش القلبي الرئوي",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "0711927203ec",
+  "aliases": [],
+  "full": [
+   "cardiopulmonary resuscitation"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-c-section",
+  "t": "C-section",
+  "m": "cesarean section",
+  "a": "عملية قيصرية",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "8549d57e4634",
+  "aliases": [
+   "CS"
+  ],
+  "full": [
+   "cesarean section"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-csf",
+  "t": "CSF",
+  "m": "cerebrospinal fluid",
+  "a": "السائل الدماغي الشوكي",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "e6fe8c247790",
+  "aliases": [],
+  "full": [
+   "cerebrospinal fluid"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-ct scan",
+  "t": "CT scan",
+  "m": "computed tomography scan (x-ray images in cross-sectional view)",
+  "a": "التصوير المقطعي المحوسب بالأشعة السينية",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "dd64f949622d",
+  "aliases": [],
+  "full": [
+   "computed tomography scan"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-cva",
+  "t": "CVA",
+  "m": "cerebrovascular accident (stroke)",
+  "a": "حادثة وعائية دماغية (سكتة دماغية)",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "3bd98116aff5",
+  "aliases": [],
+  "full": [
+   "cerebrovascular accident"
+  ],
+  "accept": [
+   "stroke"
+  ]
+ },
+ {
+  "id": "335-dm",
+  "t": "DM",
+  "m": "diabetes mellitus",
+  "a": "داء السكري",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "8f489e765add",
+  "aliases": [],
+  "full": [
+   "diabetes mellitus"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-dob",
+  "t": "DOB",
+  "m": "date of birth",
+  "a": "تاريخ الميلاد",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "331309129f77",
+  "aliases": [],
+  "full": [
+   "date of birth"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-doe",
+  "t": "DOE",
+  "m": "dyspnea on exertion",
+  "a": "ضيق النفس عند الجهد",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "d6b4e84ee7f3",
+  "aliases": [],
+  "full": [
+   "dyspnea on exertion"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-dvt",
+  "t": "DVT",
+  "m": "deep vein thrombosis",
+  "a": "خثار الأوردة العميقة",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "cdd1c2020614",
+  "aliases": [],
+  "full": [
+   "deep vein thrombosis"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-dx",
+  "t": "Dx",
+  "m": "diagnosis",
+  "a": "تشخيص",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "4a2b94f8a97a",
+  "aliases": [],
+  "full": [
+   "diagnosis"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-ecc",
+  "t": "ECC",
+  "m": "emergency cardiac care",
+  "a": "الرعاية القلبية الطارئة",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "b4bf52941406",
+  "aliases": [],
+  "full": [
+   "emergency cardiac care"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-ecg",
+  "t": "ECG",
+  "m": "electrocardiography",
+  "a": "تخطيط كهربائية القلب",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "6590a18ff1ea",
+  "aliases": [],
+  "full": [
+   "electrocardiography"
+  ],
+  "accept": []
+ },
+ {
+  "id": "335-eeg",
+  "t": "EEG",
+  "m": "electroencephalography",
+  "a": "تخطيط كهربائية الدماغ",
+  "k": "abbr",
+  "pages": [
+   335
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "135b0779d467",
+  "aliases": [],
+  "full": [
+   "electroencephalography"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-eent",
+  "t": "EENT",
+  "m": "eyes, ears, nose, throat",
+  "a": "العيون والأذنان والأنف والحلق",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "3772901e90f7",
+  "aliases": [],
+  "full": [
+   "eyes, ears, nose, throat"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-emg",
+  "t": "EMG",
+  "m": "electromyography",
+  "a": "تخطيط كهربائية العضلات",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "f72a3a107eab",
+  "aliases": [],
+  "full": [
+   "electromyography"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-ent",
+  "t": "ENT",
+  "m": "ears, nose, throat",
+  "a": "الأذن والأنف والحلق",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "79a64683552f",
+  "aliases": [],
+  "full": [
+   "ears, nose, throat"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-er",
+  "t": "ER",
+  "m": "emergency room; estrogen receptor",
+  "a": "غرفة الطوارئ؛ مستقبل الإستروجين",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "602c57ffb51a",
+  "aliases": [],
+  "full": [
+   "emergency room",
+   "estrogen receptor"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-fbs",
+  "t": "FBS",
+  "m": "fasting blood sugar",
+  "a": "سكر الدم الصيامي",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "f2c645ea8f4b",
+  "aliases": [],
+  "full": [
+   "fasting blood sugar"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-fda",
+  "t": "FDA",
+  "m": "U.S. Food and Drug Administration",
+  "a": "إدارة الغذاء والدواء الأمريكية",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "bf02c4a053ef",
+  "aliases": [],
+  "full": [
+   "U.S. Food and Drug Administration"
+  ],
+  "accept": [
+   "Food and Drug Administration",
+   "US Food and Drug Administration"
+  ]
+ },
+ {
+  "id": "336-fsh",
+  "t": "FSH",
+  "m": "follicle-stimulating hormone (secreted by the pituitary gland)",
+  "a": "الهرمون المنبه للجريبات الذي تفرزه النخامى",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "e61f3db46bc4",
+  "aliases": [],
+  "full": [
+   "follicle-stimulating hormone"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-fx",
+  "t": "Fx",
+  "m": "fracture",
+  "a": "كسر",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "06967d8e4a36",
+  "aliases": [],
+  "full": [
+   "fracture"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-gb",
+  "t": "GB",
+  "m": "gallbladder",
+  "a": "المرارة",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "61fc7bcf04ff",
+  "aliases": [],
+  "full": [
+   "gallbladder"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-gerd",
+  "t": "GERD",
+  "m": "gastroesophageal reflux disease",
+  "a": "مرض الارتجاع المعدي المريئي",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "087ae13aa902",
+  "aliases": [],
+  "full": [
+   "gastroesophageal reflux disease"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-gh",
+  "t": "GH",
+  "m": "growth hormone (secreted by the pituitary gland)",
+  "a": "هرمون النمو الذي تفرزه النخامى",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "1041179cbdda",
+  "aliases": [],
+  "full": [
+   "growth hormone"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-gi",
+  "t": "GI",
+  "m": "gastrointestinal",
+  "a": "معدي معوي",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "fc7794c8c4e6",
+  "aliases": [],
+  "full": [
+   "gastrointestinal"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-gtt",
+  "t": "GTT",
+  "m": "glucose tolerance test",
+  "a": "اختبار تحمّل الغلوكوز",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "d4c69475d405",
+  "aliases": [],
+  "full": [
+   "glucose tolerance test"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-gyn",
+  "t": "GYN",
+  "m": "gynecology",
+  "a": "طب النساء",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "3db77c08c31f",
+  "aliases": [
+   "gyn"
+  ],
+  "full": [
+   "gynecology"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-hb",
+  "t": "Hb",
+  "m": "hemoglobin",
+  "a": "الهيموغلوبين",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "97a26178972a",
+  "aliases": [
+   "Hgb",
+   "hgb"
+  ],
+  "full": [
+   "hemoglobin"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-hbv",
+  "t": "HBV",
+  "m": "hepatitis B virus",
+  "a": "فيروس التهاب الكبد ب",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "704b8b1cd7f8",
+  "aliases": [],
+  "full": [
+   "hepatitis B virus"
+  ],
+  "accept": []
+ },
+ {
+  "id": "336-hcv",
+  "t": "HCV",
+  "m": "hepatitis C virus",
+  "a": "فيروس التهاب الكبد ج",
+  "k": "abbr",
+  "pages": [
+   336
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "936484248ba3",
+  "aliases": [],
+  "full": [
+   "hepatitis C virus"
+  ],
+  "accept": []
+ },
+ {
+  "id": "337-hiv",
+  "t": "HIV",
+  "m": "human immunodeficiency virus",
+  "a": "فيروس نقص المناعة البشري",
+  "k": "abbr",
+  "pages": [
+   337
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "25935f181a13",
+  "aliases": [],
+  "full": [
+   "human immunodeficiency virus"
+  ],
+  "accept": []
+ },
+ {
+  "id": "337-htn",
+  "t": "HTN",
+  "m": "hypertension (high blood pressure)",
+  "a": "ارتفاع ضغط الدم",
+  "k": "abbr",
+  "pages": [
+   337
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "15d630a336af",
+  "aliases": [],
+  "full": [
+   "hypertension"
+  ],
+  "accept": [
+   "high blood pressure"
+  ]
+ },
+ {
+  "id": "337-icu",
+  "t": "ICU",
+  "m": "intensive care unit",
+  "a": "وحدة العناية المركزة",
+  "k": "abbr",
+  "pages": [
+   337
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "9ccfa8229e1d",
+  "aliases": [],
+  "full": [
+   "intensive care unit"
+  ],
+  "accept": []
+ },
+ {
+  "id": "337-id",
+  "t": "ID",
+  "m": "infectious disease",
+  "a": "مرض معدٍ",
+  "k": "abbr",
+  "pages": [
+   337
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "87ea5dfc8b8e",
+  "aliases": [],
+  "full": [
+   "infectious disease"
+  ],
+  "accept": []
+ },
+ {
+  "id": "337-im",
+  "t": "IM",
+  "m": "intramuscular; infectious mononucleosis",
+  "a": "عضلي (داخل العضلة)؛ كثرة الوحيدات العدوائية",
+  "k": "abbr",
+  "pages": [
+   337
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "42a0d3068dfe",
+  "aliases": [],
+  "full": [
+   "intramuscular",
+   "infectious mononucleosis"
+  ],
+  "accept": []
+ },
+ {
+  "id": "337-iv",
+  "t": "IV",
+  "m": "intravenous",
+  "a": "وريدي (داخل الوريد)",
+  "k": "abbr",
+  "pages": [
+   337
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "2b946ddae90d",
+  "aliases": [],
+  "full": [
+   "intravenous"
+  ],
+  "accept": []
+ },
+ {
+  "id": "338-mri",
+  "t": "MRI",
+  "m": "magnetic resonance imaging",
+  "a": "التصوير بالرنين المغناطيسي",
+  "k": "abbr",
+  "pages": [
+   338
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "0f57fa621030",
+  "aliases": [],
+  "full": [
+   "magnetic resonance imaging"
+  ],
+  "accept": []
+ },
+ {
+  "id": "338-nicu",
+  "t": "NICU",
+  "m": "neonatal intensive care unit",
+  "a": "وحدة العناية المركزة لحديثي الولادة",
+  "k": "abbr",
+  "pages": [
+   338
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "e06bdb5a93e6",
+  "aliases": [],
+  "full": [
+   "neonatal intensive care unit"
+  ],
+  "accept": []
+ },
+ {
+  "id": "338-npo",
+  "t": "NPO",
+  "m": "nothing by mouth (nil per os)",
+  "a": "لا شيء عن طريق الفم",
+  "k": "abbr",
+  "pages": [
+   338
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "2f6acb833d7d",
+  "aliases": [],
+  "full": [
+   "nothing by mouth"
+  ],
+  "accept": [
+   "nil per os"
+  ]
+ },
+ {
+  "id": "338-oa",
+  "t": "OA",
+  "m": "osteoarthritis",
+  "a": "الفُصال العظمي",
+  "k": "abbr",
+  "pages": [
+   338
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "8ea49ee60a85",
+  "aliases": [],
+  "full": [
+   "osteoarthritis"
+  ],
+  "accept": []
+ },
+ {
+  "id": "338-ob",
+  "t": "OB",
+  "m": "obstetrics",
+  "a": "طب التوليد",
+  "k": "abbr",
+  "pages": [
+   338
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "15cbe07988bc",
+  "aliases": [],
+  "full": [
+   "obstetrics"
+  ],
+  "accept": []
+ },
+ {
+  "id": "338-or",
+  "t": "OR",
+  "m": "operating room",
+  "a": "غرفة العمليات",
+  "k": "abbr",
+  "pages": [
+   338
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "1758356db217",
+  "aliases": [],
+  "full": [
+   "operating room"
+  ],
+  "accept": []
+ },
+ {
+  "id": "339-pft",
+  "t": "PFT",
+  "m": "pulmonary function test",
+  "a": "اختبار وظائف الرئة",
+  "k": "abbr",
+  "pages": [
+   339
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "4c2d0a3daa80",
+  "aliases": [],
+  "full": [
+   "pulmonary function test"
+  ],
+  "accept": []
+ },
+ {
+  "id": "339-pt",
+  "t": "pt",
+  "m": "patient",
+  "a": "مريض",
+  "k": "abbr",
+  "pages": [
+   339
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "bc811258ae9f",
+  "aliases": [],
+  "full": [
+   "patient"
+  ],
+  "accept": []
+ },
+ {
+  "id": "339-pth",
+  "t": "PTH",
+  "m": "parathyroid hormone",
+  "a": "هرمون جار الدرقية",
+  "k": "abbr",
+  "pages": [
+   339
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "1fe252b37318",
+  "aliases": [],
+  "full": [
+   "parathyroid hormone"
+  ],
+  "accept": []
+ },
+ {
+  "id": "340-rbc",
+  "t": "RBC",
+  "m": "red blood cell (count)",
+  "a": "كرية دم حمراء أو تعدادها",
+  "k": "abbr",
+  "pages": [
+   340
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "75b7bd89c757",
+  "aliases": [
+   "rbc"
+  ],
+  "full": [
+   "red blood cell"
+  ],
+  "accept": [
+   "red blood cell count"
+  ]
+ },
+ {
+  "id": "340-rom",
+  "t": "ROM",
+  "m": "range of motion",
+  "a": "مدى الحركة",
+  "k": "abbr",
+  "pages": [
+   340
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "a1e17a20e93e",
+  "aliases": [],
+  "full": [
+   "range of motion"
+  ],
+  "accept": []
+ },
+ {
+  "id": "340-sars",
+  "t": "SARS",
+  "m": "severe acute respiratory syndrome",
+  "a": "المتلازمة التنفسية الحادة الوخيمة",
+  "k": "abbr",
+  "pages": [
+   340
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "6328f6e41f1b",
+  "aliases": [],
+  "full": [
+   "severe acute respiratory syndrome"
+  ],
+  "accept": []
+ },
+ {
+  "id": "340-std",
+  "t": "STD",
+  "m": "sexually transmitted disease (older name for STI)",
+  "a": "مرض منقول جنسيًا",
+  "k": "abbr",
+  "pages": [
+   340
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "55ec981f0a60",
+  "aliases": [],
+  "full": [
+   "sexually transmitted disease"
+  ],
+  "accept": []
+ },
+ {
+  "id": "340-tb",
+  "t": "TB",
+  "m": "tuberculosis",
+  "a": "السل",
+  "k": "abbr",
+  "pages": [
+   340
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "fbce2c364a46",
+  "aliases": [],
+  "full": [
+   "tuberculosis"
+  ],
+  "accept": []
+ },
+ {
+  "id": "341-tsh",
+  "t": "TSH",
+  "m": "thyroid-stimulating hormone (secreted by the pituitary gland)",
+  "a": "الهرمون المنبه للدرقية الذي تفرزه النخامى",
+  "k": "abbr",
+  "pages": [
+   341
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "406df1ed3e02",
+  "aliases": [],
+  "full": [
+   "thyroid-stimulating hormone"
+  ],
+  "accept": []
+ },
+ {
+  "id": "341-ugi",
+  "t": "UGI",
+  "m": "upper gastrointestinal",
+  "a": "الجزء العلوي من الجهاز الهضمي",
+  "k": "abbr",
+  "pages": [
+   341
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "e353360af283",
+  "aliases": [],
+  "full": [
+   "upper gastrointestinal"
+  ],
+  "accept": []
+ },
+ {
+  "id": "341-uri",
+  "t": "URI",
+  "m": "upper respiratory infection",
+  "a": "عدوى الجهاز التنفسي العلوي",
+  "k": "abbr",
+  "pages": [
+   341
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "2c6d680f5c57",
+  "aliases": [],
+  "full": [
+   "upper respiratory infection"
+  ],
+  "accept": []
+ },
+ {
+  "id": "341-uti",
+  "t": "UTI",
+  "m": "urinary tract infection",
+  "a": "عدوى المسالك البولية",
+  "k": "abbr",
+  "pages": [
+   341
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "7aa97343ebb1",
+  "aliases": [],
+  "full": [
+   "urinary tract infection"
+  ],
+  "accept": []
+ },
+ {
+  "id": "341-uv",
+  "t": "UV",
+  "m": "ultraviolet",
+  "a": "فوق بنفسجي",
+  "k": "abbr",
+  "pages": [
+   341
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "ad5dd33dfa81",
+  "aliases": [],
+  "full": [
+   "ultraviolet"
+  ],
+  "accept": []
+ },
+ {
+  "id": "341-wbc",
+  "t": "WBC",
+  "m": "white blood cell (count)",
+  "a": "كرية دم بيضاء أو تعدادها",
+  "k": "abbr",
+  "pages": [
+   341
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "95af28b0f5d2",
+  "aliases": [
+   "wbc"
+  ],
+  "full": [
+   "white blood cell"
+  ],
+  "accept": [
+   "white blood cell count"
+  ]
+ },
+ {
+  "id": "341-xrt",
+  "t": "XRT",
+  "m": "radiation therapy",
+  "a": "العلاج الإشعاعي",
+  "k": "abbr",
+  "pages": [
+   341
+  ],
+  "ch": [
+   7
+  ],
+  "ex": [],
+  "sound": "01bb6503937a",
+  "aliases": [],
+  "full": [
+   "radiation therapy"
+  ],
+  "accept": []
+ }
+]

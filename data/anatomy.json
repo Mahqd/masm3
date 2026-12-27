@@ -1,0 +1,4188 @@
+[
+ {
+  "id": "245-tissue capillaries",
+  "t": "Tissue capillaries",
+  "m": "Cardiovascular system",
+  "a": "شعيرات الأنسجة",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "9b6e71bb6a98",
+  "num": 1,
+  "pt": [
+   300,
+   682
+  ],
+  "label": [
+   26,
+   710
+  ],
+  "orig": [
+   300,
+   702
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "245-venules",
+  "t": "Venules",
+  "m": "venul/o",
+  "a": "وريدات",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "e505692c3eb1",
+  "num": 2,
+  "pt": [
+   210,
+   650
+  ],
+  "label": [
+   26,
+   620
+  ],
+  "orig": [
+   227,
+   675
+  ],
+  "forms": [
+   "venul/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "245-venul/o",
+  "t": "venul/o",
+  "m": "Venules",
+  "a": "وريدات",
+  "k": "form",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "245-venules"
+  ],
+  "sound": "254204d8d17b",
+  "root": "venul"
+ },
+ {
+  "id": "245-veins",
+  "t": "Veins",
+  "m": "phleb/o, ven/o",
+  "a": "أوردة",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "d12dec5a13f0",
+  "num": 3,
+  "pt": [
+   119,
+   534
+  ],
+  "label": [
+   26,
+   536
+  ],
+  "orig": [
+   143,
+   596
+  ],
+  "forms": [
+   "phleb/o",
+   "ven/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "245-phleb/o",
+  "t": "phleb/o",
+  "m": "Veins",
+  "a": "أوردة",
+  "k": "form",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "245-veins"
+  ],
+  "sound": "4e7a05d787f1",
+  "root": "phleb"
+ },
+ {
+  "id": "245-ven/o",
+  "t": "ven/o",
+  "m": "Veins",
+  "a": "أوردة",
+  "k": "form",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "245-veins"
+  ],
+  "sound": "230b99da1315",
+  "root": "ven"
+ },
+ {
+  "id": "245-heart",
+  "t": "Heart",
+  "m": "cardi/o, coron/o",
+  "a": "قلب",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "ef8201e13a29",
+  "num": 4,
+  "pt": [
+   207,
+   305
+  ],
+  "label": [
+   26,
+   304
+  ],
+  "orig": [
+   219,
+   351
+  ],
+  "forms": [
+   "cardi/o",
+   "coron/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "245-cardi/o",
+  "t": "cardi/o",
+  "m": "Heart",
+  "a": "قلب",
+  "k": "form",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "245-heart"
+  ],
+  "sound": "8549458e552a",
+  "root": "cardi"
+ },
+ {
+  "id": "245-coron/o",
+  "t": "coron/o",
+  "m": "Heart",
+  "a": "قلب",
+  "k": "form",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "245-heart"
+  ],
+  "sound": "4f56a1859b91",
+  "root": "coron"
+ },
+ {
+  "id": "245-lung capillaries",
+  "t": "Lung capillaries",
+  "m": "Cardiovascular system",
+  "a": "شعيرات الرئة",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "23f76dd2c861",
+  "num": 5,
+  "pt": [
+   300,
+   76
+  ],
+  "label": [
+   26,
+   52
+  ],
+  "orig": [
+   297,
+   100
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "245-aorta",
+  "t": "Aorta",
+  "m": "aort/o",
+  "a": "الأبهر",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "9b3368cf1d31",
+  "num": 6,
+  "pt": [
+   415,
+   251
+  ],
+  "label": [
+   574,
+   239
+  ],
+  "orig": [
+   420,
+   264
+  ],
+  "forms": [
+   "aort/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "245-aort/o",
+  "t": "aort/o",
+  "m": "Aorta",
+  "a": "الأبهر",
+  "k": "form",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "245-aorta"
+  ],
+  "sound": "6304b20d5b2c",
+  "root": "aort"
+ },
+ {
+  "id": "245-arteries",
+  "t": "Arteries",
+  "m": "arteri/o",
+  "a": "شرايين",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "c32e02d46d7a",
+  "num": 7,
+  "pt": [
+   480,
+   542
+  ],
+  "label": [
+   574,
+   535
+  ],
+  "orig": [
+   462,
+   564
+  ],
+  "forms": [
+   "arteri/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "245-arteri/o",
+  "t": "arteri/o",
+  "m": "Arteries",
+  "a": "شرايين",
+  "k": "form",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "245-arteries"
+  ],
+  "sound": "0d51fee615fa",
+  "root": "arteri"
+ },
+ {
+  "id": "245-arterioles",
+  "t": "Arterioles",
+  "m": "arteriol/o",
+  "a": "شرينات",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "4160d3b020f3",
+  "num": 8,
+  "pt": [
+   396,
+   653
+  ],
+  "label": [
+   574,
+   653
+  ],
+  "orig": [
+   372,
+   663
+  ],
+  "forms": [
+   "arteriol/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "245-arteriol/o",
+  "t": "arteriol/o",
+  "m": "Arterioles",
+  "a": "شرينات",
+  "k": "form",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "245-arterioles"
+  ],
+  "sound": "e37f9330eba9",
+  "root": "arteriol"
+ },
+ {
+  "id": "245-pulmonary circulation",
+  "t": "Pulmonary circulation",
+  "m": "Cardiovascular system",
+  "a": "الدورة الرئوية",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "9abfd8f25700",
+  "num": 9,
+  "pt": [
+   302,
+   168
+  ],
+  "label": [
+   574,
+   148
+  ],
+  "orig": [
+   304,
+   200
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "245-systemic circulation",
+  "t": "Systemic circulation",
+  "m": "Cardiovascular system",
+  "a": "الدورة الجهازية",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "1a8db381ec27",
+  "num": 10,
+  "pt": [
+   302,
+   572
+  ],
+  "label": [
+   26,
+   572
+  ],
+  "orig": [
+   293,
+   532
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "245-right atrium",
+  "t": "Right atrium",
+  "m": "Cardiovascular system",
+  "a": "الأذين الأيمن",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "b3e6b53930e3",
+  "num": 11,
+  "pt": [
+   252,
+   334
+  ],
+  "label": [
+   26,
+   358
+  ],
+  "orig": [
+   244,
+   366
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "245-right ventricle",
+  "t": "Right ventricle",
+  "m": "Cardiovascular system",
+  "a": "البطين الأيمن",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "fe39074a24e8",
+  "num": 12,
+  "pt": [
+   270,
+   431
+  ],
+  "label": [
+   26,
+   445
+  ],
+  "orig": [
+   309,
+   442
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "245-left atrium",
+  "t": "Left atrium",
+  "m": "Cardiovascular system",
+  "a": "الأذين الأيسر",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "fc2f884c0759",
+  "num": 13,
+  "pt": [
+   357,
+   331
+  ],
+  "label": [
+   574,
+   316
+  ],
+  "orig": [
+   350,
+   319
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "245-left ventricle",
+  "t": "Left ventricle",
+  "m": "Cardiovascular system",
+  "a": "البطين الأيسر",
+  "k": "part",
+  "pages": [
+   245
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "0d352b37d5d9",
+  "num": 14,
+  "pt": [
+   372,
+   423
+  ],
+  "label": [
+   574,
+   420
+  ],
+  "orig": [
+   378,
+   402
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "250-mouth",
+  "t": "Mouth",
+  "m": "or/o, stomat/o",
+  "a": "الفم",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "87d17825792d",
+  "num": 1,
+  "pt": [
+   228,
+   119
+  ],
+  "label": [
+   26,
+   118
+  ],
+  "orig": [
+   226,
+   137
+  ],
+  "forms": [
+   "or/o",
+   "stomat/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-or/o",
+  "t": "or/o",
+  "m": "Mouth",
+  "a": "الفم",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-mouth"
+  ],
+  "sound": "1f9a439260ae",
+  "root": "or"
+ },
+ {
+  "id": "250-stomat/o",
+  "t": "stomat/o",
+  "m": "Mouth",
+  "a": "الفم",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-mouth"
+  ],
+  "sound": "26c9c1eb6309",
+  "root": "stomat"
+ },
+ {
+  "id": "250-pharynx",
+  "t": "Pharynx",
+  "m": "pharyng/o",
+  "a": "البلعوم",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "e162c7e1662e",
+  "num": 2,
+  "pt": [
+   302,
+   119
+  ],
+  "label": [
+   574,
+   109
+  ],
+  "orig": [
+   306,
+   133
+  ],
+  "forms": [
+   "pharyng/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-pharyng/o",
+  "t": "pharyng/o",
+  "m": "Pharynx",
+  "a": "البلعوم",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-pharynx"
+  ],
+  "sound": "9685369adf6c",
+  "root": "pharyng"
+ },
+ {
+  "id": "250-esophagus",
+  "t": "Esophagus",
+  "m": "esophag/o",
+  "a": "المريء",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "f9c23f4c2058",
+  "num": 3,
+  "pt": [
+   313,
+   214
+  ],
+  "label": [
+   574,
+   209
+  ],
+  "orig": [
+   319,
+   201
+  ],
+  "forms": [
+   "esophag/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-esophag/o",
+  "t": "esophag/o",
+  "m": "Esophagus",
+  "a": "المريء",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-esophagus"
+  ],
+  "sound": "edb638a9bf2e",
+  "root": "esophag"
+ },
+ {
+  "id": "250-liver",
+  "t": "Liver",
+  "m": "Organ in the abdominal cavity that produces bile",
+  "a": "الكبد",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "45b0825ba45e",
+  "num": 4,
+  "pt": [
+   217,
+   313
+  ],
+  "label": [
+   26,
+   300
+  ],
+  "orig": [
+   220,
+   416
+  ],
+  "forms": [
+   "hepat/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-hepat/o",
+  "t": "hepat/o",
+  "m": "Liver",
+  "a": "الكبد",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-liver"
+  ],
+  "sound": "e090fd79803d",
+  "root": "hepat"
+ },
+ {
+  "id": "250-gallbladder",
+  "t": "Gallbladder",
+  "m": "cholecyst/o",
+  "a": "المرارة",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "131fdfa3c3cd",
+  "num": 5,
+  "pt": [
+   245,
+   371
+  ],
+  "label": [
+   26,
+   366
+  ],
+  "orig": [
+   241,
+   464
+  ],
+  "forms": [
+   "cholecyst/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-cholecyst/o",
+  "t": "cholecyst/o",
+  "m": "Gallbladder",
+  "a": "المرارة",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-gallbladder"
+  ],
+  "sound": "b315e4b906a5",
+  "root": "cholecyst"
+ },
+ {
+  "id": "250-stomach",
+  "t": "Stomach",
+  "m": "gastr/o",
+  "a": "المعدة",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "cfa81d592256",
+  "num": 6,
+  "pt": [
+   383,
+   337
+  ],
+  "label": [
+   574,
+   325
+  ],
+  "orig": [
+   365,
+   434
+  ],
+  "forms": [
+   "gastr/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-gastr/o",
+  "t": "gastr/o",
+  "m": "Stomach",
+  "a": "المعدة",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-stomach"
+  ],
+  "sound": "9a53834b879a",
+  "root": "gastr"
+ },
+ {
+  "id": "250-pancreas",
+  "t": "Pancreas",
+  "m": "Gland near the stomach that releases insulin",
+  "a": "البنكرياس",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "72bfdb878b71",
+  "num": 7,
+  "pt": [
+   325,
+   402
+  ],
+  "label": [
+   574,
+   395
+  ],
+  "orig": [
+   295,
+   483
+  ],
+  "forms": [
+   "pancreat/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-pancreat/o",
+  "t": "pancreat/o",
+  "m": "Pancreas",
+  "a": "البنكرياس",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-pancreas"
+  ],
+  "sound": "c11d40bd7a61",
+  "root": "pancreat"
+ },
+ {
+  "id": "250-duodenum",
+  "t": "Duodenum",
+  "m": "duoden/o",
+  "a": "الاثنا عشر",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "8e8ffd56922e",
+  "num": 8,
+  "pt": [
+   239,
+   411
+  ],
+  "label": [
+   26,
+   425
+  ],
+  "orig": [
+   248,
+   485
+  ],
+  "forms": [
+   "duoden/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-duoden/o",
+  "t": "duoden/o",
+  "m": "Duodenum",
+  "a": "الاثنا عشر",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-duodenum"
+  ],
+  "sound": "1e374a20d712",
+  "root": "duoden"
+ },
+ {
+  "id": "250-jejunum",
+  "t": "Jejunum",
+  "m": "jejun/o",
+  "a": "الصائم",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "cdfb1d743258",
+  "num": 9,
+  "pt": [
+   344,
+   489
+  ],
+  "label": [
+   574,
+   486
+  ],
+  "orig": [
+   364,
+   510
+  ],
+  "forms": [
+   "jejun/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-jejun/o",
+  "t": "jejun/o",
+  "m": "Jejunum",
+  "a": "الصائم",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-jejunum"
+  ],
+  "sound": "623ee6b862ae",
+  "root": "jejun"
+ },
+ {
+  "id": "250-ileum",
+  "t": "Ileum",
+  "m": "ile/o",
+  "a": "اللفائفي",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "49433fd712cd",
+  "num": 10,
+  "pt": [
+   272,
+   546
+  ],
+  "label": [
+   574,
+   542
+  ],
+  "orig": [
+   348,
+   548
+  ],
+  "forms": [
+   "ile/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-ile/o",
+  "t": "ile/o",
+  "m": "Ileum",
+  "a": "اللفائفي",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-ileum"
+  ],
+  "sound": "c6377ac8192a",
+  "root": "ile"
+ },
+ {
+  "id": "250-colon",
+  "t": "Colon",
+  "m": "col/o, colon/o",
+  "a": "القولون",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "551c77789bf6",
+  "num": 11,
+  "pt": [
+   190,
+   508
+  ],
+  "label": [
+   26,
+   494
+  ],
+  "orig": [
+   211,
+   546
+  ],
+  "forms": [
+   "col/o",
+   "colon/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-col/o",
+  "t": "col/o",
+  "m": "Colon",
+  "a": "القولون",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-colon"
+  ],
+  "sound": "684fa821e9b9",
+  "root": "col"
+ },
+ {
+  "id": "250-colon/o",
+  "t": "colon/o",
+  "m": "Colon",
+  "a": "القولون",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-colon"
+  ],
+  "sound": "59f760dd001d",
+  "root": "colon"
+ },
+ {
+  "id": "250-sigmoid colon",
+  "t": "Sigmoid colon",
+  "m": "sigmoid/o",
+  "a": "القولون السيني",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "b24ab0fbb59c",
+  "num": 12,
+  "pt": [
+   347,
+   606
+  ],
+  "label": [
+   574,
+   613
+  ],
+  "orig": [
+   339,
+   585
+  ],
+  "forms": [
+   "sigmoid/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-sigmoid/o",
+  "t": "sigmoid/o",
+  "m": "Sigmoid colon",
+  "a": "القولون السيني",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-sigmoid colon"
+  ],
+  "sound": "cfb02e81c404",
+  "root": "sigmoid"
+ },
+ {
+  "id": "250-appendix",
+  "t": "Appendix",
+  "m": "append/o, appendic/o",
+  "a": "الزائدة الدودية",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "e8a603017c2a",
+  "num": 13,
+  "pt": [
+   208,
+   603
+  ],
+  "label": [
+   26,
+   613
+  ],
+  "orig": [
+   254,
+   608
+  ],
+  "forms": [
+   "append/o",
+   "appendic/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-append/o",
+  "t": "append/o",
+  "m": "Appendix",
+  "a": "الزائدة الدودية",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-appendix"
+  ],
+  "sound": "e68621845ada",
+  "root": "append"
+ },
+ {
+  "id": "250-appendic/o",
+  "t": "appendic/o",
+  "m": "Appendix",
+  "a": "الزائدة الدودية",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-appendix"
+  ],
+  "sound": "dff44db06af0",
+  "root": "appendic"
+ },
+ {
+  "id": "250-rectum",
+  "t": "Rectum",
+  "m": "Part of the digestive tract leading to the anus",
+  "a": "المستقيم",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "3e14d47f870b",
+  "num": 14,
+  "pt": [
+   297,
+   656
+  ],
+  "label": [
+   574,
+   666
+  ],
+  "orig": [
+   310,
+   642
+  ],
+  "forms": [
+   "rect/o",
+   "proct/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-rect/o",
+  "t": "rect/o",
+  "m": "Rectum",
+  "a": "المستقيم",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-rectum"
+  ],
+  "sound": "7232d3224474",
+  "root": "rect"
+ },
+ {
+  "id": "250-proct/o",
+  "t": "proct/o",
+  "m": "Rectum",
+  "a": "المستقيم",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-rectum",
+   "250-anus"
+  ],
+  "sound": "a2d49b18f3e1",
+  "notes": {
+   "250": [
+    "Anus",
+    "الشرج"
+   ]
+  },
+  "root": "proct"
+ },
+ {
+  "id": "250-anus",
+  "t": "Anus",
+  "m": "Opening of the digestive tract to the outside of the body",
+  "a": "الشرج",
+  "k": "part",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "6a3578663cb2",
+  "num": 15,
+  "pt": [
+   296,
+   704
+  ],
+  "label": [
+   574,
+   715
+  ],
+  "orig": [
+   308,
+   681
+  ],
+  "forms": [
+   "an/o",
+   "proct/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "250-an/o",
+  "t": "an/o",
+  "m": "Anus",
+  "a": "الشرج",
+  "k": "form",
+  "pages": [
+   250
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "250-anus"
+  ],
+  "sound": "fd230a103bb7",
+  "root": "an"
+ },
+ {
+  "id": "255-pineal gland",
+  "t": "Pineal gland",
+  "m": "Endocrine system",
+  "a": "الغدة الصنوبرية",
+  "k": "part",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "ceabe4d697a7",
+  "num": 1,
+  "pt": [
+   268,
+   81
+  ],
+  "label": [
+   26,
+   74
+  ],
+  "orig": [
+   297,
+   86
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "255-pituitary gland",
+  "t": "Pituitary gland",
+  "m": "Endocrine gland below the brain",
+  "a": "الغدة النخامية",
+  "k": "part",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "f8ef8a9ad087",
+  "num": 2,
+  "pt": [
+   330,
+   111
+  ],
+  "label": [
+   574,
+   114
+  ],
+  "orig": [
+   335,
+   102
+  ],
+  "forms": [
+   "hypophys/o",
+   "pituitar/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "255-hypophys/o",
+  "t": "hypophys/o",
+  "m": "Pituitary gland",
+  "a": "الغدة النخامية",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-pituitary gland"
+  ],
+  "sound": "5584213e684a",
+  "root": "hypophys"
+ },
+ {
+  "id": "255-pituitar/o",
+  "t": "pituitar/o",
+  "m": "Pituitary gland",
+  "a": "الغدة النخامية",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-pituitary gland"
+  ],
+  "sound": "a75f1b15753f",
+  "root": "pituitar"
+ },
+ {
+  "id": "255-parathyroid glands",
+  "t": "Parathyroid glands",
+  "m": "Endocrine glands on the back side of the thyroid gland",
+  "a": "الغدد جارات الدرقية",
+  "k": "part",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "e1e1a4fe500f",
+  "num": 3,
+  "pt": [
+   277,
+   201
+  ],
+  "label": [
+   26,
+   192
+  ],
+  "orig": [
+   310,
+   211
+  ],
+  "forms": [
+   "parathyroid/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "255-parathyroid/o",
+  "t": "parathyroid/o",
+  "m": "Parathyroid glands",
+  "a": "الغدد جارات الدرقية",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-parathyroid glands"
+  ],
+  "sound": "22cf9e48943c",
+  "root": "parathyroid"
+ },
+ {
+  "id": "255-thyroid gland",
+  "t": "Thyroid gland",
+  "m": "Gland in the neck that secretes thyroxine",
+  "a": "الغدة الدرقية",
+  "k": "part",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "e842d8707fb7",
+  "num": 4,
+  "pt": [
+   318,
+   195
+  ],
+  "label": [
+   574,
+   196
+  ],
+  "orig": [
+   326,
+   217
+  ],
+  "forms": [
+   "thyroaden/o",
+   "thyroid/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "255-thyroaden/o",
+  "t": "thyroaden/o",
+  "m": "Thyroid gland",
+  "a": "الغدة الدرقية",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-thyroid gland"
+  ],
+  "sound": "4615bb3d44db",
+  "root": "thyroaden"
+ },
+ {
+  "id": "255-thyroid/o",
+  "t": "thyroid/o",
+  "m": "Thyroid gland",
+  "a": "الغدة الدرقية",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-thyroid gland"
+  ],
+  "sound": "6683722ac863",
+  "root": "thyroid"
+ },
+ {
+  "id": "255-adrenal glands",
+  "t": "Adrenal glands",
+  "m": "Glands near the kidneys",
+  "a": "الغدتان الكظريتان",
+  "k": "part",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "53fd26036ab7",
+  "num": 5,
+  "pt": [
+   216,
+   348
+  ],
+  "label": [
+   26,
+   327
+  ],
+  "orig": [
+   273,
+   374
+  ],
+  "forms": [
+   "adren/o",
+   "adrenal/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "255-adren/o",
+  "t": "adren/o",
+  "m": "Adrenal glands",
+  "a": "الغدتان الكظريتان",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-adrenal glands"
+  ],
+  "sound": "46bcf0147f84",
+  "root": "adren"
+ },
+ {
+  "id": "255-adrenal/o",
+  "t": "adrenal/o",
+  "m": "Adrenal glands",
+  "a": "الغدتان الكظريتان",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-adrenal glands"
+  ],
+  "sound": "01d677ae2880",
+  "root": "adrenal"
+ },
+ {
+  "id": "255-pancreas",
+  "t": "Pancreas",
+  "m": "Gland near the stomach that releases insulin",
+  "a": "البنكرياس",
+  "k": "part",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "72bfdb878b71",
+  "num": 6,
+  "pt": [
+   335,
+   411
+  ],
+  "label": [
+   574,
+   411
+  ],
+  "orig": [
+   301,
+   418
+  ],
+  "forms": [
+   "pancreat/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "255-pancreat/o",
+  "t": "pancreat/o",
+  "m": "Pancreas",
+  "a": "البنكرياس",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-pancreas"
+  ],
+  "sound": "c11d40bd7a61",
+  "root": "pancreat"
+ },
+ {
+  "id": "255-ovaries",
+  "t": "Ovaries",
+  "m": "Female sex organs",
+  "a": "المبيضان",
+  "k": "part",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "d5638084cbbb",
+  "num": 7,
+  "pt": [
+   253,
+   566
+  ],
+  "label": [
+   26,
+   562
+  ],
+  "orig": [
+   275,
+   565
+  ],
+  "forms": [
+   "oophor/o",
+   "ovari/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "255-oophor/o",
+  "t": "oophor/o",
+  "m": "Ovaries",
+  "a": "المبيضان",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-ovaries"
+  ],
+  "sound": "f1e39c2bc2f9",
+  "root": "oophor"
+ },
+ {
+  "id": "255-ovari/o",
+  "t": "ovari/o",
+  "m": "Ovaries",
+  "a": "المبيضان",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-ovaries"
+  ],
+  "sound": "2e2a69139d6b",
+  "root": "ovari"
+ },
+ {
+  "id": "255-testes",
+  "t": "Testes",
+  "m": "Male sex organs",
+  "a": "الخصيتان",
+  "k": "part",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "20bcadbbdec8",
+  "num": 8,
+  "pt": [
+   445,
+   660
+  ],
+  "label": [
+   574,
+   679
+  ],
+  "orig": [
+   478,
+   625
+  ],
+  "forms": [
+   "orch/o",
+   "orchi/o",
+   "orchid/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "255-orch/o",
+  "t": "orch/o",
+  "m": "Testes",
+  "a": "الخصيتان",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-testes"
+  ],
+  "sound": "503457895bd8",
+  "root": "orch"
+ },
+ {
+  "id": "255-orchi/o",
+  "t": "orchi/o",
+  "m": "Testes",
+  "a": "الخصيتان",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-testes"
+  ],
+  "sound": "9169daf6e427",
+  "root": "orchi"
+ },
+ {
+  "id": "255-orchid/o",
+  "t": "orchid/o",
+  "m": "Testes",
+  "a": "الخصيتان",
+  "k": "form",
+  "pages": [
+   255
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "255-testes"
+  ],
+  "sound": "e4062d4a156e",
+  "root": "orchid"
+ },
+ {
+  "id": "269-cranium",
+  "t": "Cranium",
+  "m": "crani/o",
+  "a": "القحف",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "9d56af96998b",
+  "num": 1,
+  "pt": [
+   300,
+   36
+  ],
+  "label": [
+   574,
+   35
+  ],
+  "orig": [
+   263,
+   27
+  ],
+  "forms": [
+   "crani/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-crani/o",
+  "t": "crani/o",
+  "m": "Cranium",
+  "a": "القحف",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-cranium"
+  ],
+  "sound": "3a4c08eaab13",
+  "root": "crani"
+ },
+ {
+  "id": "269-cervical vertebra",
+  "t": "Cervical vertebra",
+  "m": "Skeletal system",
+  "a": "فقرة عنقية",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "15702f9fc2c1",
+  "num": 2,
+  "pt": [
+   300,
+   108
+  ],
+  "label": [
+   574,
+   89
+  ],
+  "orig": [
+   261,
+   124
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "269-clavicle",
+  "t": "Clavicle",
+  "m": "clavicul/o",
+  "a": "الترقوة",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "235a6e007a6d",
+  "num": 3,
+  "pt": [
+   348,
+   130
+  ],
+  "label": [
+   574,
+   133
+  ],
+  "orig": [
+   310,
+   145
+  ],
+  "forms": [
+   "clavicul/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-clavicul/o",
+  "t": "clavicul/o",
+  "m": "Clavicle",
+  "a": "الترقوة",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-clavicle"
+  ],
+  "sound": "71688f7f42e7",
+  "root": "clavicul"
+ },
+ {
+  "id": "269-scapula",
+  "t": "Scapula",
+  "m": "scapul/o",
+  "a": "لوح الكتف",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "691c579b1134",
+  "num": 4,
+  "pt": [
+   370,
+   159
+  ],
+  "label": [
+   574,
+   176
+  ],
+  "orig": [
+   343,
+   173
+  ],
+  "forms": [
+   "scapul/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-scapul/o",
+  "t": "scapul/o",
+  "m": "Scapula",
+  "a": "لوح الكتف",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-scapula"
+  ],
+  "sound": "cfbc2feb16eb",
+  "root": "scapul"
+ },
+ {
+  "id": "269-ribs",
+  "t": "Ribs",
+  "m": "cost/o",
+  "a": "الأضلاع",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "381b42bcd3bc",
+  "num": 5,
+  "pt": [
+   346,
+   199
+  ],
+  "label": [
+   574,
+   214
+  ],
+  "orig": [
+   329,
+   201
+  ],
+  "forms": [
+   "cost/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-cost/o",
+  "t": "cost/o",
+  "m": "Ribs",
+  "a": "الأضلاع",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-ribs"
+  ],
+  "sound": "2e2d05ecdf44",
+  "root": "cost"
+ },
+ {
+  "id": "269-sternum",
+  "t": "Sternum",
+  "m": "stern/o",
+  "a": "عظم القص",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "80169325328d",
+  "num": 6,
+  "pt": [
+   300,
+   172
+  ],
+  "label": [
+   26,
+   160
+  ],
+  "orig": [
+   255,
+   197
+  ],
+  "forms": [
+   "stern/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-stern/o",
+  "t": "stern/o",
+  "m": "Sternum",
+  "a": "عظم القص",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-sternum"
+  ],
+  "sound": "b9867e0be134",
+  "root": "stern"
+ },
+ {
+  "id": "269-xiphoid process",
+  "t": "Xiphoid process",
+  "m": "Skeletal system",
+  "a": "الناتئ الرهابي",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "832da37bad01",
+  "num": 7,
+  "pt": [
+   300,
+   219
+  ],
+  "label": [
+   26,
+   215
+  ],
+  "orig": [
+   258,
+   236
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "269-thoracic vertebra",
+  "t": "Thoracic vertebra",
+  "m": "Skeletal system",
+  "a": "فقرة صدرية",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "8240765a6120",
+  "num": 8,
+  "pt": [
+   300,
+   238
+  ],
+  "label": [
+   574,
+   287
+  ],
+  "orig": [
+   262,
+   249
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "269-lumbar vertebra",
+  "t": "Lumbar vertebra",
+  "m": "Skeletal system",
+  "a": "فقرة قطنية",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "0973a268dc0c",
+  "num": 9,
+  "pt": [
+   300,
+   273
+  ],
+  "label": [
+   26,
+   267
+  ],
+  "orig": [
+   262,
+   288
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "269-humerus",
+  "t": "Humerus",
+  "m": "humer/o",
+  "a": "عظم العضد",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "5cf559ac74b2",
+  "num": 10,
+  "pt": [
+   394,
+   221
+  ],
+  "label": [
+   574,
+   251
+  ],
+  "orig": [
+   362,
+   270
+  ],
+  "forms": [
+   "humer/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-humer/o",
+  "t": "humer/o",
+  "m": "Humerus",
+  "a": "عظم العضد",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-humerus"
+  ],
+  "sound": "d25696391b16",
+  "root": "humer"
+ },
+ {
+  "id": "269-ulna",
+  "t": "Ulna",
+  "m": "uln/o",
+  "a": "الزند",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "fd7dcd661713",
+  "num": 11,
+  "pt": [
+   411,
+   319
+  ],
+  "label": [
+   574,
+   332
+  ],
+  "orig": [
+   372,
+   345
+  ],
+  "forms": [
+   "uln/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-uln/o",
+  "t": "uln/o",
+  "m": "Ulna",
+  "a": "الزند",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-ulna"
+  ],
+  "sound": "4021a48ad952",
+  "root": "uln"
+ },
+ {
+  "id": "269-radius",
+  "t": "Radius",
+  "m": "radi/o",
+  "a": "الكعبرة",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "ef7eea16aa4e",
+  "num": 12,
+  "pt": [
+   433,
+   333
+  ],
+  "label": [
+   574,
+   373
+  ],
+  "orig": [
+   389,
+   347
+  ],
+  "forms": [
+   "radi/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-radi/o",
+  "t": "radi/o",
+  "m": "Radius",
+  "a": "الكعبرة",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-radius"
+  ],
+  "sound": "cba4cc8cbdf3",
+  "root": "radi"
+ },
+ {
+  "id": "269-pelvis",
+  "t": "Pelvis",
+  "m": "Bones of the hip",
+  "a": "الحوض",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "7a21c2866f6c",
+  "num": 13,
+  "pt": [
+   233,
+   303
+  ],
+  "label": [
+   26,
+   310
+  ],
+  "orig": [
+   139,
+   373
+  ],
+  "forms": [
+   "pelv/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-pelv/o",
+  "t": "pelv/o",
+  "m": "Pelvis",
+  "a": "الحوض",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-pelvis"
+  ],
+  "sound": "2eac48843409",
+  "root": "pelv"
+ },
+ {
+  "id": "269-ilium",
+  "t": "Ilium",
+  "m": "Skeletal system",
+  "a": "الحرقفة",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "3bc8e9dfb2d3",
+  "num": 14,
+  "pt": [
+   262,
+   322
+  ],
+  "label": [
+   26,
+   348
+  ],
+  "orig": [
+   207,
+   346
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "269-pubis",
+  "t": "Pubis",
+  "m": "Skeletal system",
+  "a": "العانة",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "de9b998cabcf",
+  "num": 15,
+  "pt": [
+   286,
+   358
+  ],
+  "label": [
+   26,
+   387
+  ],
+  "orig": [
+   229,
+   390
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "269-ischium",
+  "t": "Ischium",
+  "m": "Skeletal system",
+  "a": "الإسك",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "a8ee4e3a0173",
+  "num": 16,
+  "pt": [
+   257,
+   369
+  ],
+  "label": [
+   26,
+   426
+  ],
+  "orig": [
+   223,
+   399
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "269-sacrum",
+  "t": "Sacrum",
+  "m": "sacr/o",
+  "a": "العجز",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "0e47403ee786",
+  "num": 17,
+  "pt": [
+   300,
+   323
+  ],
+  "label": [
+   574,
+   411
+  ],
+  "orig": [
+   262,
+   369
+  ],
+  "forms": [
+   "sacr/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-sacr/o",
+  "t": "sacr/o",
+  "m": "Sacrum",
+  "a": "العجز",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-sacrum"
+  ],
+  "sound": "8afd68e5a8d8",
+  "root": "sacr"
+ },
+ {
+  "id": "269-carpals",
+  "t": "Carpals",
+  "m": "carp/o",
+  "a": "عظام الرسغ",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "6214e0b30cea",
+  "num": 18,
+  "pt": [
+   434,
+   381
+  ],
+  "label": [
+   574,
+   452
+  ],
+  "orig": [
+   398,
+   411
+  ],
+  "forms": [
+   "carp/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-carp/o",
+  "t": "carp/o",
+  "m": "Carpals",
+  "a": "عظام الرسغ",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-carpals"
+  ],
+  "sound": "9d505f7c57cd",
+  "root": "carp"
+ },
+ {
+  "id": "269-metacarpals",
+  "t": "Metacarpals",
+  "m": "Hand bones beyond the wrist",
+  "a": "عظام مشط اليد",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "7c3c983e2738",
+  "num": 19,
+  "pt": [
+   446,
+   401
+  ],
+  "label": [
+   574,
+   491
+  ],
+  "orig": [
+   402,
+   434
+  ],
+  "forms": [
+   "metacarp/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-metacarp/o",
+  "t": "metacarp/o",
+  "m": "Metacarpals",
+  "a": "عظام مشط اليد",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-metacarpals"
+  ],
+  "sound": "bd6ea78739aa",
+  "root": "metacarp"
+ },
+ {
+  "id": "269-phalanges",
+  "t": "Phalanges",
+  "m": "phalang/o",
+  "a": "السلاميات",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "15b3d753b7c1",
+  "num": 20,
+  "pt": [
+   449,
+   436
+  ],
+  "label": [
+   574,
+   530
+  ],
+  "orig": [
+   414,
+   471
+  ],
+  "forms": [
+   "phalang/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-phalang/o",
+  "t": "phalang/o",
+  "m": "Phalanges",
+  "a": "السلاميات",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-phalanges"
+  ],
+  "sound": "e86ffb815b20",
+  "root": "phalang"
+ },
+ {
+  "id": "269-femur",
+  "t": "Femur",
+  "m": "femor/o",
+  "a": "عظم الفخذ",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "83bb49896446",
+  "num": 21,
+  "pt": [
+   256,
+   454
+  ],
+  "label": [
+   26,
+   467
+  ],
+  "orig": [
+   214,
+   511
+  ],
+  "forms": [
+   "femor/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-femor/o",
+  "t": "femor/o",
+  "m": "Femur",
+  "a": "عظم الفخذ",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-femur"
+  ],
+  "sound": "00db3e8969e4",
+  "root": "femor"
+ },
+ {
+  "id": "269-patella",
+  "t": "Patella",
+  "m": "patell/o",
+  "a": "الرضفة",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "1b3c8bcbca43",
+  "num": 22,
+  "pt": [
+   263,
+   518
+  ],
+  "label": [
+   26,
+   523
+  ],
+  "orig": [
+   220,
+   570
+  ],
+  "forms": [
+   "patell/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-patell/o",
+  "t": "patell/o",
+  "m": "Patella",
+  "a": "الرضفة",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-patella"
+  ],
+  "sound": "cc801ed47de4",
+  "root": "patell"
+ },
+ {
+  "id": "269-tibia",
+  "t": "Tibia",
+  "m": "tibi/o",
+  "a": "الظنبوب",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "41da8bef22aa",
+  "num": 23,
+  "pt": [
+   264,
+   588
+  ],
+  "label": [
+   26,
+   577
+  ],
+  "orig": [
+   225,
+   634
+  ],
+  "forms": [
+   "tibi/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-tibi/o",
+  "t": "tibi/o",
+  "m": "Tibia",
+  "a": "الظنبوب",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-tibia"
+  ],
+  "sound": "f273752d0756",
+  "root": "tibi"
+ },
+ {
+  "id": "269-fibula",
+  "t": "Fibula",
+  "m": "fibul/o, perone/o",
+  "a": "الشظية",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "62d58666c39d",
+  "num": 24,
+  "pt": [
+   246,
+   611
+  ],
+  "label": [
+   26,
+   627
+  ],
+  "orig": [
+   210,
+   689
+  ],
+  "forms": [
+   "fibul/o",
+   "perone/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-fibul/o",
+  "t": "fibul/o",
+  "m": "Fibula",
+  "a": "الشظية",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-fibula"
+  ],
+  "sound": "3e14a08581ef",
+  "root": "fibul"
+ },
+ {
+  "id": "269-perone/o",
+  "t": "perone/o",
+  "m": "Fibula",
+  "a": "الشظية",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-fibula"
+  ],
+  "sound": "eda099398249",
+  "root": "perone"
+ },
+ {
+  "id": "269-medial malleolus",
+  "t": "Medial malleolus",
+  "m": "Skeletal system",
+  "a": "الكعب الإنسي",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "6306675f4723",
+  "num": 25,
+  "pt": [
+   328,
+   668
+  ],
+  "label": [
+   574,
+   658
+  ],
+  "orig": [
+   284,
+   755
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "269-tarsals",
+  "t": "Tarsals",
+  "m": "tars/o",
+  "a": "عظام الرصغ",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "1d1e042a0fa9",
+  "num": 26,
+  "pt": [
+   256,
+   681
+  ],
+  "label": [
+   26,
+   674
+  ],
+  "orig": [
+   225,
+   762
+  ],
+  "forms": [
+   "tars/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-tars/o",
+  "t": "tars/o",
+  "m": "Tarsals",
+  "a": "عظام الرصغ",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-tarsals"
+  ],
+  "sound": "0cc8cedcf600",
+  "root": "tars"
+ },
+ {
+  "id": "269-metatarsals",
+  "t": "Metatarsals",
+  "m": "metatars/o",
+  "a": "عظام مشط القدم",
+  "k": "part",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "12959a4b8055",
+  "num": 27,
+  "pt": [
+   250,
+   705
+  ],
+  "label": [
+   26,
+   719
+  ],
+  "orig": [
+   219,
+   795
+  ],
+  "forms": [
+   "metatars/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "269-metatars/o",
+  "t": "metatars/o",
+  "m": "Metatarsals",
+  "a": "عظام مشط القدم",
+  "k": "form",
+  "pages": [
+   269
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "269-metatarsals"
+  ],
+  "sound": "318b4481dd56",
+  "root": "metatars"
+ },
+ {
+  "id": "279-nose",
+  "t": "Nose",
+  "m": "nas/o, rhin/o",
+  "a": "الأنف",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "1a1f58c9adc7",
+  "num": 1,
+  "pt": [
+   206,
+   105
+  ],
+  "label": [
+   26,
+   103
+  ],
+  "orig": [
+   227,
+   142
+  ],
+  "forms": [
+   "nas/o",
+   "rhin/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-nas/o",
+  "t": "nas/o",
+  "m": "Nose",
+  "a": "الأنف",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-nose"
+  ],
+  "sound": "e2c53426a475",
+  "root": "nas"
+ },
+ {
+  "id": "279-rhin/o",
+  "t": "rhin/o",
+  "m": "Nose",
+  "a": "الأنف",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-nose"
+  ],
+  "sound": "89b418c35bcf",
+  "root": "rhin"
+ },
+ {
+  "id": "279-adenoids",
+  "t": "Adenoids",
+  "m": "adenoid/o",
+  "a": "اللحمية",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "45f262a18dbb",
+  "num": 2,
+  "pt": [
+   305,
+   105
+  ],
+  "label": [
+   574,
+   82
+  ],
+  "orig": [
+   345,
+   153
+  ],
+  "forms": [
+   "adenoid/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-adenoid/o",
+  "t": "adenoid/o",
+  "m": "Adenoids",
+  "a": "اللحمية",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-adenoids"
+  ],
+  "sound": "4d8939fc6097",
+  "root": "adenoid"
+ },
+ {
+  "id": "279-tonsils",
+  "t": "Tonsils",
+  "m": "tonsill/o",
+  "a": "اللوزتان",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "b92371e81256",
+  "num": 3,
+  "pt": [
+   300,
+   139
+  ],
+  "label": [
+   574,
+   142
+  ],
+  "orig": [
+   337,
+   182
+  ],
+  "forms": [
+   "tonsill/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-tonsill/o",
+  "t": "tonsill/o",
+  "m": "Tonsils",
+  "a": "اللوزتان",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-tonsils"
+  ],
+  "sound": "f9b9df441bd2",
+  "root": "tonsill"
+ },
+ {
+  "id": "279-pharynx",
+  "t": "Pharynx",
+  "m": "pharyng/o",
+  "a": "البلعوم",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "e162c7e1662e",
+  "num": 4,
+  "pt": [
+   313,
+   166
+  ],
+  "label": [
+   26,
+   159
+  ],
+  "orig": [
+   340,
+   203
+  ],
+  "forms": [
+   "pharyng/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-pharyng/o",
+  "t": "pharyng/o",
+  "m": "Pharynx",
+  "a": "البلعوم",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-pharynx"
+  ],
+  "sound": "9685369adf6c",
+  "root": "pharyng"
+ },
+ {
+  "id": "279-epiglottis",
+  "t": "Epiglottis",
+  "m": "Flap of cartilage that closes over the trachea during swallowing",
+  "a": "لسان المزمار",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "d3087ada1847",
+  "num": 5,
+  "pt": [
+   288,
+   198
+  ],
+  "label": [
+   574,
+   202
+  ],
+  "orig": [
+   327,
+   218
+  ],
+  "forms": [
+   "epiglott/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-epiglott/o",
+  "t": "epiglott/o",
+  "m": "Epiglottis",
+  "a": "لسان المزمار",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-epiglottis"
+  ],
+  "sound": "15a5f7395b46",
+  "root": "epiglott"
+ },
+ {
+  "id": "279-larynx",
+  "t": "Larynx",
+  "m": "laryng/o",
+  "a": "الحنجرة",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "59bdfa2cad58",
+  "num": 6,
+  "pt": [
+   287,
+   232
+  ],
+  "label": [
+   26,
+   234
+  ],
+  "orig": [
+   335,
+   254
+  ],
+  "forms": [
+   "laryng/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-laryng/o",
+  "t": "laryng/o",
+  "m": "Larynx",
+  "a": "الحنجرة",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-larynx"
+  ],
+  "sound": "3d6c1bd790cb",
+  "root": "laryng"
+ },
+ {
+  "id": "279-trachea",
+  "t": "Trachea",
+  "m": "trache/o",
+  "a": "الرغامى",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "866c2eddff25",
+  "num": 7,
+  "pt": [
+   300,
+   291
+  ],
+  "label": [
+   574,
+   293
+  ],
+  "orig": [
+   343,
+   271
+  ],
+  "forms": [
+   "trache/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-trache/o",
+  "t": "trache/o",
+  "m": "Trachea",
+  "a": "الرغامى",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-trachea"
+  ],
+  "sound": "28ff923eafa6",
+  "root": "trache"
+ },
+ {
+  "id": "279-pleura",
+  "t": "Pleura",
+  "m": "Membrane surrounding the lungs",
+  "a": "غشاء الجنب",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "c75a90145876",
+  "num": 8,
+  "pt": [
+   184,
+   346
+  ],
+  "label": [
+   26,
+   345
+  ],
+  "orig": [
+   234,
+   344
+  ],
+  "forms": [
+   "pleur/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-pleur/o",
+  "t": "pleur/o",
+  "m": "Pleura",
+  "a": "غشاء الجنب",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-pleura"
+  ],
+  "sound": "24070f77bfeb",
+  "root": "pleur"
+ },
+ {
+  "id": "279-pleural space",
+  "t": "Pleural space",
+  "m": "Respiratory system",
+  "a": "الحيز الجنبي",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "9167e580e827",
+  "num": 9,
+  "pt": [
+   159,
+   412
+  ],
+  "label": [
+   26,
+   403
+  ],
+  "orig": [
+   226,
+   383
+  ],
+  "forms": [],
+  "accept": [
+   "pleural cavity"
+  ]
+ },
+ {
+  "id": "279-lung",
+  "t": "Lung",
+  "m": "pneumon/o, pulmon/o",
+  "a": "الرئة",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "633871c42669",
+  "num": 10,
+  "pt": [
+   202,
+   461
+  ],
+  "label": [
+   26,
+   468
+  ],
+  "orig": [
+   247,
+   396
+  ],
+  "forms": [
+   "pneumon/o",
+   "pulmon/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-pneumon/o",
+  "t": "pneumon/o",
+  "m": "Lung",
+  "a": "الرئة",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-lung"
+  ],
+  "sound": "b6dd311089a0",
+  "root": "pneumon"
+ },
+ {
+  "id": "279-pulmon/o",
+  "t": "pulmon/o",
+  "m": "Lung",
+  "a": "الرئة",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-lung"
+  ],
+  "sound": "4208d8dd5969",
+  "root": "pulmon"
+ },
+ {
+  "id": "279-bronchial tubes",
+  "t": "Bronchial tubes",
+  "m": "bronch/o",
+  "a": "الشعب الهوائية",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "4c14db7c98fa",
+  "num": 11,
+  "pt": [
+   342,
+   384
+  ],
+  "label": [
+   574,
+   373
+  ],
+  "orig": [
+   354,
+   381
+  ],
+  "forms": [
+   "bronch/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-bronch/o",
+  "t": "bronch/o",
+  "m": "Bronchial tubes",
+  "a": "الشعب الهوائية",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-bronchial tubes"
+  ],
+  "sound": "5290d8ed6226",
+  "root": "bronch"
+ },
+ {
+  "id": "279-bronchiole",
+  "t": "Bronchiole",
+  "m": "bronchiol/o",
+  "a": "قصيبة هوائية",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "269c5bb7b0a7",
+  "num": 12,
+  "pt": [
+   218,
+   502
+  ],
+  "label": [
+   26,
+   525
+  ],
+  "orig": [
+   244,
+   447
+  ],
+  "forms": [
+   "bronchiol/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-bronchiol/o",
+  "t": "bronchiol/o",
+  "m": "Bronchiole",
+  "a": "قصيبة هوائية",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-bronchiole"
+  ],
+  "sound": "dd8c34166138",
+  "root": "bronchiol"
+ },
+ {
+  "id": "279-heart",
+  "t": "Heart",
+  "m": "Respiratory system",
+  "a": "القلب",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "ef8201e13a29",
+  "num": 13,
+  "pt": [
+   308,
+   492
+  ],
+  "label": [
+   574,
+   493
+  ],
+  "orig": [
+   365,
+   470
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "279-diaphragm",
+  "t": "Diaphragm",
+  "m": "Muscle between the thoracic and abdominal cavities",
+  "a": "الحجاب الحاجز",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "c442260cbc09",
+  "num": 14,
+  "pt": [
+   254,
+   568
+  ],
+  "label": [
+   26,
+   610
+  ],
+  "orig": [
+   213,
+   561
+  ],
+  "forms": [
+   "phren/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "279-phren/o",
+  "t": "phren/o",
+  "m": "Diaphragm",
+  "a": "الحجاب الحاجز",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-diaphragm"
+  ],
+  "sound": "470670673054",
+  "root": "phren"
+ },
+ {
+  "id": "279-alveoli",
+  "t": "Alveoli",
+  "m": "alveol/o",
+  "a": "الحويصلات الهوائية",
+  "k": "part",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "c9a277093218",
+  "num": 15,
+  "pt": [
+   432,
+   667
+  ],
+  "label": [
+   574,
+   706
+  ],
+  "orig": [
+   406,
+   613
+  ],
+  "forms": [
+   "alveol/o"
+  ],
+  "accept": [
+   "air sacs",
+   "Alveoli or air sacs"
+  ]
+ },
+ {
+  "id": "279-alveol/o",
+  "t": "alveol/o",
+  "m": "Alveoli",
+  "a": "الحويصلات الهوائية",
+  "k": "form",
+  "pages": [
+   279
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "279-alveoli"
+  ],
+  "sound": "0b221232c2ec",
+  "root": "alveol"
+ },
+ {
+  "id": "289-adrenal gland",
+  "t": "Adrenal gland",
+  "m": "Urinary system",
+  "a": "الغدة الكظرية",
+  "k": "part",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "4009b87fbe9c",
+  "num": 1,
+  "pt": [
+   380,
+   125
+  ],
+  "label": [
+   574,
+   104
+  ],
+  "orig": [
+   311,
+   96
+  ],
+  "forms": [],
+  "accept": []
+ },
+ {
+  "id": "289-kidney",
+  "t": "Kidney",
+  "m": "nephr/o, ren/o",
+  "a": "الكلية",
+  "k": "part",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "621076bd73dd",
+  "num": 2,
+  "pt": [
+   429,
+   199
+  ],
+  "label": [
+   574,
+   204
+  ],
+  "orig": [
+   356,
+   155
+  ],
+  "forms": [
+   "nephr/o",
+   "ren/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "289-nephr/o",
+  "t": "nephr/o",
+  "m": "Kidney",
+  "a": "الكلية",
+  "k": "form",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "289-kidney"
+  ],
+  "sound": "e52980708816",
+  "root": "nephr"
+ },
+ {
+  "id": "289-ren/o",
+  "t": "ren/o",
+  "m": "Kidney",
+  "a": "الكلية",
+  "k": "form",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "289-kidney"
+  ],
+  "sound": "23c5eb53e3c0",
+  "root": "ren"
+ },
+ {
+  "id": "289-renal pelvis",
+  "t": "Renal pelvis",
+  "m": "pyel/o",
+  "a": "حويضة الكلية",
+  "k": "part",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "b51f98d3d22b",
+  "num": 3,
+  "pt": [
+   380,
+   221
+  ],
+  "label": [
+   574,
+   299
+  ],
+  "orig": [
+   325,
+   156
+  ],
+  "forms": [
+   "pyel/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "289-pyel/o",
+  "t": "pyel/o",
+  "m": "Renal pelvis",
+  "a": "حويضة الكلية",
+  "k": "form",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "289-renal pelvis"
+  ],
+  "sound": "7c6277b951db",
+  "root": "pyel"
+ },
+ {
+  "id": "289-ureters",
+  "t": "Ureters",
+  "m": "Tubes from the kidneys to the bladder",
+  "a": "الحالبان",
+  "k": "part",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "172093ae40c5",
+  "num": 4,
+  "pt": [
+   225,
+   380
+  ],
+  "label": [
+   26,
+   396
+  ],
+  "orig": [
+   206,
+   246
+  ],
+  "forms": [
+   "ureter/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "289-ureter/o",
+  "t": "ureter/o",
+  "m": "Ureters",
+  "a": "الحالبان",
+  "k": "form",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "289-ureters"
+  ],
+  "sound": "25522a849aa4",
+  "root": "ureter"
+ },
+ {
+  "id": "289-urinary bladder",
+  "t": "Urinary bladder",
+  "m": "Organ that releases urine to the urethra",
+  "a": "المثانة البولية",
+  "k": "part",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "8dcdc4858532",
+  "num": 5,
+  "pt": [
+   310,
+   571
+  ],
+  "label": [
+   574,
+   561
+  ],
+  "orig": [
+   267,
+   454
+  ],
+  "forms": [
+   "cyst/o",
+   "vesic/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "289-cyst/o",
+  "t": "cyst/o",
+  "m": "Urinary bladder",
+  "a": "المثانة البولية",
+  "k": "form",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "289-urinary bladder"
+  ],
+  "sound": "bb80045fb7b9",
+  "root": "cyst"
+ },
+ {
+  "id": "289-vesic/o",
+  "t": "vesic/o",
+  "m": "Urinary bladder",
+  "a": "المثانة البولية",
+  "k": "form",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "289-urinary bladder"
+  ],
+  "sound": "97ea4d7e0a4a",
+  "root": "vesic"
+ },
+ {
+  "id": "289-urethra",
+  "t": "Urethra",
+  "m": "Tube from the bladder to the outside of the body",
+  "a": "الإحليل",
+  "k": "part",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [],
+  "sound": "a525d214895a",
+  "num": 6,
+  "pt": [
+   300,
+   680
+  ],
+  "label": [
+   574,
+   697
+  ],
+  "orig": [
+   263,
+   504
+  ],
+  "forms": [
+   "urethr/o"
+  ],
+  "accept": []
+ },
+ {
+  "id": "289-urethr/o",
+  "t": "urethr/o",
+  "m": "Urethra",
+  "a": "الإحليل",
+  "k": "form",
+  "pages": [
+   289
+  ],
+  "ch": [
+   6
+  ],
+  "ex": [
+   "289-urethra"
+  ],
+  "sound": "c2d67e186a87",
+  "root": "urethr"
+ }
+]
