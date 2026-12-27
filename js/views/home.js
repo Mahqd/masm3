@@ -48,7 +48,7 @@ export function renderHome(container) {
       href: '#/image-mcq',
       title: 'اختبار الصور والاختيار من متعدد',
       desc: 'اختر الجهاز التشريحي، وحدد المصطلح الصحيح لكل رقم على الرسم الأصلي مع التكبير والتحريك.',
-      meta: '6 رسومات • 85 جزءًا تشريحيًا',
+      meta: `${manifest.counts.total_diagrams} رسومات • ${manifest.counts.total_diagram_labels} أجزاء تشريحية`,
       icon: 'image',
       tone: 'is-emerald',
     },

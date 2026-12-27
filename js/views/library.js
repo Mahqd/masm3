@@ -10,7 +10,7 @@ import { matchesSearch, escapeHtml } from '../utils/arabicSearch.js';
 const PAGE_SIZE = 40;
 
 export function renderLibrary(container) {
-  const { manifest, terms, abbreviations } = getData();
+  const { manifest, terms, abbreviations, diagrams } = getData();
   const prefs = store.getPrefs();
   const toggles = { ...prefs.libraryToggles };
 
@@ -79,7 +79,7 @@ export function renderLibrary(container) {
         </div>
         <a href="#/diagrams" class="btn btn-secondary">
           ${icon('anatomy')}
-          <span>الرسومات التشريحية التعليمية (6)</span>
+          <span>الرسومات التشريحية التعليمية (${diagrams.length})</span>
         </a>
       </div>
 

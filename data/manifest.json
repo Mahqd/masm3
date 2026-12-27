@@ -4,7 +4,7 @@
   "institution_ar": "كلية الطب والعلوم الصحية – جامعة بوليتكنك فلسطين",
   "institution_en": "College of Medicine & Health Sciences – Palestine Polytechnic University",
   "source_textbook": "Medical Terminology: A Short Course, 8th Edition — Davi-Ellen Chabner",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "chapters": [
     {
       "id": "ch1",
@@ -49,10 +49,10 @@
     {
       "id": "diagrams",
       "title_en": "Anatomical Diagrams",
-      "title_ar": "الرسومات التشريحية (6 أجهزة)",
-      "pages": "PDF pp. 245, 250, 255, 269, 279, 289",
+      "title_ar": "الرسومات التشريحية (8 أجهزة)",
+      "pages": "PDF pp. 245, 250, 255, 259, 266, 269, 279, 289",
       "short_ar": "التشريح",
-      "count": 82
+      "count": 100
     },
     {
       "id": "abbreviations",
@@ -94,12 +94,12 @@
     }
   ],
   "counts": {
-    "total_terms": 893,
+    "total_terms": 909,
     "promoted_examples": 259,
     "total_abbreviations": 75,
-    "total_diagrams": 6,
-    "total_diagram_labels": 85,
-    "unique_audio_clips_per_voice": 957,
-    "total_audio_files_4_voices": 3828
+    "total_diagrams": 8,
+    "total_diagram_labels": 106,
+    "unique_audio_clips_per_voice": 973,
+    "total_audio_files_4_voices": 3892
   }
 }

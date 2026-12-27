@@ -260,7 +260,7 @@ export function renderDiagramSelector(container, {
         <span class="selector-title">اختر الأجهزة التشريحية المطلوبة</span>
         <div class="selector-actions">
           <button type="button" class="btn btn-secondary btn-sm" data-act="select-all">
-            ${allSelected ? 'إلغاء تحديد الكل' : 'تحديد جميع الأجهزة (6)'}
+            ${allSelected ? 'إلغاء تحديد الكل' : `تحديد جميع الأجهزة (${diagrams.length})`}
           </button>
         </div>
       </div>

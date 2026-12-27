@@ -2422,5 +2422,618 @@
         }
       }
     ]
+  },
+  {
+    "id": "female_reproductive",
+    "title_en": "Female Reproductive System",
+    "title_ar": "الجهاز التناسلي الأنثوي",
+    "subtitle_en": "Anatomy (Reproductive Tract & Breast)",
+    "pdf_page": 259,
+    "width": 1184,
+    "height": 1620,
+    "study_image": "./images/diagrams/female_reproductive_study.webp",
+    "quiz_image": "./images/diagrams/female_reproductive_quiz.webp",
+    "labels": [
+      {
+        "number": 1,
+        "term": "Fallopian tube",
+        "accepted_terms": [
+          "Fallopian tube",
+          "Fallopian tubes",
+          "Uterine tube"
+        ],
+        "combining_forms": "salping/o",
+        "label_pos": {
+          "x": 1062,
+          "y": 28
+        },
+        "target_pos": {
+          "x": 1080,
+          "y": 162
+        },
+        "hit_area": {
+          "x": 760,
+          "y": 100,
+          "w": 415,
+          "h": 190
+        },
+        "meaning_en": "Tube through which an egg cell (ovum) travels from the ovary to the uterus.",
+        "meaning_ar": "قناة فالوب (الأنبوب الرحمي)",
+        "pronunciation_guide": "fah-LO-pe-an toob",
+        "term_id": "t_0894",
+        "audio_id": "a_0958"
+      },
+      {
+        "number": 2,
+        "term": "Uterus",
+        "accepted_terms": [
+          "Uterus",
+          "Womb"
+        ],
+        "combining_forms": "hyster/o, metri/o, uter/o",
+        "label_pos": {
+          "x": 304,
+          "y": 414
+        },
+        "target_pos": {
+          "x": 582,
+          "y": 326
+        },
+        "hit_area": {
+          "x": 420,
+          "y": 100,
+          "w": 325,
+          "h": 490
+        },
+        "meaning_en": "Muscular organ in a female that holds and provides nourishment for the developing fetus; the WOMB.",
+        "meaning_ar": "الرحم",
+        "pronunciation_guide": "U-ter-us",
+        "term_id": "t_0895",
+        "audio_id": "a_0959"
+      },
+      {
+        "number": 3,
+        "term": "Cervix",
+        "accepted_terms": [
+          "Cervix"
+        ],
+        "combining_forms": "cervic/o",
+        "label_pos": {
+          "x": 314,
+          "y": 618
+        },
+        "target_pos": {
+          "x": 582,
+          "y": 548
+        },
+        "hit_area": {
+          "x": 535,
+          "y": 515,
+          "w": 95,
+          "h": 85
+        },
+        "meaning_en": "The lower portion (neck) of the uterus opening to the vagina.",
+        "meaning_ar": "عنق الرحم",
+        "pronunciation_guide": "SER-viks",
+        "term_id": "t_0209",
+        "audio_id": "a_0277"
+      },
+      {
+        "number": 4,
+        "term": "Vagina",
+        "accepted_terms": [
+          "Vagina"
+        ],
+        "combining_forms": "colp/o, vagin/o",
+        "label_pos": {
+          "x": 314,
+          "y": 692
+        },
+        "target_pos": {
+          "x": 582,
+          "y": 692
+        },
+        "hit_area": {
+          "x": 485,
+          "y": 615,
+          "w": 190,
+          "h": 165
+        },
+        "meaning_en": "Muscular passageway from the uterus to the outside of the body.",
+        "meaning_ar": "المهبل",
+        "pronunciation_guide": "vah-JI-nah",
+        "term_id": "t_0896",
+        "audio_id": "a_0960"
+      },
+      {
+        "number": 5,
+        "term": "Ovum",
+        "accepted_terms": [
+          "Ovum",
+          "Egg cell",
+          "Egg"
+        ],
+        "combining_forms": "o/o",
+        "label_pos": {
+          "x": 975,
+          "y": 462
+        },
+        "target_pos": {
+          "x": 974,
+          "y": 401
+        },
+        "hit_area": {
+          "x": 955,
+          "y": 385,
+          "w": 42,
+          "h": 42
+        },
+        "meaning_en": "Egg cell (plural: ova [O-vah]).",
+        "meaning_ar": "البويضة",
+        "pronunciation_guide": "O-vum",
+        "term_id": "t_0897",
+        "audio_id": "a_0961"
+      },
+      {
+        "number": 6,
+        "term": "Ovary",
+        "accepted_terms": [
+          "Ovary",
+          "Ovaries"
+        ],
+        "combining_forms": "oophor/o, ovari/o",
+        "label_pos": {
+          "x": 948,
+          "y": 558
+        },
+        "target_pos": {
+          "x": 861,
+          "y": 355
+        },
+        "hit_area": {
+          "x": 820,
+          "y": 275,
+          "w": 195,
+          "h": 130
+        },
+        "meaning_en": "One of two organs in the female abdomen that produces egg cells and female hormones.",
+        "meaning_ar": "المبيض",
+        "pronunciation_guide": "O-vah-re",
+        "term_id": "t_0898",
+        "audio_id": "a_0962"
+      },
+      {
+        "number": 7,
+        "term": "Lymph nodes",
+        "accepted_terms": [
+          "Lymph nodes",
+          "Lymph node"
+        ],
+        "combining_forms": "",
+        "label_pos": {
+          "x": 764,
+          "y": 1212
+        },
+        "target_pos": {
+          "x": 694,
+          "y": 1236
+        },
+        "hit_area": {
+          "x": 255,
+          "y": 830,
+          "w": 580,
+          "h": 420
+        },
+        "meaning_en": "Stationary collection of lymph cells, found all over the body. Lymph nodes are sometimes called lymph “glands.”",
+        "meaning_ar": "العقد اللمفاوية",
+        "pronunciation_guide": "limf node",
+        "term_id": "t_0899",
+        "audio_id": "a_0963"
+      },
+      {
+        "number": 8,
+        "term": "Milk glands",
+        "accepted_terms": [
+          "Milk glands",
+          "Milk gland",
+          "Mammary glands"
+        ],
+        "combining_forms": "",
+        "label_pos": {
+          "x": 712,
+          "y": 1302
+        },
+        "target_pos": {
+          "x": 648,
+          "y": 1302
+        },
+        "hit_area": {
+          "x": 320,
+          "y": 1120,
+          "w": 355,
+          "h": 360
+        },
+        "meaning_en": "Glandular tissue within the breast that produces milk after delivery of an infant.",
+        "meaning_ar": "الغدد اللبنية (المُنتجة للحليب)",
+        "pronunciation_guide": "milk glands",
+        "term_id": "t_0900",
+        "audio_id": "a_0964"
+      },
+      {
+        "number": 9,
+        "term": "Mammary papilla (nipple)",
+        "accepted_terms": [
+          "Mammary papilla (nipple)",
+          "Mammary papilla",
+          "Nipple",
+          "Breast nipple"
+        ],
+        "combining_forms": "",
+        "label_pos": {
+          "x": 704,
+          "y": 1364
+        },
+        "target_pos": {
+          "x": 528,
+          "y": 1304
+        },
+        "hit_area": {
+          "x": 485,
+          "y": 1270,
+          "w": 75,
+          "h": 70
+        },
+        "meaning_en": "Breast nipple; raised projection at the center of the areola through which milk leaves the breast.",
+        "meaning_ar": "حلمة الثدي (الحليمة الثديية)",
+        "pronunciation_guide": "MAM-ah-re pah-PIL-ah (NIP-ul)",
+        "term_id": "t_0901",
+        "audio_id": "a_0965"
+      },
+      {
+        "number": 10,
+        "term": "Breast",
+        "accepted_terms": [
+          "Breast",
+          "Breasts"
+        ],
+        "combining_forms": "mamm/o, mast/o",
+        "label_pos": {
+          "x": 694,
+          "y": 1450
+        },
+        "target_pos": {
+          "x": 656,
+          "y": 1410
+        },
+        "hit_area": {
+          "x": 315,
+          "y": 1110,
+          "w": 375,
+          "h": 385
+        },
+        "meaning_en": "One of two glandular organs on the front of the chest. The breasts produce milk after childbirth.",
+        "meaning_ar": "الثدي",
+        "pronunciation_guide": "brest",
+        "term_id": "t_0902",
+        "audio_id": "a_0966"
+      },
+      {
+        "number": 11,
+        "term": "Areola",
+        "accepted_terms": [
+          "Areola"
+        ],
+        "combining_forms": "",
+        "label_pos": {
+          "x": 704,
+          "y": 1564
+        },
+        "target_pos": {
+          "x": 506,
+          "y": 1328
+        },
+        "hit_area": {
+          "x": 470,
+          "y": 1265,
+          "w": 100,
+          "h": 90
+        },
+        "meaning_en": "Dark, pigmented area around the nipple of the breast.",
+        "meaning_ar": "الهالة (المنطقة الداكنة المحيطة بحلمة الثدي)",
+        "pronunciation_guide": "ah-RE-o-lah",
+        "term_id": "t_0903",
+        "audio_id": "a_0967"
+      }
+    ]
+  },
+  {
+    "id": "male_reproductive",
+    "title_en": "Male Reproductive System",
+    "title_ar": "الجهاز التناسلي الذكري",
+    "subtitle_en": "Anatomy",
+    "pdf_page": 266,
+    "width": 1352,
+    "height": 1078,
+    "study_image": "./images/diagrams/male_reproductive_study.webp",
+    "quiz_image": "./images/diagrams/male_reproductive_quiz.webp",
+    "labels": [
+      {
+        "number": 1,
+        "term": "Ureter",
+        "accepted_terms": [
+          "Ureter",
+          "Ureters"
+        ],
+        "combining_forms": "",
+        "label_pos": {
+          "x": 88,
+          "y": 132
+        },
+        "target_pos": {
+          "x": 748,
+          "y": 132
+        },
+        "hit_area": {
+          "x": 710,
+          "y": 10,
+          "w": 85,
+          "h": 360
+        },
+        "meaning_en": "One of two tubes that lead from the kidney to the urinary bladder.",
+        "meaning_ar": "الحالب",
+        "pronunciation_guide": "YOOR-eh-ter or u-RE-ter",
+        "term_id": "t_0904",
+        "audio_id": "a_0968"
+      },
+      {
+        "number": 2,
+        "term": "Urinary bladder",
+        "accepted_terms": [
+          "Urinary bladder",
+          "Bladder"
+        ],
+        "combining_forms": "",
+        "label_pos": {
+          "x": 208,
+          "y": 246
+        },
+        "target_pos": {
+          "x": 520,
+          "y": 396
+        },
+        "hit_area": {
+          "x": 485,
+          "y": 330,
+          "w": 305,
+          "h": 165
+        },
+        "meaning_en": "Muscular sac that holds urine and then releases it to leave the body through the urethra.",
+        "meaning_ar": "المثانة البولية",
+        "pronunciation_guide": "UR-in-air-e BLA-der",
+        "term_id": "t_0650",
+        "audio_id": "a_0820"
+      },
+      {
+        "number": 3,
+        "term": "Prostate gland",
+        "accepted_terms": [
+          "Prostate gland",
+          "Prostate"
+        ],
+        "combining_forms": "prostat/o",
+        "label_pos": {
+          "x": 218,
+          "y": 466
+        },
+        "target_pos": {
+          "x": 668,
+          "y": 546
+        },
+        "hit_area": {
+          "x": 645,
+          "y": 480,
+          "w": 110,
+          "h": 115
+        },
+        "meaning_en": "Exocrine gland that 'stands' before or in front of the urinary bladder in males.",
+        "meaning_ar": "غدة البروستاتا",
+        "pronunciation_guide": "PROS-tayt gland",
+        "term_id": "t_0747",
+        "audio_id": "a_0203"
+      },
+      {
+        "number": 4,
+        "term": "Urethra",
+        "accepted_terms": [
+          "Urethra"
+        ],
+        "combining_forms": "urethr/o",
+        "label_pos": {
+          "x": 216,
+          "y": 558
+        },
+        "target_pos": {
+          "x": 446,
+          "y": 608
+        },
+        "hit_area": {
+          "x": 275,
+          "y": 555,
+          "w": 420,
+          "h": 85
+        },
+        "meaning_en": "Tube that carries urine from the urinary bladder to the outside of the body.",
+        "meaning_ar": "الإحليل (مجرى البول)",
+        "pronunciation_guide": "u-RE-thrah",
+        "term_id": "t_0651",
+        "audio_id": "a_0821"
+      },
+      {
+        "number": 5,
+        "term": "Vas deferens",
+        "accepted_terms": [
+          "Vas deferens"
+        ],
+        "combining_forms": "vas/o",
+        "label_pos": {
+          "x": 216,
+          "y": 642
+        },
+        "target_pos": {
+          "x": 478,
+          "y": 642
+        },
+        "hit_area": {
+          "x": 410,
+          "y": 345,
+          "w": 145,
+          "h": 370
+        },
+        "meaning_en": "One of two tubes that carry sperm from the testes to the urethra for ejaculation.",
+        "meaning_ar": "الأسهر (القناة الناقلة للمني)",
+        "pronunciation_guide": "vas DEF-er-enz",
+        "term_id": "t_0905",
+        "audio_id": "a_0969"
+      },
+      {
+        "number": 6,
+        "term": "Penis",
+        "accepted_terms": [
+          "Penis"
+        ],
+        "combining_forms": "balan/o",
+        "label_pos": {
+          "x": 212,
+          "y": 730
+        },
+        "target_pos": {
+          "x": 276,
+          "y": 730
+        },
+        "hit_area": {
+          "x": 255,
+          "y": 545,
+          "w": 175,
+          "h": 330
+        },
+        "meaning_en": "External male organ containing the urethra, through which both urine and semen (sperm cells and fluid) leave the body.",
+        "meaning_ar": "القضيب",
+        "pronunciation_guide": "PE-nis",
+        "term_id": "t_0906",
+        "audio_id": "a_0970"
+      },
+      {
+        "number": 7,
+        "term": "Scrotum",
+        "accepted_terms": [
+          "Scrotum"
+        ],
+        "combining_forms": "scrot/o",
+        "label_pos": {
+          "x": 212,
+          "y": 944
+        },
+        "target_pos": {
+          "x": 402,
+          "y": 874
+        },
+        "hit_area": {
+          "x": 370,
+          "y": 705,
+          "w": 175,
+          "h": 225
+        },
+        "meaning_en": "Sac on the outside of the body that contains the testes.",
+        "meaning_ar": "كيس الصفن",
+        "pronunciation_guide": "SKRO-tum",
+        "term_id": "t_0907",
+        "audio_id": "a_0971"
+      },
+      {
+        "number": 8,
+        "term": "Testis (Testicle)",
+        "accepted_terms": [
+          "Testis (Testicle)",
+          "Testis",
+          "Testicle",
+          "Testes",
+          "Testicles"
+        ],
+        "combining_forms": "orch/o, orchi/o, orchid/o",
+        "label_pos": {
+          "x": 342,
+          "y": 1034
+        },
+        "target_pos": {
+          "x": 446,
+          "y": 868
+        },
+        "hit_area": {
+          "x": 390,
+          "y": 735,
+          "w": 125,
+          "h": 165
+        },
+        "meaning_en": "One of two paired male organs in the scrotal sac. The testes (plural) produce sperm cells and male hormone (testosterone). Also called a testicle.",
+        "meaning_ar": "الخصية",
+        "pronunciation_guide": "TES-tis",
+        "term_id": "t_0908",
+        "audio_id": "a_0972"
+      },
+      {
+        "number": 9,
+        "term": "Rectum",
+        "accepted_terms": [
+          "Rectum"
+        ],
+        "combining_forms": "",
+        "label_pos": {
+          "x": 998,
+          "y": 936
+        },
+        "target_pos": {
+          "x": 952,
+          "y": 600
+        },
+        "hit_area": {
+          "x": 840,
+          "y": 355,
+          "w": 185,
+          "h": 345
+        },
+        "meaning_en": "End of the colon. The rectum delivers wastes (feces) to the anus for elimination.",
+        "meaning_ar": "المستقيم",
+        "pronunciation_guide": "REK-tum",
+        "term_id": "t_0597",
+        "audio_id": "a_0773"
+      },
+      {
+        "number": 10,
+        "term": "Glands supplying semen",
+        "accepted_terms": [
+          "Glands supplying semen"
+        ],
+        "combining_forms": "",
+        "label_pos": {
+          "x": 926,
+          "y": 1016
+        },
+        "target_pos": {
+          "x": 788,
+          "y": 528
+        },
+        "hit_area": {
+          "x": 745,
+          "y": 505,
+          "w": 85,
+          "h": 65
+        },
+        "meaning_en": "Glands near the urethra (including the prostate and seminal vesicles) that produce fluid (semen) leaving the body with sperm cells.",
+        "meaning_ar": "الغدد المُفرِزة للسائل المنوي",
+        "pronunciation_guide": "",
+        "term_id": "t_0909",
+        "audio_id": "a_0973"
+      }
+    ]
   }
 ]

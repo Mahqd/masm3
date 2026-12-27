@@ -45,7 +45,7 @@ export function renderSettings(container, { onThemeToggle }) {
         <div class="setting-row">
           <div class="setting-desc">
             <h3>تخزين الرسومات للعمل دون إنترنت</h3>
-            <p>تنزيل جميع الرسومات التشريحية الـ12 (${diagrams.length} أجهزة × نسختين) في ذاكرة المتصفح المؤقتة.</p>
+            <p>تنزيل جميع الرسومات التشريحية الـ${diagrams.length * 2} (${diagrams.length} أجهزة × نسختين) في ذاكرة المتصفح المؤقتة.</p>
           </div>
           <button type="button" class="btn btn-secondary" id="set-precache-btn">
             ${icon('download')}<span>تخزين الرسومات الآن</span>
@@ -93,7 +93,8 @@ export function renderSettings(container, { onThemeToggle }) {
     const urls = diagrams.flatMap((d) => [d.study_image, d.quiz_image]);
     try {
       if ('caches' in window) {
-        const c = await caches.open('masm3-diagrams-v1');
+        await caches.delete('masm3-diagrams-v1').catch(() => {});
+        const c = await caches.open('masm3-media-v2');
         await Promise.all(urls.map((u) => c.add(u).catch(() => {})));
       }
       showToast('تم تخزين جميع الرسومات التشريحية للعمل دون إنترنت.');

@@ -74,7 +74,7 @@ export function renderImageMcqTest(container) {
           <div class="page-title-wrap">
             <a href="#/" class="back-link">${icon('arrowRight')}<span>الرئيسية</span></a>
             <h1 class="page-title">اختبار الصور والاختيار من متعدد</h1>
-            <p class="page-subtitle">تعرّف على الأجزاء التشريحية المرقّمة على الرسومات الست الأصلية واختر المصطلح الإنجليزي الصحيح.</p>
+            <p class="page-subtitle">تعرّف على الأجزاء التشريحية المرقّمة على الرسومات الثماني الأصلية واختر المصطلح الإنجليزي الصحيح.</p>
           </div>
         </div>
 

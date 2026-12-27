@@ -22,7 +22,7 @@ export function renderStudyDiagrams(container) {
           <div class="page-title-wrap">
             <a href="#/library" class="back-link">${icon('arrowRight')}<span>مكتبة المصطلحات</span></a>
             <h1 class="page-title">الرسومات التشريحية التعليمية</h1>
-            <p class="page-subtitle">استعرض الرسومات الست الأصلية مع الأسماء الكاملة والنطق الصوتي لكل جزء.</p>
+            <p class="page-subtitle">استعرض الرسومات الثماني الأصلية مع الأسماء الكاملة والنطق الصوتي لكل جزء.</p>
           </div>
           <div class="row-wrap">
             <a href="#/image-mcq" class="btn btn-secondary btn-sm">اختبار الصور</a>

@@ -6720,19 +6720,26 @@
     "category": "anatomical_term",
     "meaning_en": "The lower portion (neck) of the uterus opening to the vagina.",
     "meaning_ar": "عنق الرحم",
-    "components": "",
+    "components": "cervic/o",
     "notes_en": "Figure 2-11.",
     "pronunciation_guide": "SER-viks",
     "chapters": [
-      "ch2"
+      "ch2",
+      "diagrams"
     ],
     "sources": [
       {
         "chapter": "ch2",
         "pdf_page": 79
+      },
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
       }
     ],
-    "diagrams": [],
+    "diagrams": [
+      "female_reproductive"
+    ],
     "audio_id": "a_0277",
     "tts_text": "cervix",
     "examples": []
@@ -17530,10 +17537,15 @@
       {
         "chapter": "diagrams",
         "pdf_page": 250
+      },
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
       }
     ],
     "diagrams": [
-      "digestive"
+      "digestive",
+      "male_reproductive"
     ],
     "audio_id": "a_0773",
     "tts_text": "Rectum",
@@ -18860,10 +18872,15 @@
       {
         "chapter": "diagrams",
         "pdf_page": 289
+      },
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
       }
     ],
     "diagrams": [
-      "urinary"
+      "urinary",
+      "male_reproductive"
     ],
     "audio_id": "a_0820",
     "tts_text": "Urinary bladder",
@@ -18885,10 +18902,15 @@
       {
         "chapter": "diagrams",
         "pdf_page": 289
+      },
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
       }
     ],
     "diagrams": [
-      "urinary"
+      "urinary",
+      "male_reproductive"
     ],
     "audio_id": "a_0821",
     "tts_text": "Urethra",
@@ -21144,15 +21166,22 @@
     "notes_en": "Example term from pro- (CH1, PDF p. 34)",
     "pronunciation_guide": "PROS-tayt gland",
     "chapters": [
-      "ch1"
+      "ch1",
+      "diagrams"
     ],
     "sources": [
       {
         "chapter": "ch1",
         "pdf_page": 34
+      },
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
       }
     ],
-    "diagrams": [],
+    "diagrams": [
+      "male_reproductive"
+    ],
     "audio_id": "a_0203",
     "tts_text": "prostate gland",
     "examples": []
@@ -24528,6 +24557,406 @@
     "diagrams": [],
     "audio_id": "a_0741",
     "tts_text": "vasculitis",
+    "examples": []
+  },
+  {
+    "id": "t_0894",
+    "term": "Fallopian tube",
+    "category": "anatomical_term",
+    "meaning_en": "Tube through which an egg cell (ovum) travels from the ovary to the uterus.",
+    "meaning_ar": "قناة فالوب (الأنبوب الرحمي)",
+    "components": "salping/o",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259) | Combining form(s): salping/o",
+    "pronunciation_guide": "fah-LO-pe-an toob",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0958",
+    "tts_text": "fallopian tube",
+    "examples": []
+  },
+  {
+    "id": "t_0895",
+    "term": "Uterus",
+    "category": "anatomical_term",
+    "meaning_en": "Muscular organ in a female that holds and provides nourishment for the developing fetus; the WOMB.",
+    "meaning_ar": "الرحم",
+    "components": "hyster/o, metri/o, uter/o",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259) | Combining form(s): hyster/o, metri/o, uter/o",
+    "pronunciation_guide": "U-ter-us",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0959",
+    "tts_text": "uterus",
+    "examples": []
+  },
+  {
+    "id": "t_0896",
+    "term": "Vagina",
+    "category": "anatomical_term",
+    "meaning_en": "Muscular passageway from the uterus to the outside of the body.",
+    "meaning_ar": "المهبل",
+    "components": "colp/o, vagin/o",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259) | Combining form(s): colp/o, vagin/o",
+    "pronunciation_guide": "vah-JI-nah",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0960",
+    "tts_text": "vagina",
+    "examples": []
+  },
+  {
+    "id": "t_0897",
+    "term": "Ovum",
+    "category": "anatomical_term",
+    "meaning_en": "Egg cell (plural: ova [O-vah]).",
+    "meaning_ar": "البويضة",
+    "components": "o/o",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259) | Combining form(s): o/o",
+    "pronunciation_guide": "O-vum",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0961",
+    "tts_text": "ovum",
+    "examples": []
+  },
+  {
+    "id": "t_0898",
+    "term": "Ovary",
+    "category": "anatomical_term",
+    "meaning_en": "One of two organs in the female abdomen that produces egg cells and female hormones.",
+    "meaning_ar": "المبيض",
+    "components": "oophor/o, ovari/o",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259) | Combining form(s): oophor/o, ovari/o",
+    "pronunciation_guide": "O-vah-re",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0962",
+    "tts_text": "ovary",
+    "examples": []
+  },
+  {
+    "id": "t_0899",
+    "term": "Lymph nodes",
+    "category": "anatomical_term",
+    "meaning_en": "Stationary collection of lymph cells, found all over the body. Lymph nodes are sometimes called lymph “glands.”",
+    "meaning_ar": "العقد اللمفاوية",
+    "components": "",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259)",
+    "pronunciation_guide": "limf node",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0963",
+    "tts_text": "lymph nodes",
+    "examples": []
+  },
+  {
+    "id": "t_0900",
+    "term": "Milk glands",
+    "category": "anatomical_term",
+    "meaning_en": "Glandular tissue within the breast that produces milk after delivery of an infant.",
+    "meaning_ar": "الغدد اللبنية (المُنتجة للحليب)",
+    "components": "",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259)",
+    "pronunciation_guide": "milk glands",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0964",
+    "tts_text": "milk glands",
+    "examples": []
+  },
+  {
+    "id": "t_0901",
+    "term": "Mammary papilla (nipple)",
+    "category": "anatomical_term",
+    "meaning_en": "Breast nipple; raised projection at the center of the areola through which milk leaves the breast.",
+    "meaning_ar": "حلمة الثدي (الحليمة الثديية)",
+    "components": "",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259)",
+    "pronunciation_guide": "MAM-ah-re pah-PIL-ah (NIP-ul)",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0965",
+    "tts_text": "mammary papilla, nipple",
+    "examples": []
+  },
+  {
+    "id": "t_0902",
+    "term": "Breast",
+    "category": "anatomical_term",
+    "meaning_en": "One of two glandular organs on the front of the chest. The breasts produce milk after childbirth.",
+    "meaning_ar": "الثدي",
+    "components": "mamm/o, mast/o",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259) | Combining form(s): mamm/o, mast/o",
+    "pronunciation_guide": "brest",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0966",
+    "tts_text": "breast",
+    "examples": []
+  },
+  {
+    "id": "t_0903",
+    "term": "Areola",
+    "category": "anatomical_term",
+    "meaning_en": "Dark, pigmented area around the nipple of the breast.",
+    "meaning_ar": "الهالة (المنطقة الداكنة المحيطة بحلمة الثدي)",
+    "components": "",
+    "notes_en": "Anatomical Diagram: Female Reproductive System (PDF p. 259)",
+    "pronunciation_guide": "ah-RE-o-lah",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 259
+      }
+    ],
+    "diagrams": [
+      "female_reproductive"
+    ],
+    "audio_id": "a_0967",
+    "tts_text": "areola",
+    "examples": []
+  },
+  {
+    "id": "t_0904",
+    "term": "Ureter",
+    "category": "anatomical_term",
+    "meaning_en": "One of two tubes that lead from the kidney to the urinary bladder.",
+    "meaning_ar": "الحالب",
+    "components": "",
+    "notes_en": "Anatomical Diagram: Male Reproductive System (PDF p. 266)",
+    "pronunciation_guide": "YOOR-eh-ter or u-RE-ter",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
+      }
+    ],
+    "diagrams": [
+      "male_reproductive"
+    ],
+    "audio_id": "a_0968",
+    "tts_text": "ureter",
+    "examples": []
+  },
+  {
+    "id": "t_0905",
+    "term": "Vas deferens",
+    "category": "anatomical_term",
+    "meaning_en": "One of two tubes that carry sperm from the testes to the urethra for ejaculation.",
+    "meaning_ar": "الأسهر (القناة الناقلة للمني)",
+    "components": "vas/o",
+    "notes_en": "Anatomical Diagram: Male Reproductive System (PDF p. 266) | Combining form(s): vas/o",
+    "pronunciation_guide": "vas DEF-er-enz",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
+      }
+    ],
+    "diagrams": [
+      "male_reproductive"
+    ],
+    "audio_id": "a_0969",
+    "tts_text": "vas deferens",
+    "examples": []
+  },
+  {
+    "id": "t_0906",
+    "term": "Penis",
+    "category": "anatomical_term",
+    "meaning_en": "External male organ containing the urethra, through which both urine and semen (sperm cells and fluid) leave the body.",
+    "meaning_ar": "القضيب",
+    "components": "balan/o",
+    "notes_en": "Anatomical Diagram: Male Reproductive System (PDF p. 266) | Combining form(s): balan/o",
+    "pronunciation_guide": "PE-nis",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
+      }
+    ],
+    "diagrams": [
+      "male_reproductive"
+    ],
+    "audio_id": "a_0970",
+    "tts_text": "penis",
+    "examples": []
+  },
+  {
+    "id": "t_0907",
+    "term": "Scrotum",
+    "category": "anatomical_term",
+    "meaning_en": "Sac on the outside of the body that contains the testes.",
+    "meaning_ar": "كيس الصفن",
+    "components": "scrot/o",
+    "notes_en": "Anatomical Diagram: Male Reproductive System (PDF p. 266) | Combining form(s): scrot/o",
+    "pronunciation_guide": "SKRO-tum",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
+      }
+    ],
+    "diagrams": [
+      "male_reproductive"
+    ],
+    "audio_id": "a_0971",
+    "tts_text": "scrotum",
+    "examples": []
+  },
+  {
+    "id": "t_0908",
+    "term": "Testis (Testicle)",
+    "category": "anatomical_term",
+    "meaning_en": "One of two paired male organs in the scrotal sac. The testes (plural) produce sperm cells and male hormone (testosterone). Also called a testicle.",
+    "meaning_ar": "الخصية",
+    "components": "orch/o, orchi/o, orchid/o",
+    "notes_en": "Anatomical Diagram: Male Reproductive System (PDF p. 266) | Combining form(s): orch/o, orchi/o, orchid/o",
+    "pronunciation_guide": "TES-tis",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
+      }
+    ],
+    "diagrams": [
+      "male_reproductive"
+    ],
+    "audio_id": "a_0972",
+    "tts_text": "testis, testicle",
+    "examples": []
+  },
+  {
+    "id": "t_0909",
+    "term": "Glands supplying semen",
+    "category": "anatomical_term",
+    "meaning_en": "Glands near the urethra (including the prostate and seminal vesicles) that produce fluid (semen) leaving the body with sperm cells.",
+    "meaning_ar": "الغدد المُفرِزة للسائل المنوي",
+    "components": "",
+    "notes_en": "Anatomical Diagram: Male Reproductive System (PDF p. 266)",
+    "pronunciation_guide": "",
+    "chapters": [
+      "diagrams"
+    ],
+    "sources": [
+      {
+        "chapter": "diagrams",
+        "pdf_page": 266
+      }
+    ],
+    "diagrams": [
+      "male_reproductive"
+    ],
+    "audio_id": "a_0973",
+    "tts_text": "glands supplying semen",
     "examples": []
   }
 ]
