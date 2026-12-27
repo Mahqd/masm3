@@ -1,0 +1,100 @@
+/* Masm3 | مِسمَع — Design Tokens (Calm Modern Medical Palette) */
+
+:root {
+  /* Light Mode (Default) */
+  --bg: #F5F8FA;
+  --bg-elevated: #EDF4F7;
+  --surface: #FFFFFF;
+  --surface-alt: #F0F6F8;
+  --surface-hover: #E9F2F5;
+
+  --navy: #0D2B45;
+  --navy-soft: #164063;
+  --teal: #0B7E84;
+  --teal-hover: #08676C;
+  --teal-soft: rgba(11, 126, 132, 0.10);
+  --teal-ring: rgba(11, 126, 132, 0.25);
+
+  --emerald: #158C6B;
+  --emerald-soft: rgba(21, 140, 107, 0.11);
+  --emerald-border: rgba(21, 140, 107, 0.45);
+
+  --danger: #C93B47;
+  --danger-soft: rgba(201, 59, 71, 0.10);
+  --danger-border: rgba(201, 59, 71, 0.45);
+
+  --amber: #B77014;
+  --amber-soft: rgba(183, 112, 20, 0.11);
+
+  --ink: #102436;
+  --ink-secondary: #3C5368;
+  --ink-muted: #5A7085;
+  --ink-inverse: #FFFFFF;
+
+  --border: #D9E4EC;
+  --border-strong: #C0D1DE;
+
+  --shadow-xs: 0 1px 2px rgba(13, 43, 69, 0.04);
+  --shadow-sm: 0 2px 8px rgba(13, 43, 69, 0.05), 0 1px 2px rgba(13, 43, 69, 0.04);
+  --shadow-md: 0 8px 24px rgba(13, 43, 69, 0.08), 0 2px 6px rgba(13, 43, 69, 0.04);
+  --shadow-lg: 0 18px 40px rgba(13, 43, 69, 0.12);
+
+  /* Typography */
+  --font-ar: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, sans-serif;
+  --font-en: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing & Radii */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --header-h: 64px;
+  --bottom-nav-h: 64px;
+  --max-w: 1180px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-med: 240ms;
+}
+
+[data-theme="dark"] {
+  --bg: #0A1520;
+  --bg-elevated: #0E1C2B;
+  --surface: #112131;
+  --surface-alt: #16293D;
+  --surface-hover: #1C334B;
+
+  --navy: #E6F1F8;
+  --navy-soft: #B8D2E6;
+  --teal: #2CC4C9;
+  --teal-hover: #47D4D9;
+  --teal-soft: rgba(44, 196, 201, 0.14);
+  --teal-ring: rgba(44, 196, 201, 0.32);
+
+  --emerald: #33C49A;
+  --emerald-soft: rgba(51, 196, 154, 0.14);
+  --emerald-border: rgba(51, 196, 154, 0.50);
+
+  --danger: #F06470;
+  --danger-soft: rgba(240, 100, 112, 0.14);
+  --danger-border: rgba(240, 100, 112, 0.50);
+
+  --amber: #E5A448;
+  --amber-soft: rgba(229, 164, 72, 0.14);
+
+  --ink: #EAF2F8;
+  --ink-secondary: #C0D2E1;
+  --ink-muted: #8FA7BD;
+  --ink-inverse: #091520;
+
+  --border: #20374D;
+  --border-strong: #2E4B67;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.36);
+  --shadow-lg: 0 20px 44px rgba(0, 0, 0, 0.45);
+}

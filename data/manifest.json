@@ -1,0 +1,105 @@
+{
+  "app_name_ar": "مِسمَع",
+  "app_name_en": "Masm3",
+  "institution_ar": "كلية الطب والعلوم الصحية – جامعة بوليتكنك فلسطين",
+  "institution_en": "College of Medicine & Health Sciences – Palestine Polytechnic University",
+  "source_textbook": "Medical Terminology: A Short Course, 8th Edition — Davi-Ellen Chabner",
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "ch1",
+      "title_en": "Basic Word Structure",
+      "title_ar": "البنية الأساسية للمصطلح الطبي",
+      "pages": "PDF pp. 19–35",
+      "short_ar": "الفصل 1",
+      "count": 255
+    },
+    {
+      "id": "ch2",
+      "title_en": "Organization of the Body",
+      "title_ar": "تنظيم الجسم البشري",
+      "pages": "PDF pp. 64–82",
+      "short_ar": "الفصل 2",
+      "count": 135
+    },
+    {
+      "id": "ch3",
+      "title_en": "Suffixes",
+      "title_ar": "اللواحق الطبية",
+      "pages": "PDF pp. 107–123",
+      "short_ar": "الفصل 3",
+      "count": 194
+    },
+    {
+      "id": "ch4",
+      "title_en": "Prefixes",
+      "title_ar": "البوادئ الطبية",
+      "pages": "PDF pp. 154–169",
+      "short_ar": "الفصل 4",
+      "count": 206
+    },
+    {
+      "id": "ch5",
+      "title_en": "Medical Specialists",
+      "title_ar": "التخصصات الطبية والمصطلحات",
+      "pages": "PDF pp. 205, 208–210 (printed 204, 207–209)",
+      "short_ar": "الفصل 5",
+      "count": 107
+    },
+    {
+      "id": "diagrams",
+      "title_en": "Anatomical Diagrams",
+      "title_ar": "الرسومات التشريحية (6 أجهزة)",
+      "pages": "PDF pp. 245, 250, 255, 269, 279, 289",
+      "short_ar": "التشريح",
+      "count": 82
+    },
+    {
+      "id": "abbreviations",
+      "title_en": "Medical Abbreviations",
+      "title_ar": "الاختصارات الطبية (75 اختصارًا)",
+      "pages": "PDF pp. 334–341",
+      "short_ar": "الاختصارات",
+      "count": 75
+    }
+  ],
+  "voices": [
+    {
+      "id": "us-male",
+      "label_ar": "إنجليزي أمريكي — صوت رجالي",
+      "label_en": "American English – Male",
+      "accent": "US",
+      "gender": "male"
+    },
+    {
+      "id": "us-female",
+      "label_ar": "إنجليزي أمريكي — صوت نسائي",
+      "label_en": "American English – Female",
+      "accent": "US",
+      "gender": "female"
+    },
+    {
+      "id": "uk-male",
+      "label_ar": "إنجليزي بريطاني (لندن) — صوت رجالي",
+      "label_en": "British English (London) – Male",
+      "accent": "UK",
+      "gender": "male"
+    },
+    {
+      "id": "uk-female",
+      "label_ar": "إنجليزي بريطاني (لندن) — صوت نسائي",
+      "label_en": "British English (London) – Female",
+      "accent": "UK",
+      "gender": "female"
+    }
+  ],
+  "counts": {
+    "total_terms": 893,
+    "promoted_examples": 259,
+    "total_abbreviations": 75,
+    "total_diagrams": 6,
+    "total_diagram_labels": 85,
+    "unique_audio_clips_per_voice": 957,
+    "total_audio_files_4_voices": 3828
+  }
+}

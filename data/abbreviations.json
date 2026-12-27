@@ -1,0 +1,1666 @@
+[
+  {
+    "id": "abbr_01",
+    "num": 1,
+    "abbr": "AB",
+    "variants": [
+      "AB"
+    ],
+    "full_terms": [
+      "abortion"
+    ],
+    "meaning_en": "abortion",
+    "meaning_ar": "إجهاض",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0822",
+    "audio_full_id": "a_0823",
+    "tts_abbr": "AB",
+    "tts_full": "abortion"
+  },
+  {
+    "id": "abbr_02",
+    "num": 2,
+    "abbr": "AIDS",
+    "variants": [
+      "AIDS"
+    ],
+    "full_terms": [
+      "acquired immunodeficiency syndrome"
+    ],
+    "meaning_en": "acquired immunodeficiency syndrome",
+    "meaning_ar": "متلازمة نقص المناعة المكتسب (الإيدز)",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0824",
+    "audio_full_id": "a_0825",
+    "tts_abbr": "AIDS",
+    "tts_full": "acquired immunodeficiency syndrome"
+  },
+  {
+    "id": "abbr_03",
+    "num": 3,
+    "abbr": "ASD",
+    "variants": [
+      "ASD"
+    ],
+    "full_terms": [
+      "atrial septal defect"
+    ],
+    "meaning_en": "atrial septal defect",
+    "meaning_ar": "عيب الحاجز الأذيني",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0826",
+    "audio_full_id": "a_0827",
+    "tts_abbr": "ASD",
+    "tts_full": "atrial septal defect"
+  },
+  {
+    "id": "abbr_04",
+    "num": 4,
+    "abbr": "BMT",
+    "variants": [
+      "BMT"
+    ],
+    "full_terms": [
+      "bone marrow transplant"
+    ],
+    "meaning_en": "bone marrow transplant",
+    "meaning_ar": "زراعة نخاع العظم",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0828",
+    "audio_full_id": "a_0829",
+    "tts_abbr": "BMT",
+    "tts_full": "bone marrow transplant"
+  },
+  {
+    "id": "abbr_05",
+    "num": 5,
+    "abbr": "BP, B/P",
+    "variants": [
+      "BP",
+      "B/P"
+    ],
+    "full_terms": [
+      "blood pressure"
+    ],
+    "meaning_en": "blood pressure",
+    "meaning_ar": "ضغط الدم",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0830",
+    "audio_full_id": "a_0831",
+    "tts_abbr": "BP",
+    "tts_full": "blood pressure"
+  },
+  {
+    "id": "abbr_06",
+    "num": 6,
+    "abbr": "BSE",
+    "variants": [
+      "BSE"
+    ],
+    "full_terms": [
+      "breast self-examination"
+    ],
+    "meaning_en": "breast self-examination",
+    "meaning_ar": "الفحص الذاتي للثدي",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0832",
+    "audio_full_id": "a_0833",
+    "tts_abbr": "BSE",
+    "tts_full": "breast self-examination"
+  },
+  {
+    "id": "abbr_07",
+    "num": 7,
+    "abbr": "BSO",
+    "variants": [
+      "BSO"
+    ],
+    "full_terms": [
+      "bilateral salpingo-oophorectomy"
+    ],
+    "meaning_en": "bilateral salpingo-oophorectomy",
+    "meaning_ar": "استئصال البوق والمبيض ثنائي الجانب",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0834",
+    "audio_full_id": "a_0835",
+    "tts_abbr": "BSO",
+    "tts_full": "bilateral salpingo-oophorectomy"
+  },
+  {
+    "id": "abbr_08",
+    "num": 8,
+    "abbr": "BW",
+    "variants": [
+      "BW"
+    ],
+    "full_terms": [
+      "birth weight"
+    ],
+    "meaning_en": "birth weight",
+    "meaning_ar": "وزن الولادة",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0836",
+    "audio_full_id": "a_0837",
+    "tts_abbr": "BW",
+    "tts_full": "birth weight"
+  },
+  {
+    "id": "abbr_09",
+    "num": 9,
+    "abbr": "Bx, bx",
+    "variants": [
+      "Bx",
+      "bx"
+    ],
+    "full_terms": [
+      "biopsy"
+    ],
+    "meaning_en": "biopsy",
+    "meaning_ar": "خزعة",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0838",
+    "audio_full_id": "a_0042",
+    "tts_abbr": "Bx",
+    "tts_full": "biopsy"
+  },
+  {
+    "id": "abbr_10",
+    "num": 10,
+    "abbr": "CAD",
+    "variants": [
+      "CAD"
+    ],
+    "full_terms": [
+      "coronary artery disease"
+    ],
+    "meaning_en": "coronary artery disease",
+    "meaning_ar": "مرض الشريان التاجي",
+    "multi_meaning": false,
+    "pdf_page": 334,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0839",
+    "audio_full_id": "a_0840",
+    "tts_abbr": "CAD",
+    "tts_full": "coronary artery disease"
+  },
+  {
+    "id": "abbr_11",
+    "num": 11,
+    "abbr": "CBC",
+    "variants": [
+      "CBC"
+    ],
+    "full_terms": [
+      "complete blood count"
+    ],
+    "meaning_en": "complete blood count",
+    "meaning_ar": "تعداد الدم الكامل",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0841",
+    "audio_full_id": "a_0842",
+    "tts_abbr": "CBC",
+    "tts_full": "complete blood count"
+  },
+  {
+    "id": "abbr_12",
+    "num": 12,
+    "abbr": "CCU",
+    "variants": [
+      "CCU"
+    ],
+    "full_terms": [
+      "coronary care unit",
+      "critical care unit"
+    ],
+    "meaning_en": "coronary care unit; critical care unit",
+    "meaning_ar": "وحدة العناية القلبية؛ وحدة العناية المركزة",
+    "multi_meaning": true,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0843",
+    "audio_full_id": "a_0844",
+    "tts_abbr": "CCU",
+    "tts_full": "coronary care unit or critical care unit"
+  },
+  {
+    "id": "abbr_13",
+    "num": 13,
+    "abbr": "CHF",
+    "variants": [
+      "CHF"
+    ],
+    "full_terms": [
+      "congestive heart failure"
+    ],
+    "meaning_en": "congestive heart failure",
+    "meaning_ar": "فشل القلب الاحتقاني",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0845",
+    "audio_full_id": "a_0846",
+    "tts_abbr": "CHF",
+    "tts_full": "congestive heart failure"
+  },
+  {
+    "id": "abbr_14",
+    "num": 14,
+    "abbr": "CKD",
+    "variants": [
+      "CKD"
+    ],
+    "full_terms": [
+      "chronic kidney disease"
+    ],
+    "meaning_en": "chronic kidney disease",
+    "meaning_ar": "مرض الكلى المزمن",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0847",
+    "audio_full_id": "a_0848",
+    "tts_abbr": "CKD",
+    "tts_full": "chronic kidney disease"
+  },
+  {
+    "id": "abbr_15",
+    "num": 15,
+    "abbr": "CLL",
+    "variants": [
+      "CLL"
+    ],
+    "full_terms": [
+      "chronic lymphocytic leukemia"
+    ],
+    "meaning_en": "chronic lymphocytic leukemia",
+    "meaning_ar": "ابيضاض الدم اللمفاوي المزمن",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0849",
+    "audio_full_id": "a_0850",
+    "tts_abbr": "CLL",
+    "tts_full": "chronic lymphocytic leukemia"
+  },
+  {
+    "id": "abbr_16",
+    "num": 16,
+    "abbr": "CNS",
+    "variants": [
+      "CNS"
+    ],
+    "full_terms": [
+      "central nervous system"
+    ],
+    "meaning_en": "central nervous system",
+    "meaning_ar": "الجهاز العصبي المركزي",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0851",
+    "audio_full_id": "a_0852",
+    "tts_abbr": "CNS",
+    "tts_full": "central nervous system"
+  },
+  {
+    "id": "abbr_17",
+    "num": 17,
+    "abbr": "COPD",
+    "variants": [
+      "COPD"
+    ],
+    "full_terms": [
+      "chronic obstructive pulmonary disease"
+    ],
+    "meaning_en": "chronic obstructive pulmonary disease",
+    "meaning_ar": "مرض الانسداد الرئوي المزمن",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0853",
+    "audio_full_id": "a_0854",
+    "tts_abbr": "COPD",
+    "tts_full": "chronic obstructive pulmonary disease"
+  },
+  {
+    "id": "abbr_18",
+    "num": 18,
+    "abbr": "CP",
+    "variants": [
+      "CP"
+    ],
+    "full_terms": [
+      "cerebral palsy",
+      "chest pain"
+    ],
+    "meaning_en": "cerebral palsy; chest pain",
+    "meaning_ar": "الشلل الدماغي؛ ألم الصدر",
+    "multi_meaning": true,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0855",
+    "audio_full_id": "a_0856",
+    "tts_abbr": "CP",
+    "tts_full": "cerebral palsy or chest pain"
+  },
+  {
+    "id": "abbr_19",
+    "num": 19,
+    "abbr": "CPR",
+    "variants": [
+      "CPR"
+    ],
+    "full_terms": [
+      "cardiopulmonary resuscitation"
+    ],
+    "meaning_en": "cardiopulmonary resuscitation",
+    "meaning_ar": "الإنعاش القلبي الرئوي",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0857",
+    "audio_full_id": "a_0858",
+    "tts_abbr": "CPR",
+    "tts_full": "cardiopulmonary resuscitation"
+  },
+  {
+    "id": "abbr_20",
+    "num": 20,
+    "abbr": "C-section, CS",
+    "variants": [
+      "C-section",
+      "CS"
+    ],
+    "full_terms": [
+      "cesarean section"
+    ],
+    "meaning_en": "cesarean section",
+    "meaning_ar": "الولادة القيصرية",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0859",
+    "audio_full_id": "a_0860",
+    "tts_abbr": "C-section",
+    "tts_full": "cesarean section"
+  },
+  {
+    "id": "abbr_21",
+    "num": 21,
+    "abbr": "CSF",
+    "variants": [
+      "CSF"
+    ],
+    "full_terms": [
+      "cerebrospinal fluid"
+    ],
+    "meaning_en": "cerebrospinal fluid",
+    "meaning_ar": "السائل الدماغي الشوكي",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0861",
+    "audio_full_id": "a_0301",
+    "tts_abbr": "CSF",
+    "tts_full": "cerebrospinal fluid"
+  },
+  {
+    "id": "abbr_22",
+    "num": 22,
+    "abbr": "CT scan",
+    "variants": [
+      "CT scan"
+    ],
+    "full_terms": [
+      "computed tomography scan"
+    ],
+    "meaning_en": "computed tomography scan (x-ray images in cross-sectional view)",
+    "meaning_ar": "التصوير المقطعي المحوسب (صور أشعة سينية مقطعية)",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0862",
+    "audio_full_id": "a_0863",
+    "tts_abbr": "CT scan",
+    "tts_full": "computed tomography scan"
+  },
+  {
+    "id": "abbr_23",
+    "num": 23,
+    "abbr": "CVA",
+    "variants": [
+      "CVA"
+    ],
+    "full_terms": [
+      "cerebrovascular accident"
+    ],
+    "meaning_en": "cerebrovascular accident (stroke)",
+    "meaning_ar": "حادث وعائي دماغي (سكتة دماغية)",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0864",
+    "audio_full_id": "a_0050",
+    "tts_abbr": "CVA",
+    "tts_full": "cerebrovascular accident"
+  },
+  {
+    "id": "abbr_24",
+    "num": 24,
+    "abbr": "DM",
+    "variants": [
+      "DM"
+    ],
+    "full_terms": [
+      "diabetes mellitus"
+    ],
+    "meaning_en": "diabetes mellitus",
+    "meaning_ar": "داء السكري",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0865",
+    "audio_full_id": "a_0197",
+    "tts_abbr": "DM",
+    "tts_full": "diabetes mellitus"
+  },
+  {
+    "id": "abbr_25",
+    "num": 25,
+    "abbr": "DOB",
+    "variants": [
+      "DOB"
+    ],
+    "full_terms": [
+      "date of birth"
+    ],
+    "meaning_en": "date of birth",
+    "meaning_ar": "تاريخ الميلاد",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0866",
+    "audio_full_id": "a_0867",
+    "tts_abbr": "DOB",
+    "tts_full": "date of birth"
+  },
+  {
+    "id": "abbr_26",
+    "num": 26,
+    "abbr": "DOE",
+    "variants": [
+      "DOE"
+    ],
+    "full_terms": [
+      "dyspnea on exertion"
+    ],
+    "meaning_en": "dyspnea on exertion",
+    "meaning_ar": "ضيق التنفس عند المجهود",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0868",
+    "audio_full_id": "a_0869",
+    "tts_abbr": "DOE",
+    "tts_full": "dyspnea on exertion"
+  },
+  {
+    "id": "abbr_27",
+    "num": 27,
+    "abbr": "DVT",
+    "variants": [
+      "DVT"
+    ],
+    "full_terms": [
+      "deep vein thrombosis"
+    ],
+    "meaning_en": "deep vein thrombosis",
+    "meaning_ar": "خثار الوريد العميق (تجلط الأوردة العميقة)",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0870",
+    "audio_full_id": "a_0871",
+    "tts_abbr": "DVT",
+    "tts_full": "deep vein thrombosis"
+  },
+  {
+    "id": "abbr_28",
+    "num": 28,
+    "abbr": "Dx",
+    "variants": [
+      "Dx"
+    ],
+    "full_terms": [
+      "diagnosis"
+    ],
+    "meaning_en": "diagnosis",
+    "meaning_ar": "التشخيص",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0872",
+    "audio_full_id": "a_0073",
+    "tts_abbr": "Dx",
+    "tts_full": "diagnosis"
+  },
+  {
+    "id": "abbr_29",
+    "num": 29,
+    "abbr": "ECC",
+    "variants": [
+      "ECC"
+    ],
+    "full_terms": [
+      "emergency cardiac care"
+    ],
+    "meaning_en": "emergency cardiac care",
+    "meaning_ar": "الرعاية القلبية الطارئة",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0873",
+    "audio_full_id": "a_0874",
+    "tts_abbr": "ECC",
+    "tts_full": "emergency cardiac care"
+  },
+  {
+    "id": "abbr_30",
+    "num": 30,
+    "abbr": "ECG",
+    "variants": [
+      "ECG"
+    ],
+    "full_terms": [
+      "electrocardiography"
+    ],
+    "meaning_en": "electrocardiography",
+    "meaning_ar": "تخطيط كهربية القلب",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0875",
+    "audio_full_id": "a_0876",
+    "tts_abbr": "ECG",
+    "tts_full": "electrocardiography"
+  },
+  {
+    "id": "abbr_31",
+    "num": 31,
+    "abbr": "EEG",
+    "variants": [
+      "EEG"
+    ],
+    "full_terms": [
+      "electroencephalography"
+    ],
+    "meaning_en": "electroencephalography",
+    "meaning_ar": "تخطيط كهربية الدماغ",
+    "multi_meaning": false,
+    "pdf_page": 335,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0877",
+    "audio_full_id": "a_0445",
+    "tts_abbr": "EEG",
+    "tts_full": "electroencephalography"
+  },
+  {
+    "id": "abbr_32",
+    "num": 32,
+    "abbr": "EENT",
+    "variants": [
+      "EENT"
+    ],
+    "full_terms": [
+      "eyes, ears, nose, throat"
+    ],
+    "meaning_en": "eyes, ears, nose, throat",
+    "meaning_ar": "العيون والأذنين والأنف والحنجرة",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0878",
+    "audio_full_id": "a_0879",
+    "tts_abbr": "EENT",
+    "tts_full": "eyes, ears, nose, throat"
+  },
+  {
+    "id": "abbr_33",
+    "num": 33,
+    "abbr": "EMG",
+    "variants": [
+      "EMG"
+    ],
+    "full_terms": [
+      "electromyography"
+    ],
+    "meaning_en": "electromyography",
+    "meaning_ar": "تخطيط كهربية العضلات",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0880",
+    "audio_full_id": "a_0881",
+    "tts_abbr": "EMG",
+    "tts_full": "electromyography"
+  },
+  {
+    "id": "abbr_34",
+    "num": 34,
+    "abbr": "ENT",
+    "variants": [
+      "ENT"
+    ],
+    "full_terms": [
+      "ears, nose, throat"
+    ],
+    "meaning_en": "ears, nose, throat",
+    "meaning_ar": "الأذن والأنف والحنجرة",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0882",
+    "audio_full_id": "a_0883",
+    "tts_abbr": "ENT",
+    "tts_full": "ears, nose, throat"
+  },
+  {
+    "id": "abbr_35",
+    "num": 35,
+    "abbr": "ER",
+    "variants": [
+      "ER"
+    ],
+    "full_terms": [
+      "emergency room",
+      "estrogen receptor"
+    ],
+    "meaning_en": "emergency room; estrogen receptor",
+    "meaning_ar": "غرفة الطوارئ؛ مستقبلات الإستروجين",
+    "multi_meaning": true,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0884",
+    "audio_full_id": "a_0885",
+    "tts_abbr": "ER",
+    "tts_full": "emergency room or estrogen receptor"
+  },
+  {
+    "id": "abbr_36",
+    "num": 36,
+    "abbr": "FBS",
+    "variants": [
+      "FBS"
+    ],
+    "full_terms": [
+      "fasting blood sugar"
+    ],
+    "meaning_en": "fasting blood sugar",
+    "meaning_ar": "سكر الدم الصيامي",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0886",
+    "audio_full_id": "a_0887",
+    "tts_abbr": "FBS",
+    "tts_full": "fasting blood sugar"
+  },
+  {
+    "id": "abbr_37",
+    "num": 37,
+    "abbr": "FDA",
+    "variants": [
+      "FDA"
+    ],
+    "full_terms": [
+      "U.S. Food and Drug Administration"
+    ],
+    "meaning_en": "U.S. Food and Drug Administration",
+    "meaning_ar": "إدارة الغذاء والدواء الأمريكية",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0888",
+    "audio_full_id": "a_0889",
+    "tts_abbr": "FDA",
+    "tts_full": "U.S. Food and Drug Administration"
+  },
+  {
+    "id": "abbr_38",
+    "num": 38,
+    "abbr": "FSH",
+    "variants": [
+      "FSH"
+    ],
+    "full_terms": [
+      "follicle-stimulating hormone"
+    ],
+    "meaning_en": "follicle-stimulating hormone (secreted by the pituitary gland)",
+    "meaning_ar": "الهرمون المنبه للجريب (تفرزه الغدة النخامية)",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0890",
+    "audio_full_id": "a_0891",
+    "tts_abbr": "FSH",
+    "tts_full": "follicle-stimulating hormone"
+  },
+  {
+    "id": "abbr_39",
+    "num": 39,
+    "abbr": "Fx",
+    "variants": [
+      "Fx"
+    ],
+    "full_terms": [
+      "fracture"
+    ],
+    "meaning_en": "fracture",
+    "meaning_ar": "كسر",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0892",
+    "audio_full_id": "a_0893",
+    "tts_abbr": "Fx",
+    "tts_full": "fracture"
+  },
+  {
+    "id": "abbr_40",
+    "num": 40,
+    "abbr": "GB",
+    "variants": [
+      "GB"
+    ],
+    "full_terms": [
+      "gallbladder"
+    ],
+    "meaning_en": "gallbladder",
+    "meaning_ar": "المرارة",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0894",
+    "audio_full_id": "a_0765",
+    "tts_abbr": "GB",
+    "tts_full": "gallbladder"
+  },
+  {
+    "id": "abbr_41",
+    "num": 41,
+    "abbr": "GERD",
+    "variants": [
+      "GERD"
+    ],
+    "full_terms": [
+      "gastroesophageal reflux disease"
+    ],
+    "meaning_en": "gastroesophageal reflux disease",
+    "meaning_ar": "مرض الارتجاع المعدي المريئي",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0895",
+    "audio_full_id": "a_0896",
+    "tts_abbr": "GERD",
+    "tts_full": "gastroesophageal reflux disease"
+  },
+  {
+    "id": "abbr_42",
+    "num": 42,
+    "abbr": "GH",
+    "variants": [
+      "GH"
+    ],
+    "full_terms": [
+      "growth hormone"
+    ],
+    "meaning_en": "growth hormone (secreted by the pituitary gland)",
+    "meaning_ar": "هرمون النمو (تفرزه الغدة النخامية)",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0897",
+    "audio_full_id": "a_0898",
+    "tts_abbr": "GH",
+    "tts_full": "growth hormone"
+  },
+  {
+    "id": "abbr_43",
+    "num": 43,
+    "abbr": "GI",
+    "variants": [
+      "GI"
+    ],
+    "full_terms": [
+      "gastrointestinal"
+    ],
+    "meaning_en": "gastrointestinal",
+    "meaning_ar": "معدي معوي (هضمي)",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0899",
+    "audio_full_id": "a_0900",
+    "tts_abbr": "GI",
+    "tts_full": "gastrointestinal"
+  },
+  {
+    "id": "abbr_44",
+    "num": 44,
+    "abbr": "GTT",
+    "variants": [
+      "GTT"
+    ],
+    "full_terms": [
+      "glucose tolerance test"
+    ],
+    "meaning_en": "glucose tolerance test",
+    "meaning_ar": "اختبار تحمل الجلوكوز",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0901",
+    "audio_full_id": "a_0902",
+    "tts_abbr": "GTT",
+    "tts_full": "glucose tolerance test"
+  },
+  {
+    "id": "abbr_45",
+    "num": 45,
+    "abbr": "GYN, gyn",
+    "variants": [
+      "GYN",
+      "gyn"
+    ],
+    "full_terms": [
+      "gynecology"
+    ],
+    "meaning_en": "gynecology",
+    "meaning_ar": "طب النساء",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0903",
+    "audio_full_id": "a_0088",
+    "tts_abbr": "GYN",
+    "tts_full": "gynecology"
+  },
+  {
+    "id": "abbr_46",
+    "num": 46,
+    "abbr": "Hb, Hgb, hgb",
+    "variants": [
+      "Hb",
+      "Hgb",
+      "hgb"
+    ],
+    "full_terms": [
+      "hemoglobin"
+    ],
+    "meaning_en": "hemoglobin",
+    "meaning_ar": "الهيموجلوبين (خضاب الدم)",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0904",
+    "audio_full_id": "a_0090",
+    "tts_abbr": "Hb",
+    "tts_full": "hemoglobin"
+  },
+  {
+    "id": "abbr_47",
+    "num": 47,
+    "abbr": "HBV",
+    "variants": [
+      "HBV"
+    ],
+    "full_terms": [
+      "hepatitis B virus"
+    ],
+    "meaning_en": "hepatitis B virus",
+    "meaning_ar": "فيروس التهاب الكبد ب (B)",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0905",
+    "audio_full_id": "a_0906",
+    "tts_abbr": "HBV",
+    "tts_full": "hepatitis B virus"
+  },
+  {
+    "id": "abbr_48",
+    "num": 48,
+    "abbr": "HCV",
+    "variants": [
+      "HCV"
+    ],
+    "full_terms": [
+      "hepatitis C virus"
+    ],
+    "meaning_en": "hepatitis C virus",
+    "meaning_ar": "فيروس التهاب الكبد ج (C)",
+    "multi_meaning": false,
+    "pdf_page": 336,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0907",
+    "audio_full_id": "a_0908",
+    "tts_abbr": "HCV",
+    "tts_full": "hepatitis C virus"
+  },
+  {
+    "id": "abbr_49",
+    "num": 49,
+    "abbr": "HIV",
+    "variants": [
+      "HIV"
+    ],
+    "full_terms": [
+      "human immunodeficiency virus"
+    ],
+    "meaning_en": "human immunodeficiency virus",
+    "meaning_ar": "فيروس نقص المناعة البشري",
+    "multi_meaning": false,
+    "pdf_page": 337,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0909",
+    "audio_full_id": "a_0910",
+    "tts_abbr": "HIV",
+    "tts_full": "human immunodeficiency virus"
+  },
+  {
+    "id": "abbr_50",
+    "num": 50,
+    "abbr": "HTN",
+    "variants": [
+      "HTN"
+    ],
+    "full_terms": [
+      "hypertension"
+    ],
+    "meaning_en": "hypertension (high blood pressure)",
+    "meaning_ar": "ارتفاع ضغط الدم",
+    "multi_meaning": false,
+    "pdf_page": 337,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0911",
+    "audio_full_id": "a_0609",
+    "tts_abbr": "HTN",
+    "tts_full": "hypertension"
+  },
+  {
+    "id": "abbr_51",
+    "num": 51,
+    "abbr": "ICU",
+    "variants": [
+      "ICU"
+    ],
+    "full_terms": [
+      "intensive care unit"
+    ],
+    "meaning_en": "intensive care unit",
+    "meaning_ar": "وحدة العناية المركزة",
+    "multi_meaning": false,
+    "pdf_page": 337,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0912",
+    "audio_full_id": "a_0913",
+    "tts_abbr": "ICU",
+    "tts_full": "intensive care unit"
+  },
+  {
+    "id": "abbr_52",
+    "num": 52,
+    "abbr": "ID",
+    "variants": [
+      "ID"
+    ],
+    "full_terms": [
+      "infectious disease"
+    ],
+    "meaning_en": "infectious disease",
+    "meaning_ar": "الأمراض المعدية",
+    "multi_meaning": false,
+    "pdf_page": 337,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0914",
+    "audio_full_id": "a_0915",
+    "tts_abbr": "ID",
+    "tts_full": "infectious disease"
+  },
+  {
+    "id": "abbr_53",
+    "num": 53,
+    "abbr": "IM",
+    "variants": [
+      "IM"
+    ],
+    "full_terms": [
+      "intramuscular",
+      "infectious mononucleosis"
+    ],
+    "meaning_en": "intramuscular; infectious mononucleosis",
+    "meaning_ar": "داخل العضل؛ داء كثرة الوحيدات العدوائي",
+    "multi_meaning": true,
+    "pdf_page": 337,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0916",
+    "audio_full_id": "a_0917",
+    "tts_abbr": "IM",
+    "tts_full": "intramuscular or infectious mononucleosis"
+  },
+  {
+    "id": "abbr_54",
+    "num": 54,
+    "abbr": "IV",
+    "variants": [
+      "IV"
+    ],
+    "full_terms": [
+      "intravenous"
+    ],
+    "meaning_en": "intravenous",
+    "meaning_ar": "عن طريق الوريد (وريدي)",
+    "multi_meaning": false,
+    "pdf_page": 337,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0918",
+    "audio_full_id": "a_0615",
+    "tts_abbr": "IV",
+    "tts_full": "intravenous"
+  },
+  {
+    "id": "abbr_55",
+    "num": 55,
+    "abbr": "MRI",
+    "variants": [
+      "MRI"
+    ],
+    "full_terms": [
+      "magnetic resonance imaging"
+    ],
+    "meaning_en": "magnetic resonance imaging",
+    "meaning_ar": "التصوير بالرنين المغناطيسي",
+    "multi_meaning": false,
+    "pdf_page": 338,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0919",
+    "audio_full_id": "a_0269",
+    "tts_abbr": "MRI",
+    "tts_full": "magnetic resonance imaging"
+  },
+  {
+    "id": "abbr_56",
+    "num": 56,
+    "abbr": "NICU",
+    "variants": [
+      "NICU"
+    ],
+    "full_terms": [
+      "neonatal intensive care unit"
+    ],
+    "meaning_en": "neonatal intensive care unit",
+    "meaning_ar": "وحدة العناية المركزة لحديثي الولادة",
+    "multi_meaning": false,
+    "pdf_page": 338,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0920",
+    "audio_full_id": "a_0921",
+    "tts_abbr": "NICU",
+    "tts_full": "neonatal intensive care unit"
+  },
+  {
+    "id": "abbr_57",
+    "num": 57,
+    "abbr": "NPO",
+    "variants": [
+      "NPO"
+    ],
+    "full_terms": [
+      "nothing by mouth"
+    ],
+    "meaning_en": "nothing by mouth (nil per os)",
+    "meaning_ar": "ممنوع تناول أي شيء عن طريق الفم (صائم)",
+    "multi_meaning": false,
+    "pdf_page": 338,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0922",
+    "audio_full_id": "a_0923",
+    "tts_abbr": "NPO",
+    "tts_full": "nothing by mouth"
+  },
+  {
+    "id": "abbr_58",
+    "num": 58,
+    "abbr": "OA",
+    "variants": [
+      "OA"
+    ],
+    "full_terms": [
+      "osteoarthritis"
+    ],
+    "meaning_en": "osteoarthritis",
+    "meaning_ar": "الفصال العظمي (خشونة المفاصل)",
+    "multi_meaning": false,
+    "pdf_page": 338,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0924",
+    "audio_full_id": "a_0116",
+    "tts_abbr": "OA",
+    "tts_full": "osteoarthritis"
+  },
+  {
+    "id": "abbr_59",
+    "num": 59,
+    "abbr": "OB",
+    "variants": [
+      "OB"
+    ],
+    "full_terms": [
+      "obstetrics"
+    ],
+    "meaning_en": "obstetrics",
+    "meaning_ar": "طب التوليد",
+    "multi_meaning": false,
+    "pdf_page": 338,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0925",
+    "audio_full_id": "a_0096",
+    "tts_abbr": "OB",
+    "tts_full": "obstetrics"
+  },
+  {
+    "id": "abbr_60",
+    "num": 60,
+    "abbr": "OR",
+    "variants": [
+      "OR"
+    ],
+    "full_terms": [
+      "operating room"
+    ],
+    "meaning_en": "operating room",
+    "meaning_ar": "غرفة العمليات",
+    "multi_meaning": false,
+    "pdf_page": 338,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0926",
+    "audio_full_id": "a_0927",
+    "tts_abbr": "OR",
+    "tts_full": "operating room"
+  },
+  {
+    "id": "abbr_61",
+    "num": 61,
+    "abbr": "PFT",
+    "variants": [
+      "PFT"
+    ],
+    "full_terms": [
+      "pulmonary function test"
+    ],
+    "meaning_en": "pulmonary function test",
+    "meaning_ar": "اختبار وظائف الرئة",
+    "multi_meaning": false,
+    "pdf_page": 339,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0928",
+    "audio_full_id": "a_0929",
+    "tts_abbr": "PFT",
+    "tts_full": "pulmonary function test"
+  },
+  {
+    "id": "abbr_62",
+    "num": 62,
+    "abbr": "pt",
+    "variants": [
+      "pt"
+    ],
+    "full_terms": [
+      "patient"
+    ],
+    "meaning_en": "patient",
+    "meaning_ar": "مريض",
+    "multi_meaning": false,
+    "pdf_page": 339,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0930",
+    "audio_full_id": "a_0931",
+    "tts_abbr": "pt",
+    "tts_full": "patient"
+  },
+  {
+    "id": "abbr_63",
+    "num": 63,
+    "abbr": "PTH",
+    "variants": [
+      "PTH"
+    ],
+    "full_terms": [
+      "parathyroid hormone"
+    ],
+    "meaning_en": "parathyroid hormone",
+    "meaning_ar": "هرمون الغدة الجار درقية",
+    "multi_meaning": false,
+    "pdf_page": 339,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0932",
+    "audio_full_id": "a_0933",
+    "tts_abbr": "PTH",
+    "tts_full": "parathyroid hormone"
+  },
+  {
+    "id": "abbr_64",
+    "num": 64,
+    "abbr": "RBC, rbc",
+    "variants": [
+      "RBC",
+      "rbc"
+    ],
+    "full_terms": [
+      "red blood cell",
+      "red blood cell count"
+    ],
+    "meaning_en": "red blood cell (count)",
+    "meaning_ar": "خلايا الدم الحمراء (تعدادها)",
+    "multi_meaning": false,
+    "pdf_page": 340,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0934",
+    "audio_full_id": "a_0935",
+    "tts_abbr": "RBC",
+    "tts_full": "red blood cell or red blood cell count"
+  },
+  {
+    "id": "abbr_65",
+    "num": 65,
+    "abbr": "ROM",
+    "variants": [
+      "ROM"
+    ],
+    "full_terms": [
+      "range of motion"
+    ],
+    "meaning_en": "range of motion",
+    "meaning_ar": "مدى الحركة",
+    "multi_meaning": false,
+    "pdf_page": 340,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0936",
+    "audio_full_id": "a_0937",
+    "tts_abbr": "ROM",
+    "tts_full": "range of motion"
+  },
+  {
+    "id": "abbr_66",
+    "num": 66,
+    "abbr": "SARS",
+    "variants": [
+      "SARS"
+    ],
+    "full_terms": [
+      "severe acute respiratory syndrome"
+    ],
+    "meaning_en": "severe acute respiratory syndrome",
+    "meaning_ar": "المتلازمة التنفسية الحادة الوخيمة (سارس)",
+    "multi_meaning": false,
+    "pdf_page": 340,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0938",
+    "audio_full_id": "a_0939",
+    "tts_abbr": "SARS",
+    "tts_full": "severe acute respiratory syndrome"
+  },
+  {
+    "id": "abbr_67",
+    "num": 67,
+    "abbr": "STD",
+    "variants": [
+      "STD"
+    ],
+    "full_terms": [
+      "sexually transmitted disease"
+    ],
+    "meaning_en": "sexually transmitted disease (older name for STI)",
+    "meaning_ar": "مرض منقول جنسيًا (الاسم القديم لـ STI)",
+    "multi_meaning": false,
+    "pdf_page": 340,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0940",
+    "audio_full_id": "a_0941",
+    "tts_abbr": "STD",
+    "tts_full": "sexually transmitted disease"
+  },
+  {
+    "id": "abbr_68",
+    "num": 68,
+    "abbr": "TB",
+    "variants": [
+      "TB"
+    ],
+    "full_terms": [
+      "tuberculosis"
+    ],
+    "meaning_en": "tuberculosis",
+    "meaning_ar": "مرض السل (الدرن)",
+    "multi_meaning": false,
+    "pdf_page": 340,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0942",
+    "audio_full_id": "a_0943",
+    "tts_abbr": "TB",
+    "tts_full": "tuberculosis"
+  },
+  {
+    "id": "abbr_69",
+    "num": 69,
+    "abbr": "TSH",
+    "variants": [
+      "TSH"
+    ],
+    "full_terms": [
+      "thyroid-stimulating hormone"
+    ],
+    "meaning_en": "thyroid-stimulating hormone (secreted by the pituitary gland)",
+    "meaning_ar": "الهرمون المنبه للغدة الدرقية (تفرزه الغدة النخامية)",
+    "multi_meaning": false,
+    "pdf_page": 341,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0944",
+    "audio_full_id": "a_0945",
+    "tts_abbr": "TSH",
+    "tts_full": "thyroid-stimulating hormone"
+  },
+  {
+    "id": "abbr_70",
+    "num": 70,
+    "abbr": "UGI",
+    "variants": [
+      "UGI"
+    ],
+    "full_terms": [
+      "upper gastrointestinal"
+    ],
+    "meaning_en": "upper gastrointestinal",
+    "meaning_ar": "الجهاز الهضمي العلوي",
+    "multi_meaning": false,
+    "pdf_page": 341,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0946",
+    "audio_full_id": "a_0947",
+    "tts_abbr": "UGI",
+    "tts_full": "upper gastrointestinal"
+  },
+  {
+    "id": "abbr_71",
+    "num": 71,
+    "abbr": "URI",
+    "variants": [
+      "URI"
+    ],
+    "full_terms": [
+      "upper respiratory infection"
+    ],
+    "meaning_en": "upper respiratory infection",
+    "meaning_ar": "عدوى الجهاز التنفسي العلوي",
+    "multi_meaning": false,
+    "pdf_page": 341,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0948",
+    "audio_full_id": "a_0949",
+    "tts_abbr": "URI",
+    "tts_full": "upper respiratory infection"
+  },
+  {
+    "id": "abbr_72",
+    "num": 72,
+    "abbr": "UTI",
+    "variants": [
+      "UTI"
+    ],
+    "full_terms": [
+      "urinary tract infection"
+    ],
+    "meaning_en": "urinary tract infection",
+    "meaning_ar": "عدوى المسالك البولية",
+    "multi_meaning": false,
+    "pdf_page": 341,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0950",
+    "audio_full_id": "a_0951",
+    "tts_abbr": "UTI",
+    "tts_full": "urinary tract infection"
+  },
+  {
+    "id": "abbr_73",
+    "num": 73,
+    "abbr": "UV",
+    "variants": [
+      "UV"
+    ],
+    "full_terms": [
+      "ultraviolet"
+    ],
+    "meaning_en": "ultraviolet",
+    "meaning_ar": "الأشعة فوق البنفسجية",
+    "multi_meaning": false,
+    "pdf_page": 341,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0952",
+    "audio_full_id": "a_0953",
+    "tts_abbr": "UV",
+    "tts_full": "ultraviolet"
+  },
+  {
+    "id": "abbr_74",
+    "num": 74,
+    "abbr": "WBC, wbc",
+    "variants": [
+      "WBC",
+      "wbc"
+    ],
+    "full_terms": [
+      "white blood cell",
+      "white blood cell count"
+    ],
+    "meaning_en": "white blood cell (count)",
+    "meaning_ar": "خلايا الدم البيضاء (تعدادها)",
+    "multi_meaning": false,
+    "pdf_page": 341,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0954",
+    "audio_full_id": "a_0955",
+    "tts_abbr": "WBC",
+    "tts_full": "white blood cell or white blood cell count"
+  },
+  {
+    "id": "abbr_75",
+    "num": 75,
+    "abbr": "XRT",
+    "variants": [
+      "XRT"
+    ],
+    "full_terms": [
+      "radiation therapy"
+    ],
+    "meaning_en": "radiation therapy",
+    "meaning_ar": "العلاج الإشعاعي",
+    "multi_meaning": false,
+    "pdf_page": 341,
+    "chapters": [
+      "abbreviations"
+    ],
+    "audio_abbr_id": "a_0956",
+    "audio_full_id": "a_0957",
+    "tts_abbr": "XRT",
+    "tts_full": "radiation therapy"
+  }
+]

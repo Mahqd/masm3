@@ -1,0 +1,27 @@
+{
+  "name": "مِسمَع | Masm3 — المصطلحات الطبية",
+  "short_name": "مِسمَع",
+  "description": "منصة تعليمية تفاعلية لدراسة مادة المصطلحات الطبية لطلبة كلية الطب والعلوم الصحية – جامعة بوليتكنك فلسطين",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F8FA",
+  "theme_color": "#0D2B45",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,2426 @@
+[
+  {
+    "id": "cardiovascular",
+    "title_en": "Cardiovascular System",
+    "title_ar": "الجهاز القلبي الوعائي",
+    "subtitle_en": "Circulation of Blood",
+    "pdf_page": 245,
+    "study_image": "./images/diagrams/cardiovascular_study.webp",
+    "quiz_image": "./images/diagrams/cardiovascular_quiz.webp",
+    "width": 1204,
+    "height": 1508,
+    "labels": [
+      {
+        "number": 1,
+        "term": "Tissue capillaries",
+        "accepted_terms": [
+          "Tissue capillaries"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Tiny blood vessels that lie near cells and through whose walls gases, food, and waste materials pass.",
+        "meaning_ar": "الشعيرات الدموية النسيجية",
+        "pronunciation_guide": "TISH-u KAP-ih-lar-eez",
+        "term_id": "t_0570",
+        "audio_id": "a_0747",
+        "label_pos": {
+          "x": 602,
+          "y": 1484
+        },
+        "target_pos": {
+          "x": 602,
+          "y": 1438
+        },
+        "hit_area": {
+          "x": 475,
+          "y": 1170,
+          "w": 250,
+          "h": 285
+        }
+      },
+      {
+        "number": 2,
+        "term": "Venules",
+        "accepted_terms": [
+          "Venules",
+          "Venule"
+        ],
+        "combining_forms": "venul/o",
+        "meaning_en": "Small vein.",
+        "meaning_ar": "الوُريدات (الأوردة الدقيقة)",
+        "pronunciation_guide": "VEN-ul",
+        "term_id": "t_0571",
+        "audio_id": "a_0748",
+        "label_pos": {
+          "x": 304,
+          "y": 1418
+        },
+        "target_pos": {
+          "x": 496,
+          "y": 1310
+        },
+        "hit_area": {
+          "x": 325,
+          "y": 1295,
+          "w": 200,
+          "h": 125
+        }
+      },
+      {
+        "number": 3,
+        "term": "Veins",
+        "accepted_terms": [
+          "Veins",
+          "Vein"
+        ],
+        "combining_forms": "phleb/o, ven/o",
+        "meaning_en": "Blood vessel that carries blood back to the heart from tissues of the body.",
+        "meaning_ar": "الأوردة",
+        "pronunciation_guide": "van",
+        "term_id": "t_0572",
+        "audio_id": "a_0749",
+        "label_pos": {
+          "x": 170,
+          "y": 1278
+        },
+        "target_pos": {
+          "x": 282,
+          "y": 1278
+        },
+        "hit_area": {
+          "x": 255,
+          "y": 745,
+          "w": 145,
+          "h": 560
+        }
+      },
+      {
+        "number": 4,
+        "term": "Heart",
+        "accepted_terms": [
+          "Heart"
+        ],
+        "combining_forms": "cardi/o, coron/o",
+        "meaning_en": "Hollow, muscular organ in the chest that pumps blood throughout the body.",
+        "meaning_ar": "القلب",
+        "pronunciation_guide": "hart",
+        "term_id": "t_0573",
+        "audio_id": "a_0750",
+        "label_pos": {
+          "x": 230,
+          "y": 628
+        },
+        "target_pos": {
+          "x": 438,
+          "y": 672
+        },
+        "hit_area": {
+          "x": 400,
+          "y": 460,
+          "w": 465,
+          "h": 515
+        }
+      },
+      {
+        "number": 5,
+        "term": "Lung capillaries",
+        "accepted_terms": [
+          "Lung capillaries",
+          "Pulmonary capillaries"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Tiny blood vessels surrounding lung tissue and through which gases pass into and out of the bloodstream.",
+        "meaning_ar": "الشعيرات الدموية الرئوية",
+        "pronunciation_guide": "lung KAP-ih-layr-eez",
+        "term_id": "t_0574",
+        "audio_id": "a_0751",
+        "label_pos": {
+          "x": 595,
+          "y": 80
+        },
+        "target_pos": {
+          "x": 595,
+          "y": 114
+        },
+        "hit_area": {
+          "x": 425,
+          "y": 110,
+          "w": 345,
+          "h": 255
+        }
+      },
+      {
+        "number": 6,
+        "term": "Aorta",
+        "accepted_terms": [
+          "Aorta"
+        ],
+        "combining_forms": "aort/o",
+        "meaning_en": "Largest artery that leads from the lower left chamber of the heart to arteries all over the body.",
+        "meaning_ar": "الشريان الأورطي (الأبهر)",
+        "pronunciation_guide": "a-OR-tah",
+        "term_id": "t_0575",
+        "audio_id": "a_0752",
+        "label_pos": {
+          "x": 1026,
+          "y": 460
+        },
+        "target_pos": {
+          "x": 842,
+          "y": 526
+        },
+        "hit_area": {
+          "x": 575,
+          "y": 455,
+          "w": 360,
+          "h": 135
+        }
+      },
+      {
+        "number": 7,
+        "term": "Arteries",
+        "accepted_terms": [
+          "Arteries",
+          "Artery"
+        ],
+        "combining_forms": "arteri/o",
+        "meaning_en": "Blood vessels that carry oxygen-rich blood away from the heart to body tissues.",
+        "meaning_ar": "الشرايين",
+        "pronunciation_guide": "",
+        "term_id": "t_0576",
+        "audio_id": "a_0753",
+        "label_pos": {
+          "x": 1062,
+          "y": 1278
+        },
+        "target_pos": {
+          "x": 918,
+          "y": 1278
+        },
+        "hit_area": {
+          "x": 810,
+          "y": 540,
+          "w": 155,
+          "h": 760
+        }
+      },
+      {
+        "number": 8,
+        "term": "Arterioles",
+        "accepted_terms": [
+          "Arterioles",
+          "Arteriole"
+        ],
+        "combining_forms": "arteriol/o",
+        "meaning_en": "Small artery.",
+        "meaning_ar": "الشُّرينات (الشرايين الدقيقة)",
+        "pronunciation_guide": "ar-TEER-e-ole",
+        "term_id": "t_0577",
+        "audio_id": "a_0754",
+        "label_pos": {
+          "x": 898,
+          "y": 1418
+        },
+        "target_pos": {
+          "x": 712,
+          "y": 1315
+        },
+        "hit_area": {
+          "x": 665,
+          "y": 1295,
+          "w": 200,
+          "h": 125
+        }
+      },
+      {
+        "number": 9,
+        "term": "Right atrium",
+        "accepted_terms": [
+          "Right atrium"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Upper right chamber of the heart that receives oxygen-poor blood from the veins.",
+        "meaning_ar": "الأذين الأيمن",
+        "pronunciation_guide": "",
+        "term_id": "t_0578",
+        "audio_id": "a_0755",
+        "label_pos": {
+          "x": 486,
+          "y": 738
+        },
+        "target_pos": {
+          "x": 486,
+          "y": 738
+        },
+        "hit_area": {
+          "x": 428,
+          "y": 668,
+          "w": 118,
+          "h": 122
+        }
+      },
+      {
+        "number": 10,
+        "term": "Right ventricle",
+        "accepted_terms": [
+          "Right ventricle"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Lower right chamber of the heart that pumps oxygen-poor blood to the lungs.",
+        "meaning_ar": "البطين الأيمن",
+        "pronunciation_guide": "",
+        "term_id": "t_0579",
+        "audio_id": "a_0756",
+        "label_pos": {
+          "x": 622,
+          "y": 880
+        },
+        "target_pos": {
+          "x": 622,
+          "y": 880
+        },
+        "hit_area": {
+          "x": 520,
+          "y": 815,
+          "w": 180,
+          "h": 122
+        }
+      },
+      {
+        "number": 11,
+        "term": "Left atrium",
+        "accepted_terms": [
+          "Left atrium"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Upper left chamber of the heart that receives oxygen-rich blood from the lungs.",
+        "meaning_ar": "الأذين الأيسر",
+        "pronunciation_guide": "",
+        "term_id": "t_0580",
+        "audio_id": "a_0757",
+        "label_pos": {
+          "x": 702,
+          "y": 632
+        },
+        "target_pos": {
+          "x": 702,
+          "y": 632
+        },
+        "hit_area": {
+          "x": 640,
+          "y": 560,
+          "w": 118,
+          "h": 118
+        }
+      },
+      {
+        "number": 12,
+        "term": "Left ventricle",
+        "accepted_terms": [
+          "Left ventricle"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Lower left chamber of the heart that pumps oxygen-rich blood into the aorta.",
+        "meaning_ar": "البطين الأيسر",
+        "pronunciation_guide": "",
+        "term_id": "t_0581",
+        "audio_id": "a_0758",
+        "label_pos": {
+          "x": 752,
+          "y": 798
+        },
+        "target_pos": {
+          "x": 752,
+          "y": 798
+        },
+        "hit_area": {
+          "x": 645,
+          "y": 690,
+          "w": 175,
+          "h": 195
+        }
+      },
+      {
+        "number": 13,
+        "term": "Pulmonary circulation",
+        "accepted_terms": [
+          "Pulmonary circulation"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Passage of blood from the heart to the lungs and back to the heart.",
+        "meaning_ar": "الدورة الدموية الرئوية",
+        "pronunciation_guide": "PUL-mo-nair-e ser-ku-LA-shun",
+        "term_id": "t_0582",
+        "audio_id": "a_0759",
+        "label_pos": {
+          "x": 595,
+          "y": 405
+        },
+        "target_pos": {
+          "x": 595,
+          "y": 405
+        },
+        "hit_area": {
+          "x": 345,
+          "y": 350,
+          "w": 500,
+          "h": 100
+        }
+      },
+      {
+        "number": 14,
+        "term": "Systemic circulation",
+        "accepted_terms": [
+          "Systemic circulation"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Passage of blood from the heart to the tissues of the body and back to the heart.",
+        "meaning_ar": "الدورة الدموية الجهازية (الكبرى)",
+        "pronunciation_guide": "sis-TEM-ik ser-ku-LA-shun",
+        "term_id": "t_0583",
+        "audio_id": "a_0760",
+        "label_pos": {
+          "x": 595,
+          "y": 1065
+        },
+        "target_pos": {
+          "x": 595,
+          "y": 1065
+        },
+        "hit_area": {
+          "x": 345,
+          "y": 1010,
+          "w": 500,
+          "h": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "digestive",
+    "title_en": "Digestive System",
+    "title_ar": "الجهاز الهضمي",
+    "subtitle_en": "Anatomy",
+    "pdf_page": 250,
+    "study_image": "./images/diagrams/digestive_study.webp",
+    "quiz_image": "./images/diagrams/digestive_quiz.webp",
+    "width": 1136,
+    "height": 1486,
+    "labels": [
+      {
+        "number": 1,
+        "term": "Mouth",
+        "accepted_terms": [
+          "Mouth"
+        ],
+        "combining_forms": "or/o, stomat/o",
+        "meaning_en": "The opening that forms the beginning of the digestive system.",
+        "meaning_ar": "الفم",
+        "pronunciation_guide": "mowth",
+        "term_id": "t_0584",
+        "audio_id": "a_0761",
+        "label_pos": {
+          "x": 165,
+          "y": 275
+        },
+        "target_pos": {
+          "x": 452,
+          "y": 275
+        },
+        "hit_area": {
+          "x": 430,
+          "y": 235,
+          "w": 115,
+          "h": 95
+        }
+      },
+      {
+        "number": 2,
+        "term": "Pharynx",
+        "accepted_terms": [
+          "Pharynx",
+          "Throat"
+        ],
+        "combining_forms": "pharyng/o",
+        "meaning_en": "Organ behind the mouth that receives swallowed food and delivers it into the esophagus. The pharynx (throat) also receives air from the nose and passes it to the trachea (windpipe).",
+        "meaning_ar": "البلعوم (الحلق)",
+        "pronunciation_guide": "FAR-inks",
+        "term_id": "t_0585",
+        "audio_id": "a_0762",
+        "label_pos": {
+          "x": 882,
+          "y": 266
+        },
+        "target_pos": {
+          "x": 605,
+          "y": 266
+        },
+        "hit_area": {
+          "x": 565,
+          "y": 225,
+          "w": 85,
+          "h": 105
+        }
+      },
+      {
+        "number": 3,
+        "term": "Esophagus",
+        "accepted_terms": [
+          "Esophagus"
+        ],
+        "combining_forms": "esophag/o",
+        "meaning_en": "Tube leading from the throat to the stomach.",
+        "meaning_ar": "المريء",
+        "pronunciation_guide": "eh-SOF-ah-gus",
+        "term_id": "t_0586",
+        "audio_id": "a_0763",
+        "label_pos": {
+          "x": 956,
+          "y": 396
+        },
+        "target_pos": {
+          "x": 636,
+          "y": 396
+        },
+        "hit_area": {
+          "x": 598,
+          "y": 345,
+          "w": 58,
+          "h": 310
+        }
+      },
+      {
+        "number": 4,
+        "term": "Liver",
+        "accepted_terms": [
+          "Liver"
+        ],
+        "combining_forms": "hepat/o",
+        "meaning_en": "Organ in the right upper quadrant of the abdomen. The liver produces BILE, stores sugar, and produces blood-clotting proteins.",
+        "meaning_ar": "الكبد",
+        "pronunciation_guide": "LIV-er",
+        "term_id": "t_0587",
+        "audio_id": "a_0764",
+        "label_pos": {
+          "x": 268,
+          "y": 830
+        },
+        "target_pos": {
+          "x": 422,
+          "y": 830
+        },
+        "hit_area": {
+          "x": 392,
+          "y": 745,
+          "w": 330,
+          "h": 185
+        }
+      },
+      {
+        "number": 5,
+        "term": "Stomach",
+        "accepted_terms": [
+          "Stomach"
+        ],
+        "combining_forms": "gastr/o",
+        "meaning_en": "Organ that receives food from the esophagus and sends it to the small intestine. Enzymes in the stomach break down food particles during digestion.",
+        "meaning_ar": "المعدة",
+        "pronunciation_guide": "STUM-ak",
+        "term_id": "t_0588",
+        "audio_id": "a_0217",
+        "label_pos": {
+          "x": 956,
+          "y": 868
+        },
+        "target_pos": {
+          "x": 728,
+          "y": 868
+        },
+        "hit_area": {
+          "x": 508,
+          "y": 758,
+          "w": 305,
+          "h": 185
+        }
+      },
+      {
+        "number": 6,
+        "term": "Gallbladder",
+        "accepted_terms": [
+          "Gallbladder"
+        ],
+        "combining_forms": "cholecyst/o",
+        "meaning_en": "Sac below the liver that stores bile and delivers it to the small intestine.",
+        "meaning_ar": "المرارة (الحوصلة الصفراوية)",
+        "pronunciation_guide": "GAWL-blah-der",
+        "term_id": "t_0589",
+        "audio_id": "a_0765",
+        "label_pos": {
+          "x": 268,
+          "y": 920
+        },
+        "target_pos": {
+          "x": 476,
+          "y": 920
+        },
+        "hit_area": {
+          "x": 452,
+          "y": 894,
+          "w": 70,
+          "h": 56
+        }
+      },
+      {
+        "number": 7,
+        "term": "Pancreas",
+        "accepted_terms": [
+          "Pancreas"
+        ],
+        "combining_forms": "pancreat/o",
+        "meaning_en": "Gland that produces digestive juices (exocrine function) and the hormone INSULIN (endocrine function).",
+        "meaning_ar": "البنكرياس",
+        "pronunciation_guide": "PAN-kre-us",
+        "term_id": "t_0590",
+        "audio_id": "a_0766",
+        "label_pos": {
+          "x": 956,
+          "y": 962
+        },
+        "target_pos": {
+          "x": 615,
+          "y": 962
+        },
+        "hit_area": {
+          "x": 520,
+          "y": 916,
+          "w": 125,
+          "h": 86
+        }
+      },
+      {
+        "number": 8,
+        "term": "Duodenum",
+        "accepted_terms": [
+          "Duodenum"
+        ],
+        "combining_forms": "duoden/o",
+        "meaning_en": "First part of the small intestine.",
+        "meaning_ar": "الاثنا عشر",
+        "pronunciation_guide": "do-o-DE-num",
+        "term_id": "t_0591",
+        "audio_id": "a_0767",
+        "label_pos": {
+          "x": 268,
+          "y": 992
+        },
+        "target_pos": {
+          "x": 508,
+          "y": 992
+        },
+        "hit_area": {
+          "x": 470,
+          "y": 955,
+          "w": 85,
+          "h": 78
+        }
+      },
+      {
+        "number": 9,
+        "term": "Jejunum",
+        "accepted_terms": [
+          "Jejunum"
+        ],
+        "combining_forms": "jejun/o",
+        "meaning_en": "Second part of the small intestine.",
+        "meaning_ar": "الصائم (الجزء الثاني من الأمعاء الدقيقة)",
+        "pronunciation_guide": "jeh-JOO-num",
+        "term_id": "t_0592",
+        "audio_id": "a_0768",
+        "label_pos": {
+          "x": 956,
+          "y": 1030
+        },
+        "target_pos": {
+          "x": 714,
+          "y": 1030
+        },
+        "hit_area": {
+          "x": 540,
+          "y": 995,
+          "w": 210,
+          "h": 95
+        }
+      },
+      {
+        "number": 10,
+        "term": "Colon",
+        "accepted_terms": [
+          "Colon",
+          "Large intestine"
+        ],
+        "combining_forms": "col/o, colon/o",
+        "meaning_en": "Large intestine (bowel).",
+        "meaning_ar": "القولون (الأمعاء الغليظة)",
+        "pronunciation_guide": "KO-lon",
+        "term_id": "t_0593",
+        "audio_id": "a_0769",
+        "label_pos": {
+          "x": 268,
+          "y": 1090
+        },
+        "target_pos": {
+          "x": 422,
+          "y": 1090
+        },
+        "hit_area": {
+          "x": 400,
+          "y": 925,
+          "w": 425,
+          "h": 265
+        }
+      },
+      {
+        "number": 11,
+        "term": "Ileum",
+        "accepted_terms": [
+          "Ileum"
+        ],
+        "combining_forms": "ile/o",
+        "meaning_en": "Third part of the small intestine.",
+        "meaning_ar": "اللفائفي (الجزء الثالث من الأمعاء الدقيقة)",
+        "pronunciation_guide": "IL-e-um",
+        "term_id": "t_0594",
+        "audio_id": "a_0770",
+        "label_pos": {
+          "x": 956,
+          "y": 1100
+        },
+        "target_pos": {
+          "x": 708,
+          "y": 1100
+        },
+        "hit_area": {
+          "x": 505,
+          "y": 1065,
+          "w": 240,
+          "h": 85
+        }
+      },
+      {
+        "number": 12,
+        "term": "Sigmoid colon",
+        "accepted_terms": [
+          "Sigmoid colon"
+        ],
+        "combining_forms": "sigmoid/o",
+        "meaning_en": "S-shaped lower portion of the colon.",
+        "meaning_ar": "القولون السيني",
+        "pronunciation_guide": "SIG-moyd KO-len",
+        "term_id": "t_0595",
+        "audio_id": "a_0771",
+        "label_pos": {
+          "x": 956,
+          "y": 1166
+        },
+        "target_pos": {
+          "x": 690,
+          "y": 1166
+        },
+        "hit_area": {
+          "x": 555,
+          "y": 1125,
+          "w": 220,
+          "h": 110
+        }
+      },
+      {
+        "number": 13,
+        "term": "Appendix",
+        "accepted_terms": [
+          "Appendix"
+        ],
+        "combining_forms": "append/o, appendic/o",
+        "meaning_en": "Small sac that hangs from the juncture of the small and large intestines in the right lower quadrant of the abdomen. Its function is unknown.",
+        "meaning_ar": "الزائدة الدودية",
+        "pronunciation_guide": "ah-PEN-dikz",
+        "term_id": "t_0596",
+        "audio_id": "a_0772",
+        "label_pos": {
+          "x": 268,
+          "y": 1236
+        },
+        "target_pos": {
+          "x": 490,
+          "y": 1236
+        },
+        "hit_area": {
+          "x": 470,
+          "y": 1175,
+          "w": 58,
+          "h": 82
+        }
+      },
+      {
+        "number": 14,
+        "term": "Rectum",
+        "accepted_terms": [
+          "Rectum"
+        ],
+        "combining_forms": "rect/o, proct/o",
+        "meaning_en": "End of the colon. The rectum delivers wastes (feces) to the anus for elimination.",
+        "meaning_ar": "المستقيم",
+        "pronunciation_guide": "REK-tum",
+        "term_id": "t_0597",
+        "audio_id": "a_0773",
+        "label_pos": {
+          "x": 956,
+          "y": 1285
+        },
+        "target_pos": {
+          "x": 628,
+          "y": 1285
+        },
+        "hit_area": {
+          "x": 585,
+          "y": 1215,
+          "w": 85,
+          "h": 145
+        }
+      },
+      {
+        "number": 15,
+        "term": "Anus",
+        "accepted_terms": [
+          "Anus"
+        ],
+        "combining_forms": "an/o, proct/o",
+        "meaning_en": "Opening of the rectum to the surface of the body; solid wastes (feces) leave the body through the anus.",
+        "meaning_ar": "الشرج",
+        "pronunciation_guide": "A-nus",
+        "term_id": "t_0598",
+        "audio_id": "a_0774",
+        "label_pos": {
+          "x": 956,
+          "y": 1362
+        },
+        "target_pos": {
+          "x": 622,
+          "y": 1362
+        },
+        "hit_area": {
+          "x": 590,
+          "y": 1342,
+          "w": 65,
+          "h": 46
+        }
+      }
+    ]
+  },
+  {
+    "id": "endocrine",
+    "title_en": "Endocrine System",
+    "title_ar": "جهاز الغدد الصماء",
+    "subtitle_en": "Anatomy",
+    "pdf_page": 255,
+    "study_image": "./images/diagrams/endocrine_study.webp",
+    "quiz_image": "./images/diagrams/endocrine_quiz.webp",
+    "width": 1248,
+    "height": 1438,
+    "labels": [
+      {
+        "number": 1,
+        "term": "Pineal gland",
+        "accepted_terms": [
+          "Pineal gland",
+          "Pineal"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Small endocrine gland within the brain that secretes the hormone melatonin, whose exact function is unclear. In lower animals, the pineal gland is a receptor for light.",
+        "meaning_ar": "الغدة الصنوبرية",
+        "pronunciation_guide": "pi-NE-al gland",
+        "term_id": "t_0599",
+        "audio_id": "a_0775",
+        "label_pos": {
+          "x": 324,
+          "y": 174
+        },
+        "target_pos": {
+          "x": 588,
+          "y": 174
+        },
+        "hit_area": {
+          "x": 570,
+          "y": 150,
+          "w": 44,
+          "h": 48
+        }
+      },
+      {
+        "number": 2,
+        "term": "Pituitary gland",
+        "accepted_terms": [
+          "Pituitary gland",
+          "Pituitary"
+        ],
+        "combining_forms": "hypophys/o, pituitar/o",
+        "meaning_en": "Organ at the base of the brain that secretes hormones. These hormones enter the blood to regulate other organs and other endocrine glands.",
+        "meaning_ar": "الغدة النخامية",
+        "pronunciation_guide": "pih-TOO-ih-tar-e gland",
+        "term_id": "t_0600",
+        "audio_id": "a_0776",
+        "label_pos": {
+          "x": 962,
+          "y": 200
+        },
+        "target_pos": {
+          "x": 664,
+          "y": 202
+        },
+        "hit_area": {
+          "x": 642,
+          "y": 178,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "number": 3,
+        "term": "Parathyroid glands",
+        "accepted_terms": [
+          "Parathyroid glands",
+          "Parathyroid gland",
+          "Parathyroid"
+        ],
+        "combining_forms": "parathyroid/o",
+        "meaning_en": "Four endocrine glands behind the thyroid gland. These glands are concerned with maintaining the proper levels of calcium in the blood and bones.",
+        "meaning_ar": "الغدد الجار درقية",
+        "pronunciation_guide": "par-ah-THI-royd glanz",
+        "term_id": "t_0601",
+        "audio_id": "a_0626",
+        "label_pos": {
+          "x": 268,
+          "y": 386
+        },
+        "target_pos": {
+          "x": 602,
+          "y": 412
+        },
+        "hit_area": {
+          "x": 595,
+          "y": 385,
+          "w": 82,
+          "h": 58
+        }
+      },
+      {
+        "number": 4,
+        "term": "Thyroid gland",
+        "accepted_terms": [
+          "Thyroid gland",
+          "Thyroid"
+        ],
+        "combining_forms": "thyroaden/o, thyroid/o",
+        "meaning_en": "Endocrine gland in the neck that produces hormones that act on cells all over the body. The hormones increase the activity of cells by stimulating metabolism and the release of energy.",
+        "meaning_ar": "الغدة الدرقية",
+        "pronunciation_guide": "THI-royd gland",
+        "term_id": "t_0602",
+        "audio_id": "a_0777",
+        "label_pos": {
+          "x": 962,
+          "y": 424
+        },
+        "target_pos": {
+          "x": 656,
+          "y": 424
+        },
+        "hit_area": {
+          "x": 588,
+          "y": 345,
+          "w": 96,
+          "h": 118
+        }
+      },
+      {
+        "number": 5,
+        "term": "Adrenal glands",
+        "accepted_terms": [
+          "Adrenal glands",
+          "Adrenal gland",
+          "Adrenals"
+        ],
+        "combining_forms": "adren/o, adrenal/o",
+        "meaning_en": "Two endocrine glands, each above a kidney. The adrenal glands produce hormones such as adrenaline (epinephrine) and hydrocortisone (cortisol).",
+        "meaning_ar": "الغدد الكظرية (فوق الكلوية)",
+        "pronunciation_guide": "ah-DRE-nal glanz",
+        "term_id": "t_0603",
+        "audio_id": "a_0566",
+        "label_pos": {
+          "x": 230,
+          "y": 654
+        },
+        "target_pos": {
+          "x": 546,
+          "y": 726
+        },
+        "hit_area": {
+          "x": 522,
+          "y": 700,
+          "w": 56,
+          "h": 66
+        }
+      },
+      {
+        "number": 6,
+        "term": "Pancreas",
+        "accepted_terms": [
+          "Pancreas"
+        ],
+        "combining_forms": "pancreat/o",
+        "meaning_en": "Gland that produces digestive juices (exocrine function) and the hormone INSULIN (endocrine function).",
+        "meaning_ar": "البنكرياس",
+        "pronunciation_guide": "PAN-kre-us",
+        "term_id": "t_0590",
+        "audio_id": "a_0766",
+        "label_pos": {
+          "x": 204,
+          "y": 916
+        },
+        "target_pos": {
+          "x": 534,
+          "y": 896
+        },
+        "hit_area": {
+          "x": 512,
+          "y": 800,
+          "w": 240,
+          "h": 120
+        }
+      },
+      {
+        "number": 7,
+        "term": "Ovaries",
+        "accepted_terms": [
+          "Ovaries",
+          "Ovary"
+        ],
+        "combining_forms": "oophor/o, ovari/o",
+        "meaning_en": "Female endocrine glands and reproductive organs producing eggs and hormones.",
+        "meaning_ar": "المبيضان",
+        "pronunciation_guide": "",
+        "term_id": "t_0604",
+        "audio_id": "a_0778",
+        "label_pos": {
+          "x": 298,
+          "y": 1180
+        },
+        "target_pos": {
+          "x": 542,
+          "y": 1126
+        },
+        "hit_area": {
+          "x": 515,
+          "y": 1085,
+          "w": 185,
+          "h": 65
+        }
+      },
+      {
+        "number": 8,
+        "term": "Testes",
+        "accepted_terms": [
+          "Testes",
+          "Testis",
+          "Testicles"
+        ],
+        "combining_forms": "orch/o, orchi/o, orchid/o",
+        "meaning_en": "Male endocrine glands and reproductive organs producing sperm and hormones.",
+        "meaning_ar": "الخصيتان",
+        "pronunciation_guide": "",
+        "term_id": "t_0605",
+        "audio_id": "a_0779",
+        "label_pos": {
+          "x": 956,
+          "y": 1380
+        },
+        "target_pos": {
+          "x": 836,
+          "y": 1248
+        },
+        "hit_area": {
+          "x": 790,
+          "y": 1185,
+          "w": 195,
+          "h": 115
+        }
+      }
+    ]
+  },
+  {
+    "id": "skeletal",
+    "title_en": "Skeletal System",
+    "title_ar": "الهيكل العظمي",
+    "subtitle_en": "Anatomy",
+    "pdf_page": 269,
+    "study_image": "./images/diagrams/skeletal_study.webp",
+    "quiz_image": "./images/diagrams/skeletal_quiz.webp",
+    "width": 1062,
+    "height": 1664,
+    "labels": [
+      {
+        "number": 1,
+        "term": "Cranium",
+        "accepted_terms": [
+          "Cranium",
+          "Skull"
+        ],
+        "combining_forms": "crani/o",
+        "meaning_en": "Skull.",
+        "meaning_ar": "الجمجمة",
+        "pronunciation_guide": "KRA-ne-um",
+        "term_id": "t_0606",
+        "audio_id": "a_0780",
+        "label_pos": {
+          "x": 840,
+          "y": 54
+        },
+        "target_pos": {
+          "x": 534,
+          "y": 54
+        },
+        "hit_area": {
+          "x": 432,
+          "y": 0,
+          "w": 196,
+          "h": 224
+        }
+      },
+      {
+        "number": 2,
+        "term": "Cervical vertebra",
+        "accepted_terms": [
+          "Cervical vertebra",
+          "Cervical vertebrae"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Backbone in the neck.",
+        "meaning_ar": "الفقرة العنقية",
+        "pronunciation_guide": "SER-vih-kal VER-teh-brah",
+        "term_id": "t_0607",
+        "audio_id": "a_0781",
+        "label_pos": {
+          "x": 840,
+          "y": 152
+        },
+        "target_pos": {
+          "x": 532,
+          "y": 232
+        },
+        "hit_area": {
+          "x": 496,
+          "y": 212,
+          "w": 72,
+          "h": 62
+        }
+      },
+      {
+        "number": 3,
+        "term": "Clavicle",
+        "accepted_terms": [
+          "Clavicle",
+          "Collarbone"
+        ],
+        "combining_forms": "clavicul/o",
+        "meaning_en": "Collarbone.",
+        "meaning_ar": "الترقوة",
+        "pronunciation_guide": "KLAV-ih-kul",
+        "term_id": "t_0608",
+        "audio_id": "a_0782",
+        "label_pos": {
+          "x": 840,
+          "y": 238
+        },
+        "target_pos": {
+          "x": 620,
+          "y": 292
+        },
+        "hit_area": {
+          "x": 546,
+          "y": 266,
+          "w": 130,
+          "h": 36
+        }
+      },
+      {
+        "number": 4,
+        "term": "Scapula",
+        "accepted_terms": [
+          "Scapula",
+          "Shoulder blade"
+        ],
+        "combining_forms": "scapul/o",
+        "meaning_en": "Shoulder bone.",
+        "meaning_ar": "لوح الكتف",
+        "pronunciation_guide": "SKAP-u-lah",
+        "term_id": "t_0609",
+        "audio_id": "a_0783",
+        "label_pos": {
+          "x": 840,
+          "y": 340
+        },
+        "target_pos": {
+          "x": 664,
+          "y": 340
+        },
+        "hit_area": {
+          "x": 624,
+          "y": 296,
+          "w": 84,
+          "h": 98
+        }
+      },
+      {
+        "number": 5,
+        "term": "Sternum",
+        "accepted_terms": [
+          "Sternum",
+          "Breastbone"
+        ],
+        "combining_forms": "stern/o",
+        "meaning_en": "Breastbone.",
+        "meaning_ar": "عظم القص",
+        "pronunciation_guide": "STER-num",
+        "term_id": "t_0610",
+        "audio_id": "a_0784",
+        "label_pos": {
+          "x": 188,
+          "y": 396
+        },
+        "target_pos": {
+          "x": 528,
+          "y": 396
+        },
+        "hit_area": {
+          "x": 510,
+          "y": 304,
+          "w": 40,
+          "h": 180
+        }
+      },
+      {
+        "number": 6,
+        "term": "Ribs",
+        "accepted_terms": [
+          "Ribs",
+          "Rib"
+        ],
+        "combining_forms": "cost/o",
+        "meaning_en": "One of twelve paired bones surrounding the chest. Seven ribs (true ribs) attach directly to the breastbone, three (false ribs) attach to the seventh rib, and two (floating ribs) are not attached at all.",
+        "meaning_ar": "الأضلاع",
+        "pronunciation_guide": "rib",
+        "term_id": "t_0611",
+        "audio_id": "a_0785",
+        "label_pos": {
+          "x": 840,
+          "y": 412
+        },
+        "target_pos": {
+          "x": 662,
+          "y": 412
+        },
+        "hit_area": {
+          "x": 558,
+          "y": 312,
+          "w": 118,
+          "h": 224
+        }
+      },
+      {
+        "number": 7,
+        "term": "Xiphoid process",
+        "accepted_terms": [
+          "Xiphoid process"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Lower pointed tip of the sternum.",
+        "meaning_ar": "الناتئ الرهابي (الزائدة الخنجرية)",
+        "pronunciation_guide": "",
+        "term_id": "t_0612",
+        "audio_id": "a_0786",
+        "label_pos": {
+          "x": 196,
+          "y": 494
+        },
+        "target_pos": {
+          "x": 526,
+          "y": 494
+        },
+        "hit_area": {
+          "x": 508,
+          "y": 470,
+          "w": 40,
+          "h": 42
+        }
+      },
+      {
+        "number": 8,
+        "term": "Thoracic vertebra",
+        "accepted_terms": [
+          "Thoracic vertebra",
+          "Thoracic vertebrae"
+        ],
+        "combining_forms": "",
+        "meaning_en": "A backbone in the region of the chest.",
+        "meaning_ar": "الفقرة الصدرية",
+        "pronunciation_guide": "tho-RAS-ik VER-teh-brah",
+        "term_id": "t_0613",
+        "audio_id": "a_0787",
+        "label_pos": {
+          "x": 840,
+          "y": 494
+        },
+        "target_pos": {
+          "x": 534,
+          "y": 498
+        },
+        "hit_area": {
+          "x": 496,
+          "y": 274,
+          "w": 72,
+          "h": 240
+        }
+      },
+      {
+        "number": 9,
+        "term": "Lumbar vertebra",
+        "accepted_terms": [
+          "Lumbar vertebra",
+          "Lumbar vertebrae"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Backbone in the region between the chest and lower back.",
+        "meaning_ar": "الفقرة القطنية",
+        "pronunciation_guide": "LUM-bar VER-teh-brah",
+        "term_id": "t_0614",
+        "audio_id": "a_0788",
+        "label_pos": {
+          "x": 230,
+          "y": 574
+        },
+        "target_pos": {
+          "x": 518,
+          "y": 574
+        },
+        "hit_area": {
+          "x": 484,
+          "y": 514,
+          "w": 96,
+          "h": 128
+        }
+      },
+      {
+        "number": 10,
+        "term": "Humerus",
+        "accepted_terms": [
+          "Humerus"
+        ],
+        "combining_forms": "humer/o",
+        "meaning_en": "Upper arm bone.",
+        "meaning_ar": "عظم العضد",
+        "pronunciation_guide": "HYOO-mer-us",
+        "term_id": "t_0615",
+        "audio_id": "a_0789",
+        "label_pos": {
+          "x": 840,
+          "y": 548
+        },
+        "target_pos": {
+          "x": 696,
+          "y": 548
+        },
+        "hit_area": {
+          "x": 656,
+          "y": 340,
+          "w": 74,
+          "h": 290
+        }
+      },
+      {
+        "number": 11,
+        "term": "Ulna",
+        "accepted_terms": [
+          "Ulna"
+        ],
+        "combining_forms": "uln/o",
+        "meaning_en": "One of two lower arm bones. The ulna is located on the little finger side of the hand.",
+        "meaning_ar": "عظم الزند",
+        "pronunciation_guide": "UL-nah",
+        "term_id": "t_0616",
+        "audio_id": "a_0790",
+        "label_pos": {
+          "x": 840,
+          "y": 622
+        },
+        "target_pos": {
+          "x": 710,
+          "y": 682
+        },
+        "hit_area": {
+          "x": 694,
+          "y": 628,
+          "w": 56,
+          "h": 190
+        }
+      },
+      {
+        "number": 12,
+        "term": "Radius",
+        "accepted_terms": [
+          "Radius"
+        ],
+        "combining_forms": "radi/o",
+        "meaning_en": "One of two lower arm bones. The radius is located on the thumb side of the hand.",
+        "meaning_ar": "عظم الكعبرة",
+        "pronunciation_guide": "RA-de-us",
+        "term_id": "t_0617",
+        "audio_id": "a_0791",
+        "label_pos": {
+          "x": 840,
+          "y": 700
+        },
+        "target_pos": {
+          "x": 736,
+          "y": 704
+        },
+        "hit_area": {
+          "x": 722,
+          "y": 630,
+          "w": 56,
+          "h": 190
+        }
+      },
+      {
+        "number": 13,
+        "term": "Pelvis",
+        "accepted_terms": [
+          "Pelvis",
+          "Pelvic girdle"
+        ],
+        "combining_forms": "pelv/o",
+        "meaning_en": "Lower part of the trunk of the body including the hip bone, tailbone, and sacrum (lower backbones).",
+        "meaning_ar": "الحوض",
+        "pronunciation_guide": "PEL-vis",
+        "term_id": "t_0618",
+        "audio_id": "a_0792",
+        "label_pos": {
+          "x": 76,
+          "y": 744
+        },
+        "target_pos": {
+          "x": 112,
+          "y": 744
+        },
+        "hit_area": {
+          "x": 366,
+          "y": 638,
+          "w": 300,
+          "h": 200
+        }
+      },
+      {
+        "number": 14,
+        "term": "Ilium",
+        "accepted_terms": [
+          "Ilium"
+        ],
+        "combining_forms": "ili/o",
+        "meaning_en": "Side, high portion of the hip bone (pelvis).",
+        "meaning_ar": "الحرقفة",
+        "pronunciation_guide": "IL-e-um",
+        "term_id": "t_0619",
+        "audio_id": "a_0793",
+        "label_pos": {
+          "x": 208,
+          "y": 688
+        },
+        "target_pos": {
+          "x": 412,
+          "y": 688
+        },
+        "hit_area": {
+          "x": 370,
+          "y": 638,
+          "w": 128,
+          "h": 118
+        }
+      },
+      {
+        "number": 15,
+        "term": "Pubis",
+        "accepted_terms": [
+          "Pubis",
+          "Pubic bone"
+        ],
+        "combining_forms": "pub/o",
+        "meaning_en": "Anterior lower portion of the pelvic bone.",
+        "meaning_ar": "العانة",
+        "pronunciation_guide": "",
+        "term_id": "t_0620",
+        "audio_id": "a_0794",
+        "label_pos": {
+          "x": 208,
+          "y": 742
+        },
+        "target_pos": {
+          "x": 484,
+          "y": 780
+        },
+        "hit_area": {
+          "x": 434,
+          "y": 744,
+          "w": 152,
+          "h": 64
+        }
+      },
+      {
+        "number": 16,
+        "term": "Ischium",
+        "accepted_terms": [
+          "Ischium"
+        ],
+        "combining_forms": "ischi/o",
+        "meaning_en": "Lowest posterior portion of the pelvic bone.",
+        "meaning_ar": "الإسك (الورك)",
+        "pronunciation_guide": "",
+        "term_id": "t_0621",
+        "audio_id": "a_0795",
+        "label_pos": {
+          "x": 208,
+          "y": 792
+        },
+        "target_pos": {
+          "x": 446,
+          "y": 804
+        },
+        "hit_area": {
+          "x": 426,
+          "y": 774,
+          "w": 180,
+          "h": 62
+        }
+      },
+      {
+        "number": 17,
+        "term": "Sacrum",
+        "accepted_terms": [
+          "Sacrum"
+        ],
+        "combining_forms": "sacr/o",
+        "meaning_en": "Triangular bone in the lower back, below the lumbar bones and formed by five fused bones.",
+        "meaning_ar": "العجز",
+        "pronunciation_guide": "SA-krum",
+        "term_id": "t_0622",
+        "audio_id": "a_0796",
+        "label_pos": {
+          "x": 840,
+          "y": 768
+        },
+        "target_pos": {
+          "x": 534,
+          "y": 732
+        },
+        "hit_area": {
+          "x": 486,
+          "y": 686,
+          "w": 96,
+          "h": 88
+        }
+      },
+      {
+        "number": 18,
+        "term": "Carpals",
+        "accepted_terms": [
+          "Carpals",
+          "Carpal bones"
+        ],
+        "combining_forms": "carp/o",
+        "meaning_en": "Wrist bones.",
+        "meaning_ar": "عظام الرسغ",
+        "pronunciation_guide": "KAR-palz",
+        "term_id": "t_0623",
+        "audio_id": "a_0797",
+        "label_pos": {
+          "x": 898,
+          "y": 830
+        },
+        "target_pos": {
+          "x": 776,
+          "y": 836
+        },
+        "hit_area": {
+          "x": 736,
+          "y": 808,
+          "w": 66,
+          "h": 52
+        }
+      },
+      {
+        "number": 19,
+        "term": "Metacarpals",
+        "accepted_terms": [
+          "Metacarpals",
+          "Metacarpal bones"
+        ],
+        "combining_forms": "metacarp/o",
+        "meaning_en": "Bones of the hand between the wrist bones (carpals) and the finger bones (phalanges).",
+        "meaning_ar": "عظام المشط (راحة اليد)",
+        "pronunciation_guide": "met-ah-KAR-palz",
+        "term_id": "t_0624",
+        "audio_id": "a_0620",
+        "label_pos": {
+          "x": 748,
+          "y": 1030
+        },
+        "target_pos": {
+          "x": 766,
+          "y": 868
+        },
+        "hit_area": {
+          "x": 736,
+          "y": 846,
+          "w": 70,
+          "h": 58
+        }
+      },
+      {
+        "number": 20,
+        "term": "Phalanges",
+        "accepted_terms": [
+          "Phalanges",
+          "Phalanx"
+        ],
+        "combining_forms": "phalang/o",
+        "meaning_en": "Finger and toe bones.",
+        "meaning_ar": "السُّلاميات (عظام الأصابع)",
+        "pronunciation_guide": "fah-LAN-jeez",
+        "term_id": "t_0625",
+        "audio_id": "a_0798",
+        "label_pos": {
+          "x": 862,
+          "y": 956
+        },
+        "target_pos": {
+          "x": 794,
+          "y": 946
+        },
+        "hit_area": {
+          "x": 758,
+          "y": 898,
+          "w": 84,
+          "h": 98
+        }
+      },
+      {
+        "number": 21,
+        "term": "Femur",
+        "accepted_terms": [
+          "Femur",
+          "Thigh bone"
+        ],
+        "combining_forms": "femor/o",
+        "meaning_en": "Thigh bone.",
+        "meaning_ar": "عظم الفخذ",
+        "pronunciation_guide": "FE-mur",
+        "term_id": "t_0626",
+        "audio_id": "a_0799",
+        "label_pos": {
+          "x": 208,
+          "y": 1028
+        },
+        "target_pos": {
+          "x": 414,
+          "y": 1030
+        },
+        "hit_area": {
+          "x": 372,
+          "y": 764,
+          "w": 98,
+          "h": 396
+        }
+      },
+      {
+        "number": 22,
+        "term": "Patella",
+        "accepted_terms": [
+          "Patella",
+          "Kneecap"
+        ],
+        "combining_forms": "patell/o",
+        "meaning_en": "Kneecap.",
+        "meaning_ar": "الرضفة (صَابونة الركبة)",
+        "pronunciation_guide": "pah-TEL-ah",
+        "term_id": "t_0627",
+        "audio_id": "a_0800",
+        "label_pos": {
+          "x": 208,
+          "y": 1140
+        },
+        "target_pos": {
+          "x": 434,
+          "y": 1142
+        },
+        "hit_area": {
+          "x": 402,
+          "y": 1106,
+          "w": 68,
+          "h": 68
+        }
+      },
+      {
+        "number": 23,
+        "term": "Tibia",
+        "accepted_terms": [
+          "Tibia",
+          "Shinbone"
+        ],
+        "combining_forms": "tibi/o",
+        "meaning_en": "Larger of the two lower leg bones; the shin bone.",
+        "meaning_ar": "عظم الظنبوب (الساق)",
+        "pronunciation_guide": "TIB-e-ah",
+        "term_id": "t_0628",
+        "audio_id": "a_0801",
+        "label_pos": {
+          "x": 208,
+          "y": 1276
+        },
+        "target_pos": {
+          "x": 456,
+          "y": 1276
+        },
+        "hit_area": {
+          "x": 416,
+          "y": 1168,
+          "w": 66,
+          "h": 360
+        }
+      },
+      {
+        "number": 24,
+        "term": "Fibula",
+        "accepted_terms": [
+          "Fibula"
+        ],
+        "combining_forms": "fibul/o, perone/o",
+        "meaning_en": "Smaller lower leg bone.",
+        "meaning_ar": "عظم الشظية",
+        "pronunciation_guide": "FIB-u-lah",
+        "term_id": "t_0629",
+        "audio_id": "a_0802",
+        "label_pos": {
+          "x": 210,
+          "y": 1384
+        },
+        "target_pos": {
+          "x": 416,
+          "y": 1384
+        },
+        "hit_area": {
+          "x": 382,
+          "y": 1188,
+          "w": 52,
+          "h": 344
+        }
+      },
+      {
+        "number": 25,
+        "term": "Tarsals",
+        "accepted_terms": [
+          "Tarsals",
+          "Tarsal bones"
+        ],
+        "combining_forms": "tars/o",
+        "meaning_en": "Seven bones forming the ankle region.",
+        "meaning_ar": "عظام الكاحل (رسغ القدم)",
+        "pronunciation_guide": "",
+        "term_id": "t_0630",
+        "audio_id": "a_0803",
+        "label_pos": {
+          "x": 284,
+          "y": 1508
+        },
+        "target_pos": {
+          "x": 434,
+          "y": 1522
+        },
+        "hit_area": {
+          "x": 406,
+          "y": 1496,
+          "w": 86,
+          "h": 62
+        }
+      },
+      {
+        "number": 26,
+        "term": "Metatarsals",
+        "accepted_terms": [
+          "Metatarsals",
+          "Metatarsal bones"
+        ],
+        "combining_forms": "metatars/o",
+        "meaning_en": "Foot bones.",
+        "meaning_ar": "أمشاط القدم",
+        "pronunciation_guide": "meh-tah-TAR-salz",
+        "term_id": "t_0631",
+        "audio_id": "a_0804",
+        "label_pos": {
+          "x": 284,
+          "y": 1576
+        },
+        "target_pos": {
+          "x": 424,
+          "y": 1592
+        },
+        "hit_area": {
+          "x": 396,
+          "y": 1550,
+          "w": 96,
+          "h": 68
+        }
+      },
+      {
+        "number": 27,
+        "term": "Medial malleolus",
+        "accepted_terms": [
+          "Medial malleolus"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Prominent bony projection at the inner side of the ankle (distal tibia).",
+        "meaning_ar": "الكعب الأنسي",
+        "pronunciation_guide": "",
+        "term_id": "t_0632",
+        "audio_id": "a_0805",
+        "label_pos": {
+          "x": 694,
+          "y": 1474
+        },
+        "target_pos": {
+          "x": 576,
+          "y": 1508
+        },
+        "hit_area": {
+          "x": 546,
+          "y": 1478,
+          "w": 58,
+          "h": 54
+        }
+      }
+    ]
+  },
+  {
+    "id": "respiratory",
+    "title_en": "Respiratory System",
+    "title_ar": "الجهاز التنفسي",
+    "subtitle_en": "Anatomy",
+    "pdf_page": 279,
+    "study_image": "./images/diagrams/respiratory_study.webp",
+    "quiz_image": "./images/diagrams/respiratory_quiz.webp",
+    "width": 1326,
+    "height": 1460,
+    "labels": [
+      {
+        "number": 1,
+        "term": "Nose",
+        "accepted_terms": [
+          "Nose"
+        ],
+        "combining_forms": "nas/o, rhin/o",
+        "meaning_en": "Structure that is the organ of smell and permits air to enter and leave the body.",
+        "meaning_ar": "الأنف",
+        "pronunciation_guide": "noz",
+        "term_id": "t_0633",
+        "audio_id": "a_0806",
+        "label_pos": {
+          "x": 348,
+          "y": 286
+        },
+        "target_pos": {
+          "x": 446,
+          "y": 286
+        },
+        "hit_area": {
+          "x": 425,
+          "y": 225,
+          "w": 70,
+          "h": 95
+        }
+      },
+      {
+        "number": 2,
+        "term": "Adenoids",
+        "accepted_terms": [
+          "Adenoids",
+          "Adenoid"
+        ],
+        "combining_forms": "adenoid/o",
+        "meaning_en": "Lymphatic tissue in the upper part of the throat near the nasal passageways.",
+        "meaning_ar": "اللحمية (الناميات الأنفية)",
+        "pronunciation_guide": "AD-eh-noydz",
+        "term_id": "t_0634",
+        "audio_id": "a_0807",
+        "label_pos": {
+          "x": 962,
+          "y": 232
+        },
+        "target_pos": {
+          "x": 682,
+          "y": 306
+        },
+        "hit_area": {
+          "x": 664,
+          "y": 282,
+          "w": 46,
+          "h": 48
+        }
+      },
+      {
+        "number": 3,
+        "term": "Tonsils",
+        "accepted_terms": [
+          "Tonsils",
+          "Tonsil"
+        ],
+        "combining_forms": "tonsill/o",
+        "meaning_en": "Lymphatic tissue in the back of the mouth near the throat.",
+        "meaning_ar": "اللوزتان",
+        "pronunciation_guide": "TON-silz",
+        "term_id": "t_0635",
+        "audio_id": "a_0808",
+        "label_pos": {
+          "x": 962,
+          "y": 360
+        },
+        "target_pos": {
+          "x": 674,
+          "y": 360
+        },
+        "hit_area": {
+          "x": 652,
+          "y": 336,
+          "w": 44,
+          "h": 48
+        }
+      },
+      {
+        "number": 4,
+        "term": "Pharynx",
+        "accepted_terms": [
+          "Pharynx",
+          "Throat"
+        ],
+        "combining_forms": "pharyng/o",
+        "meaning_en": "Organ behind the mouth that receives swallowed food and delivers it into the esophagus. The pharynx (throat) also receives air from the nose and passes it to the trachea (windpipe).",
+        "meaning_ar": "البلعوم (الحلق)",
+        "pronunciation_guide": "FAR-inks",
+        "term_id": "t_0585",
+        "audio_id": "a_0762",
+        "label_pos": {
+          "x": 348,
+          "y": 382
+        },
+        "target_pos": {
+          "x": 682,
+          "y": 418
+        },
+        "hit_area": {
+          "x": 642,
+          "y": 322,
+          "w": 68,
+          "h": 128
+        }
+      },
+      {
+        "number": 5,
+        "term": "Epiglottis",
+        "accepted_terms": [
+          "Epiglottis"
+        ],
+        "combining_forms": "epiglott/o",
+        "meaning_en": "Flap of cartilage that covers the mouth of the trachea when swallowing occurs so that food cannot enter the airway.",
+        "meaning_ar": "لسان المزمار",
+        "pronunciation_guide": "ep-ih-GLOT-tis",
+        "term_id": "t_0636",
+        "audio_id": "a_0313",
+        "label_pos": {
+          "x": 962,
+          "y": 438
+        },
+        "target_pos": {
+          "x": 658,
+          "y": 438
+        },
+        "hit_area": {
+          "x": 636,
+          "y": 415,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "number": 6,
+        "term": "Larynx",
+        "accepted_terms": [
+          "Larynx",
+          "Voice box"
+        ],
+        "combining_forms": "laryng/o",
+        "meaning_en": "Voice box; located at the top of the trachea and containing vocal cords.",
+        "meaning_ar": "الحنجرة (صندوق الصوت)",
+        "pronunciation_guide": "LAR-inks",
+        "term_id": "t_0637",
+        "audio_id": "a_0809",
+        "label_pos": {
+          "x": 262,
+          "y": 566
+        },
+        "target_pos": {
+          "x": 664,
+          "y": 512
+        },
+        "hit_area": {
+          "x": 638,
+          "y": 456,
+          "w": 56,
+          "h": 94
+        }
+      },
+      {
+        "number": 7,
+        "term": "Trachea",
+        "accepted_terms": [
+          "Trachea",
+          "Windpipe"
+        ],
+        "combining_forms": "trache/o",
+        "meaning_en": "Tube that carries air from the throat to the BRONCHIAL TUBES; the windpipe.",
+        "meaning_ar": "القصبة الهوائية",
+        "pronunciation_guide": "TRA-ke-ah",
+        "term_id": "t_0638",
+        "audio_id": "a_0810",
+        "label_pos": {
+          "x": 1088,
+          "y": 546
+        },
+        "target_pos": {
+          "x": 684,
+          "y": 546
+        },
+        "hit_area": {
+          "x": 656,
+          "y": 505,
+          "w": 58,
+          "h": 225
+        }
+      },
+      {
+        "number": 8,
+        "term": "Pleura",
+        "accepted_terms": [
+          "Pleura"
+        ],
+        "combining_forms": "pleur/o",
+        "meaning_en": "Double membrane that surrounds the lungs. Pleural means pertaining to the pleura.",
+        "meaning_ar": "الغشاء الجنبي (الجنب)",
+        "pronunciation_guide": "PLOO-rah",
+        "term_id": "t_0639",
+        "audio_id": "a_0234",
+        "label_pos": {
+          "x": 258,
+          "y": 688
+        },
+        "target_pos": {
+          "x": 446,
+          "y": 688
+        },
+        "hit_area": {
+          "x": 412,
+          "y": 558,
+          "w": 215,
+          "h": 445
+        }
+      },
+      {
+        "number": 9,
+        "term": "Pleural space",
+        "accepted_terms": [
+          "Pleural space",
+          "Pleural cavity"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Thin space between the layers of the pleura surrounding each lung.",
+        "meaning_ar": "الحيز الجنبي",
+        "pronunciation_guide": "",
+        "term_id": "t_0640",
+        "audio_id": "a_0811",
+        "label_pos": {
+          "x": 258,
+          "y": 764
+        },
+        "target_pos": {
+          "x": 448,
+          "y": 764
+        },
+        "hit_area": {
+          "x": 420,
+          "y": 742,
+          "w": 48,
+          "h": 48
+        }
+      },
+      {
+        "number": 10,
+        "term": "Lung",
+        "accepted_terms": [
+          "Lung",
+          "Lungs"
+        ],
+        "combining_forms": "pneumon/o, pulmon/o",
+        "meaning_en": "One of two paired organs in the chest through which oxygen enters and carbon dioxide leaves the body.",
+        "meaning_ar": "الرئة",
+        "pronunciation_guide": "lung",
+        "term_id": "t_0641",
+        "audio_id": "a_0812",
+        "label_pos": {
+          "x": 258,
+          "y": 814
+        },
+        "target_pos": {
+          "x": 482,
+          "y": 814
+        },
+        "hit_area": {
+          "x": 425,
+          "y": 565,
+          "w": 220,
+          "h": 425
+        }
+      },
+      {
+        "number": 11,
+        "term": "Bronchial tubes",
+        "accepted_terms": [
+          "Bronchial tubes",
+          "Bronchi",
+          "Bronchus"
+        ],
+        "combining_forms": "bronch/o",
+        "meaning_en": "One of two tubes that carry air from the windpipe to the lungs. Also called a bronchus (plural: bronchi).",
+        "meaning_ar": "الشُّعب الهوائية",
+        "pronunciation_guide": "BRONG-ke-al toob",
+        "term_id": "t_0642",
+        "audio_id": "a_0813",
+        "label_pos": {
+          "x": 1120,
+          "y": 800
+        },
+        "target_pos": {
+          "x": 696,
+          "y": 800
+        },
+        "hit_area": {
+          "x": 636,
+          "y": 722,
+          "w": 125,
+          "h": 110
+        }
+      },
+      {
+        "number": 12,
+        "term": "Bronchiole",
+        "accepted_terms": [
+          "Bronchiole",
+          "Bronchioles"
+        ],
+        "combining_forms": "bronchiol/o",
+        "meaning_en": "Small bronchial tube.",
+        "meaning_ar": "الشُّعيبات الهوائية",
+        "pronunciation_guide": "BRONG-ke-ol",
+        "term_id": "t_0643",
+        "audio_id": "a_0814",
+        "label_pos": {
+          "x": 258,
+          "y": 932
+        },
+        "target_pos": {
+          "x": 470,
+          "y": 892
+        },
+        "hit_area": {
+          "x": 438,
+          "y": 780,
+          "w": 175,
+          "h": 180
+        }
+      },
+      {
+        "number": 13,
+        "term": "Heart",
+        "accepted_terms": [
+          "Heart"
+        ],
+        "combining_forms": "cardi/o, coron/o",
+        "meaning_en": "Hollow, muscular organ in the chest that pumps blood throughout the body.",
+        "meaning_ar": "القلب",
+        "pronunciation_guide": "hart",
+        "term_id": "t_0573",
+        "audio_id": "a_0750",
+        "label_pos": {
+          "x": 732,
+          "y": 934
+        },
+        "target_pos": {
+          "x": 732,
+          "y": 934
+        },
+        "hit_area": {
+          "x": 660,
+          "y": 860,
+          "w": 145,
+          "h": 135
+        }
+      },
+      {
+        "number": 14,
+        "term": "Diaphragm",
+        "accepted_terms": [
+          "Diaphragm"
+        ],
+        "combining_forms": "phren/o",
+        "meaning_en": "Muscle that separates the chest from the abdomen.",
+        "meaning_ar": "الحجاب الحاجز",
+        "pronunciation_guide": "DI-ah-fram",
+        "term_id": "t_0644",
+        "audio_id": "a_0238",
+        "label_pos": {
+          "x": 262,
+          "y": 1122
+        },
+        "target_pos": {
+          "x": 488,
+          "y": 1122
+        },
+        "hit_area": {
+          "x": 376,
+          "y": 1005,
+          "w": 570,
+          "h": 115
+        }
+      },
+      {
+        "number": 15,
+        "term": "Alveoli or air sacs",
+        "accepted_terms": [
+          "Alveoli or air sacs",
+          "Alveoli",
+          "Air sacs"
+        ],
+        "combining_forms": "alveol/o",
+        "meaning_en": "Thin-walled sacs within the lung. Inhaled oxygen passes into the blood from the sacs, and carbon dioxide passes out from the blood into the sacs to be exhaled (singular: ALVEOLUS).",
+        "meaning_ar": "الحويصلات الهوائية (الأكياس الهوائية)",
+        "pronunciation_guide": "al-VE-o-li",
+        "term_id": "t_0645",
+        "audio_id": "a_0815",
+        "label_pos": {
+          "x": 974,
+          "y": 1336
+        },
+        "target_pos": {
+          "x": 854,
+          "y": 1270
+        },
+        "hit_area": {
+          "x": 715,
+          "y": 1068,
+          "w": 212,
+          "h": 222
+        }
+      }
+    ]
+  },
+  {
+    "id": "urinary",
+    "title_en": "Urinary System",
+    "title_ar": "الجهاز البولي",
+    "subtitle_en": "Anatomy (Female Urinary Tract)",
+    "pdf_page": 289,
+    "study_image": "./images/diagrams/urinary_study.webp",
+    "quiz_image": "./images/diagrams/urinary_quiz.webp",
+    "width": 1244,
+    "height": 1108,
+    "labels": [
+      {
+        "number": 1,
+        "term": "Adrenal gland",
+        "accepted_terms": [
+          "Adrenal gland",
+          "Adrenal"
+        ],
+        "combining_forms": "",
+        "meaning_en": "Two endocrine glands, each above a kidney. The adrenal glands produce hormones such as adrenaline (epinephrine) and hydrocortisone (cortisol).",
+        "meaning_ar": "الغدة الكظرية",
+        "pronunciation_guide": "ah-DRE-nal glanz",
+        "term_id": "t_0646",
+        "audio_id": "a_0816",
+        "label_pos": {
+          "x": 1156,
+          "y": 148
+        },
+        "target_pos": {
+          "x": 628,
+          "y": 178
+        },
+        "hit_area": {
+          "x": 582,
+          "y": 152,
+          "w": 84,
+          "h": 82
+        }
+      },
+      {
+        "number": 2,
+        "term": "Kidney",
+        "accepted_terms": [
+          "Kidney",
+          "Kidneys"
+        ],
+        "combining_forms": "nephr/o, ren/o",
+        "meaning_en": "One of two organs located behind the abdomen that produce urine by filtering wastes from the blood.",
+        "meaning_ar": "الكلية",
+        "pronunciation_guide": "KID-ne",
+        "term_id": "t_0647",
+        "audio_id": "a_0817",
+        "label_pos": {
+          "x": 1062,
+          "y": 344
+        },
+        "target_pos": {
+          "x": 732,
+          "y": 266
+        },
+        "hit_area": {
+          "x": 602,
+          "y": 188,
+          "w": 162,
+          "h": 215
+        }
+      },
+      {
+        "number": 3,
+        "term": "Renal pelvis",
+        "accepted_terms": [
+          "Renal pelvis"
+        ],
+        "combining_forms": "pyel/o",
+        "meaning_en": "Central section of the kidney, where urine collects.",
+        "meaning_ar": "حوض الكلية",
+        "pronunciation_guide": "RE-nal PEL-vis",
+        "term_id": "t_0648",
+        "audio_id": "a_0818",
+        "label_pos": {
+          "x": 1068,
+          "y": 510
+        },
+        "target_pos": {
+          "x": 664,
+          "y": 304
+        },
+        "hit_area": {
+          "x": 602,
+          "y": 270,
+          "w": 68,
+          "h": 86
+        }
+      },
+      {
+        "number": 4,
+        "term": "Ureters",
+        "accepted_terms": [
+          "Ureters",
+          "Ureter"
+        ],
+        "combining_forms": "ureter/o",
+        "meaning_en": "One of two tubes that lead from the kidney to the urinary bladder.",
+        "meaning_ar": "الحالبان",
+        "pronunciation_guide": "YOOR-eh-ter or u-RE-ter",
+        "term_id": "t_0649",
+        "audio_id": "a_0819",
+        "label_pos": {
+          "x": 100,
+          "y": 504
+        },
+        "target_pos": {
+          "x": 622,
+          "y": 412
+        },
+        "hit_area": {
+          "x": 382,
+          "y": 315,
+          "w": 295,
+          "h": 510
+        }
+      },
+      {
+        "number": 5,
+        "term": "Urinary bladder",
+        "accepted_terms": [
+          "Urinary bladder",
+          "Bladder"
+        ],
+        "combining_forms": "cyst/o, vesic/o",
+        "meaning_en": "Muscular sac that holds urine and then releases it to leave the body through the urethra.",
+        "meaning_ar": "المثانة البولية",
+        "pronunciation_guide": "UR-in-air-e BLA-der",
+        "term_id": "t_0650",
+        "audio_id": "a_0820",
+        "label_pos": {
+          "x": 1016,
+          "y": 832
+        },
+        "target_pos": {
+          "x": 594,
+          "y": 870
+        },
+        "hit_area": {
+          "x": 424,
+          "y": 825,
+          "w": 204,
+          "h": 160
+        }
+      },
+      {
+        "number": 6,
+        "term": "Urethra",
+        "accepted_terms": [
+          "Urethra"
+        ],
+        "combining_forms": "urethr/o",
+        "meaning_en": "Tube that carries urine from the urinary bladder to the outside of the body.",
+        "meaning_ar": "الإحليل (مجرى البول)",
+        "pronunciation_guide": "u-RE-thrah",
+        "term_id": "t_0651",
+        "audio_id": "a_0821",
+        "label_pos": {
+          "x": 1016,
+          "y": 1054
+        },
+        "target_pos": {
+          "x": 528,
+          "y": 1002
+        },
+        "hit_area": {
+          "x": 510,
+          "y": 976,
+          "w": 40,
+          "h": 64
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D2B45"/>
+      <stop offset="100%" stop-color="#0B7E84"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Subtle concentric acoustic arcs -->
+  <path d="M132 164 A154 154 0 0 1 380 164" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="10" stroke-linecap="round"/>
+  <!-- Stethoscope / Soundwave emblem -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left and right ear-tube arcs -->
+    <path d="M156 144 V224 C156 286 200 326 256 326 C312 326 356 286 356 224 V144"/>
+    <!-- Vertical stem curving into chest-piece dot -->
+    <path d="M256 326 V372 C256 402 280 422 308 422 C338 422 358 400 358 370 V346"/>
+  </g>
+  <!-- Soundwave bars centered inside the stethoscope loop -->
+  <g fill="#6EE7C8">
+    <rect x="200" y="206" width="20" height="56" rx="10"/>
+    <rect x="234" y="172" width="20" height="120" rx="10"/>
+    <rect x="268" y="192" width="20" height="84" rx="10"/>
+    <rect x="302" y="214" width="20" height="40" rx="10"/>
+  </g>
+  <!-- Ear tips & chest piece -->
+  <circle cx="156" cy="144" r="14" fill="#6EE7C8"/>
+  <circle cx="356" cy="144" r="14" fill="#6EE7C8"/>
+  <circle cx="358" cy="336" r="24" fill="#FFFFFF"/>
+  <circle cx="358" cy="336" r="10" fill="#0B7E84"/>
+</svg>
