@@ -3,6 +3,7 @@
 
 import { getData } from '../dataLoader.js';
 import { store } from '../store.js';
+import { audioPlayer, syncSpeedButtons } from '../audioPlayer.js';
 import { escapeHtml } from '../utils/arabicSearch.js';
 
 export function renderVoicePicker(container, { onChange = null } = {}) {
@@ -10,7 +11,9 @@ export function renderVoicePicker(container, { onChange = null } = {}) {
   const voices = manifest.voices;
 
   function draw() {
-    const activeVoice = store.getPrefs().voice || 'us-male';
+    const prefs = store.getPrefs();
+    const activeVoice = prefs.voice || 'us-male';
+    const activeSpeed = prefs.playbackRate === 0.8 ? 0.8 : 1;
     container.innerHTML = `
       <div class="voice-picker" role="radiogroup" aria-label="اختيار الصوت واللهجة">
         ${voices.map((v) => {
@@ -33,6 +36,11 @@ export function renderVoicePicker(container, { onChange = null } = {}) {
           `;
         }).join('')}
       </div>
+      <div class="vp-speed-row" role="group" aria-label="سرعة النطق الطبي">
+        <span>سرعة النطق:</span>
+        <button type="button" class="vp-speed-btn mono-num ${activeSpeed === 1 ? 'selected' : ''}" data-vp-speed="1" aria-pressed="${activeSpeed === 1}">1x طبيعي</button>
+        <button type="button" class="vp-speed-btn mono-num ${activeSpeed === 0.8 ? 'selected' : ''}" data-vp-speed="0.8" aria-pressed="${activeSpeed === 0.8}">0.8x بطيء</button>
+      </div>
     `;
 
     container.querySelectorAll('[data-voice]').forEach((btn) => {
@@ -44,6 +52,15 @@ export function renderVoicePicker(container, { onChange = null } = {}) {
         if (headerSel && headerSel.value !== vid) headerSel.value = vid;
         draw();
         if (onChange) onChange(vid);
+      });
+    });
+
+    container.querySelectorAll('[data-vp-speed]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const rate = parseFloat(btn.dataset.vpSpeed) === 0.8 ? 0.8 : 1;
+        audioPlayer.setSpeed(rate);
+        syncSpeedButtons(rate);
+        draw();
       });
     });
   }

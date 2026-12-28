@@ -466,6 +466,36 @@ export function renderAbbreviationsTest(container) {
     });
   }
 
+  function onKeyDown(e) {
+    if (!session || session.completed || session.index >= session.questions.length) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const tag = document.activeElement?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    const q = session.questions[session.index];
+    const k = e.key.toLowerCase();
+    if (k === 'r') {
+      const btn = container.querySelector('#ab-play-q') || container.querySelector('.feedback-box [data-play]');
+      btn?.click();
+      return;
+    }
+    if (!q.answered && (q.mode === 'A' || q.mode === 'B' || q.mode === 'E')) {
+      const idx = ['1', '2', '3', '4'].indexOf(k) >= 0 ? ['1', '2', '3', '4'].indexOf(k) : ['a', 'b', 'c', 'd'].indexOf(k);
+      if (idx >= 0) {
+        container.querySelectorAll('[data-ab-opt]')[idx]?.click();
+      }
+    } else if (q.answered && (e.key === 'Enter' || e.key === ' ')) {
+      const nextBtn = container.querySelector('#ab-next');
+      if (nextBtn) {
+        e.preventDefault();
+        nextBtn.click();
+      }
+    }
+  }
+  document.addEventListener('keydown', onKeyDown);
+
   renderHub();
-  return () => audioPlayer.stop();
+  return () => {
+    document.removeEventListener('keydown', onKeyDown);
+    audioPlayer.stop();
+  };
 }

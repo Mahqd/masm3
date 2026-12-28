@@ -4,7 +4,7 @@
   "institution_ar": "كلية الطب والعلوم الصحية – جامعة بوليتكنك فلسطين",
   "institution_en": "College of Medicine & Health Sciences – Palestine Polytechnic University",
   "source_textbook": "Medical Terminology: A Short Course, 8th Edition — Davi-Ellen Chabner",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "chapters": [
     {
       "id": "ch1",

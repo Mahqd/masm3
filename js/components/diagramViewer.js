@@ -183,23 +183,37 @@ export function createDiagramViewer(container, {
         svg.appendChild(g);
       }
     } else if (mode === 'labeling') {
-      // Subtle unlabeled markers on both target anatomical spot & label tip
+      // Subtle unlabeled markers on both target anatomical spot & distant pointer tip
+      const dotR = Math.max(10, Math.round(W * 0.011));
       for (const lbl of diagram.labels || []) {
         svg.appendChild(svgEl('circle', {
           class: 'dv-dot-neutral',
           cx: lbl.target_pos.x,
           cy: lbl.target_pos.y,
-          r: Math.max(10, Math.round(W * 0.011)),
+          r: dotR,
           'data-target-num': lbl.number,
         }));
+        if (
+          lbl.label_pos &&
+          Math.hypot(lbl.target_pos.x - lbl.label_pos.x, lbl.target_pos.y - lbl.label_pos.y) > 30
+        ) {
+          svg.appendChild(svgEl('circle', {
+            class: 'dv-dot-neutral',
+            cx: lbl.label_pos.x,
+            cy: lbl.label_pos.y,
+            r: Math.max(8, Math.round(dotR * 0.85)),
+            opacity: '0.72',
+            'data-label-tip-num': lbl.number,
+          }));
+        }
       }
       if (labelingOverlay) {
         const { targetNum, wrongPt, isCorrect } = labelingOverlay;
         const target = (diagram.labels || []).find((l) => l.number === targetNum);
         if (target) {
-          // Highlight true anatomical location in green
-          const ha = target.hit_area;
-          if (ha) {
+          // Highlight true anatomical location(s) in green
+          const boxes = [target.hit_area, ...(target.extra_hit_areas || [])].filter(Boolean);
+          for (const ha of boxes) {
             svg.appendChild(svgEl('rect', {
               x: ha.x,
               y: ha.y,
@@ -297,10 +311,10 @@ export function createDiagramViewer(container, {
       return { isCorrect: true, distance: Math.min(dTarget, dLabel) };
     }
 
-    // 2. Inside target's hit_area (padded slightly for touch ergonomics on phones)
-    const ha = targetLabel.hit_area;
-    if (ha) {
-      const pad = 16;
+    // 2. Inside target's hit_area or extra_hit_areas (padded for touch ergonomics on phones)
+    const boxes = [targetLabel.hit_area, ...(targetLabel.extra_hit_areas || [])].filter(Boolean);
+    const pad = 14;
+    for (const ha of boxes) {
       const inBox =
         imgX >= ha.x - pad &&
         imgX <= ha.x + ha.w + pad &&

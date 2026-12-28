@@ -5,11 +5,18 @@
 import { getData, CHAPTER_LABELS_AR } from '../dataLoader.js';
 import { store } from '../store.js';
 import { audioPlayer } from '../audioPlayer.js';
+import { createDiagramViewer } from '../components/diagramViewer.js';
 import { renderQuizSummary } from '../components/quizSummary.js';
 import { renderProgressHeader } from '../components/progressHeader.js';
 import { confirmDialog, showToast } from '../components/modal.js';
 import { icon, soundBars } from '../icons.js';
 import { shuffle } from '../utils/shuffle.js';
+import {
+  pickTermDistractors,
+  pickDiagramDistractors,
+  pickAbbrFullTermDistractors,
+  formatAbbrFullDisplay,
+} from '../utils/distractors.js';
 import { escapeHtml } from '../utils/arabicSearch.js';
 
 const TEST_TYPE_LABELS = {
@@ -21,11 +28,19 @@ const TEST_TYPE_LABELS = {
 };
 
 export function renderMistakes(container) {
-  const { terms, abbreviations, diagramsById } = getData();
+  const { terms, abbreviations, diagrams, diagramsById, abbrsById } = getData();
   let filterType = 'all';
   let filterChapter = 'all';
   let sortBy = 'freq'; // 'freq' | 'recent'
   let retrySession = null;
+  let retryViewer = null;
+
+  function destroyRetryViewer() {
+    if (retryViewer) {
+      retryViewer.destroy();
+      retryViewer = null;
+    }
+  }
 
   function getFiltered() {
     let list = store.getMistakesList({ includeMastered: false });
@@ -36,26 +51,82 @@ export function renderMistakes(container) {
     return list;
   }
 
-  // Targeted inline MCQ retry quiz working seamlessly for ANY filtered subset (even mixed across types!)
+  // Targeted inline retry quiz using authentic Diagram Viewer, Abbr distractors, or Term distractors
   function startInlineRetry(mistakesList) {
-    const allChoicesPool = [
-      ...terms.map((t) => ({ id: t.id, en: t.meaning_en, ar: t.meaning_ar })),
-      ...abbreviations.map((a) => ({ id: a.id, en: a.full_terms.join(' / '), ar: a.meaning_ar })),
-    ];
-
+    const termsPool = terms.filter((t) => !t.term.startsWith('Word-Analysis Rule'));
     const questions = shuffle(mistakesList).map((m) => {
-      const rightText = m.meaningEn || m.correctAnswer;
-      const used = new Set([rightText.toLowerCase()]);
-      const distractors = [];
-      for (const cand of shuffle(allChoicesPool)) {
-        if (distractors.length >= 3) break;
-        const txt = cand.en;
-        if (!txt || used.has(txt.toLowerCase())) continue;
-        used.add(txt.toLowerCase());
-        distractors.push({ id: cand.id, label: txt, isCorrect: false });
+      // 1. Diagram mistake (image-mcq, writing on diagram, or labeling)
+      if (m.diagramId && diagramsById.has(m.diagramId)) {
+        const diag = diagramsById.get(m.diagramId);
+        const lbl = diag.labels.find(
+          (l) => l.number === m.diagramLabelNum || l.term.toLowerCase() === (m.term || '').toLowerCase()
+        );
+        if (lbl) {
+          const distractors = pickDiagramDistractors(lbl, diag, diagrams, 3);
+          const options = shuffle([
+            { id: `${diag.id}_${lbl.number}_ok`, label: lbl.term, isCorrect: true },
+            ...distractors,
+          ]);
+          return {
+            mistake: m,
+            kind: 'diagram',
+            diagram: diag,
+            label: lbl,
+            correctDisplay: lbl.term,
+            options,
+            answered: false,
+            chosenId: null,
+            isCorrect: false,
+          };
+        }
       }
-      const options = shuffle([{ id: m.key, label: rightText, isCorrect: true }, ...distractors]);
-      return { mistake: m, options, answered: false, chosenId: null, isCorrect: false };
+
+      // 2. Abbreviation mistake
+      if (m.testType === 'abbreviations' || m.chapter === 'abbreviations') {
+        const abbrObj = abbrsById.get(m.itemId) || abbreviations.find((a) => a.abbr === m.term);
+        if (abbrObj) {
+          const correctDisplay = formatAbbrFullDisplay(abbrObj);
+          const distractors = pickAbbrFullTermDistractors(abbrObj, abbreviations, 3);
+          const options = shuffle([
+            { id: `${abbrObj.id}_ok`, label: correctDisplay, isCorrect: true },
+            ...distractors,
+          ]);
+          return {
+            mistake: m,
+            kind: 'abbr',
+            abbr: abbrObj,
+            correctDisplay,
+            options,
+            answered: false,
+            chosenId: null,
+            isCorrect: false,
+          };
+        }
+      }
+
+      // 3. Regular Term mistake (use coreGloss-guarded distractors)
+      const rightText = m.meaningEn || m.correctAnswer;
+      const targetObj = {
+        id: m.itemId || m.key,
+        term: m.term,
+        meaning_en: rightText,
+        category: terms.find((t) => t.id === m.itemId)?.category || '',
+        audio_id: m.audioId || null,
+      };
+      const distractors = pickTermDistractors(targetObj, termsPool, 3);
+      const options = shuffle([
+        { id: m.key, label: rightText, isCorrect: true },
+        ...distractors,
+      ]);
+      return {
+        mistake: m,
+        kind: 'term',
+        correctDisplay: rightText,
+        options,
+        answered: false,
+        chosenId: null,
+        isCorrect: false,
+      };
     });
 
     retrySession = { questions, index: 0, correct: 0, wrong: 0, newMistakes: [] };
@@ -63,6 +134,7 @@ export function renderMistakes(container) {
   }
 
   function renderRetryActive() {
+    destroyRetryViewer();
     if (!retrySession || retrySession.index >= retrySession.questions.length) {
       const s = retrySession;
       retrySession = null;
@@ -85,7 +157,7 @@ export function renderMistakes(container) {
     const isLast = retrySession.index === retrySession.questions.length - 1;
 
     container.innerHTML = `
-      <div class="view-enter listening-stage">
+      <div class="view-enter ${q.kind === 'diagram' ? '' : 'listening-stage'}">
         <div class="page-header">
           <div class="page-title-wrap">
             <button type="button" class="back-link" id="mk-exit-retry">${icon('arrowRight')}<span>العودة إلى قائمة الأخطاء</span></button>
@@ -96,48 +168,94 @@ export function renderMistakes(container) {
 
         <div id="mk-progress"></div>
 
-        <div class="listen-card">
-          <div class="listen-meta">
-            <span class="badge badge-teal">السؤال ${retrySession.index + 1} من ${retrySession.questions.length}</span>
-            <span class="badge badge-amber mono-num">أخطأت ${m.wrongCount} مرة</span>
+        ${q.kind === 'diagram' ? `
+          <div class="split-workspace">
+            <div id="mk-retry-dv"></div>
+            <div class="card stack">
+              <div class="listen-meta" style="justify-content:space-between;">
+                <span class="badge badge-teal">السؤال ${retrySession.index + 1} من ${retrySession.questions.length}</span>
+                <span class="badge badge-amber mono-num">أخطأت ${m.wrongCount} مرة</span>
+              </div>
+              <div style="font-size:1.1rem;font-weight:700;color:var(--navy);">
+                ${escapeHtml(q.diagram.title_ar)} — ما اسم الجزء رقم <span class="mono-num">#${q.label.number}</span>؟
+              </div>
+              <div class="options-grid" style="grid-template-columns:1fr;">
+                ${q.options.map((opt, i) => {
+                  const letter = String.fromCharCode(65 + i);
+                  let cls = 'option-btn ltr-opt';
+                  if (q.answered) {
+                    if (opt.isCorrect) cls += ' is-correct';
+                    else if (opt.id === q.chosenId) cls += ' is-wrong';
+                  }
+                  return `
+                    <button type="button" class="${cls}" data-mk-opt="${escapeHtml(opt.id)}" ${q.answered ? 'disabled' : ''}>
+                      <span class="option-key">${letter}</span>
+                      <span class="option-text">${escapeHtml(opt.label)}</span>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+              ${q.answered ? `
+                <div class="feedback-box ${q.isCorrect ? 'correct' : 'wrong'}">
+                  <div class="feedback-head">
+                    <span class="feedback-status">${q.isCorrect ? 'ممتاز! تمت إزالة هذا الخطأ من قائمة المراجعة.' : 'لا يزال يحتاج مراجعة.'}</span>
+                    ${m.audioId ? `<button type="button" class="audio-btn btn-sm" id="mk-retry-play">${soundBars()}<span>استماع</span></button>` : ''}
+                  </div>
+                  <div class="ltr" style="font-weight:700;color:var(--navy);">${escapeHtml(q.label.term)}</div>
+                  <div class="text-sm text-muted">${escapeHtml(m.meaningAr || q.label.meaning_ar || '')}</div>
+                  <div class="row-wrap mt-16" style="justify-content:flex-end;">
+                    <button type="button" class="btn btn-primary" id="mk-retry-next">
+                      <span>${isLast ? 'عرض النتيجة' : 'التالي'}</span>${icon('arrowLeft')}
+                    </button>
+                  </div>
+                </div>
+              ` : ''}
+            </div>
           </div>
-          <div class="ltr" style="font-size:1.5rem;font-weight:700;color:var(--navy);text-align:center;">${escapeHtml(m.term)}</div>
-          <p class="listen-prompt mt-12">اختر المعنى أو الإجابة الصحيحة:</p>
-          ${m.audioId ? `
-            <button type="button" class="audio-btn btn-sm" id="mk-retry-play">${soundBars()}<span>استماع للنطق</span></button>
+        ` : `
+          <div class="listen-card">
+            <div class="listen-meta">
+              <span class="badge badge-teal">السؤال ${retrySession.index + 1} من ${retrySession.questions.length}</span>
+              <span class="badge badge-amber mono-num">أخطأت ${m.wrongCount} مرة</span>
+            </div>
+            <div class="ltr" style="font-size:1.5rem;font-weight:700;color:var(--navy);text-align:center;">${escapeHtml(m.term)}</div>
+            <p class="listen-prompt mt-12">${q.kind === 'abbr' ? 'اختر المصطلح الطبي الكامل الصحيح لهذا الاختصار:' : 'اختر المعنى أو الإجابة الصحيحة:'}</p>
+            ${m.audioId ? `
+              <button type="button" class="audio-btn btn-sm" id="mk-retry-play">${soundBars()}<span>استماع للنطق</span></button>
+            ` : ''}
+          </div>
+
+          <div class="options-grid">
+            ${q.options.map((opt, i) => {
+              const letter = String.fromCharCode(65 + i);
+              let cls = 'option-btn ltr-opt';
+              if (q.answered) {
+                if (opt.isCorrect) cls += ' is-correct';
+                else if (opt.id === q.chosenId) cls += ' is-wrong';
+              }
+              return `
+                <button type="button" class="${cls}" data-mk-opt="${escapeHtml(opt.id)}" ${q.answered ? 'disabled' : ''}>
+                  <span class="option-key">${letter}</span>
+                  <span class="option-text">${escapeHtml(opt.label)}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          ${q.answered ? `
+            <div class="feedback-box ${q.isCorrect ? 'correct' : 'wrong'}">
+              <div class="feedback-head">
+                <span class="feedback-status">${q.isCorrect ? 'ممتاز! تمت إزالة هذا الخطأ من قائمة المراجعة.' : 'لا يزال يحتاج مراجعة.'}</span>
+              </div>
+              <div class="text-sm text-muted">${escapeHtml(m.meaningAr || '')}</div>
+              <div class="row-wrap mt-16" style="justify-content:flex-end;">
+                <button type="button" class="btn btn-primary" id="mk-retry-next">
+                  <span>${isLast ? 'عرض النتيجة' : 'التالي'}</span>${icon('arrowLeft')}
+                </button>
+              </div>
+            </div>
           ` : ''}
-        </div>
-
-        <div class="options-grid">
-          ${q.options.map((opt, i) => {
-            const letter = String.fromCharCode(65 + i);
-            let cls = 'option-btn ltr-opt';
-            if (q.answered) {
-              if (opt.isCorrect) cls += ' is-correct';
-              else if (opt.id === q.chosenId) cls += ' is-wrong';
-            }
-            return `
-              <button type="button" class="${cls}" data-mk-opt="${escapeHtml(opt.id)}" ${q.answered ? 'disabled' : ''}>
-                <span class="option-key">${letter}</span>
-                <span class="option-text">${escapeHtml(opt.label)}</span>
-              </button>
-            `;
-          }).join('')}
-        </div>
-
-        ${q.answered ? `
-          <div class="feedback-box ${q.isCorrect ? 'correct' : 'wrong'}">
-            <div class="feedback-head">
-              <span class="feedback-status">${q.isCorrect ? 'ممتاز! تمت إزالة هذا الخطأ من قائمة المراجعة.' : 'لا يزال يحتاج مراجعة.'}</span>
-            </div>
-            <div class="text-sm text-muted">${escapeHtml(m.meaningAr || '')}</div>
-            <div class="row-wrap mt-16" style="justify-content:flex-end;">
-              <button type="button" class="btn btn-primary" id="mk-retry-next">
-                <span>${isLast ? 'عرض النتيجة' : 'التالي'}</span>${icon('arrowLeft')}
-              </button>
-            </div>
-          </div>
-        ` : ''}
+        `}
       </div>
     `;
 
@@ -148,7 +266,23 @@ export function renderMistakes(container) {
       wrong: retrySession.wrong,
     });
 
+    if (q.kind === 'diagram') {
+      const pinStates = {
+        [q.label.number]: q.answered ? (q.isCorrect ? 'correct' : 'wrong') : 'active',
+      };
+      // Show ONLY the active target pin so other pins don't clutter targeted mistake retry
+      const focusedDiagram = { ...q.diagram, labels: [q.label] };
+      retryViewer = createDiagramViewer(container.querySelector('#mk-retry-dv'), {
+        diagram: focusedDiagram,
+        mode: 'numbered',
+        imageType: 'quiz',
+        pinStates,
+        hintText: 'يمكنك تكبير الرسم وتحريكه لتأكيد موقع الجزء المطلوب.',
+      });
+    }
+
     container.querySelector('#mk-exit-retry').addEventListener('click', () => {
+      destroyRetryViewer();
       retrySession = null;
       drawHub();
     });
@@ -173,7 +307,7 @@ export function renderMistakes(container) {
             raw: m,
             term: m.term,
             studentAnswer: opt?.label || '—',
-            correctAnswer: m.meaningEn || m.correctAnswer,
+            correctAnswer: q.correctDisplay,
             meaningAr: m.meaningAr,
             audioId: m.audioId,
             ltrAnswers: true,
@@ -189,6 +323,7 @@ export function renderMistakes(container) {
   }
 
   function drawHub() {
+    destroyRetryViewer();
     const allActive = store.getMistakesList({ includeMastered: false });
     const filtered = getFiltered();
 
@@ -220,9 +355,14 @@ export function renderMistakes(container) {
               <option value="all" ${filterType === 'all' ? 'selected' : ''}>جميع الاختبارات</option>
               ${Object.entries(TEST_TYPE_LABELS).map(([k, v]) => `<option value="${k}" ${filterType === k ? 'selected' : ''}>${v}</option>`).join('')}
             </select>
-            <select id="mk-filter-ch" class="select" style="max-width:210px;" aria-label="تصفية حسب الفصل">
+            <select id="mk-filter-ch" class="select" style="max-width:230px;" aria-label="تصفية حسب الفصل أو الجهاز">
               <option value="all" ${filterChapter === 'all' ? 'selected' : ''}>جميع الفصول والأجهزة</option>
-              ${Object.entries(CHAPTER_LABELS_AR).map(([k, v]) => `<option value="${k}" ${filterChapter === k ? 'selected' : ''}>${v}</option>`).join('')}
+              <optgroup label="الفصول والأقسام">
+                ${Object.entries(CHAPTER_LABELS_AR).map(([k, v]) => `<option value="${k}" ${filterChapter === k ? 'selected' : ''}>${v}</option>`).join('')}
+              </optgroup>
+              <optgroup label="الأجهزة التشريحية (8)">
+                ${diagrams.map((d) => `<option value="${escapeHtml(d.id)}" ${filterChapter === d.id ? 'selected' : ''}>${escapeHtml(d.title_ar)}</option>`).join('')}
+              </optgroup>
             </select>
             <select id="mk-sort" class="select" style="max-width:200px;" aria-label="ترتيب الأخطاء">
               <option value="freq" ${sortBy === 'freq' ? 'selected' : ''}>الأكثر تكرارًا في الأخطاء</option>
@@ -315,5 +455,8 @@ export function renderMistakes(container) {
   }
 
   drawHub();
-  return () => audioPlayer.stop();
+  return () => {
+    destroyRetryViewer();
+    audioPlayer.stop();
+  };
 }

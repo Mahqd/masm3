@@ -1,7 +1,7 @@
 /* Masm3 | مِسمَع — Service Worker for Offline Caching (Relative ./ paths for GitHub Pages) */
 
-const APP_CACHE = 'masm3-shell-v2';
-const MEDIA_CACHE = 'masm3-media-v2';
+const APP_CACHE = 'masm3-shell-v3';
+const MEDIA_CACHE = 'masm3-media-v3';
 
 const SHELL_ASSETS = [
   './',

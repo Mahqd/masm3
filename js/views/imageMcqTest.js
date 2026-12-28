@@ -326,6 +326,36 @@ export function renderImageMcqTest(container) {
     });
   }
 
+  function onKeyDown(e) {
+    if (!session || session.completed || session.index >= session.questions.length) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const tag = document.activeElement?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    const q = session.questions[session.index];
+    const k = e.key.toLowerCase();
+    if (k === 'r' && q.answered) {
+      container.querySelector('#im-play-ans')?.click();
+      return;
+    }
+    if (!q.answered) {
+      const idx = ['1', '2', '3', '4'].indexOf(k) >= 0 ? ['1', '2', '3', '4'].indexOf(k) : ['a', 'b', 'c', 'd'].indexOf(k);
+      if (idx >= 0) {
+        container.querySelectorAll('[data-opt-id]')[idx]?.click();
+      }
+    } else if (e.key === 'Enter' || e.key === ' ') {
+      const nextBtn = container.querySelector('#im-next');
+      if (nextBtn) {
+        e.preventDefault();
+        nextBtn.click();
+      }
+    }
+  }
+  document.addEventListener('keydown', onKeyDown);
+
   renderSetup();
-  return () => { destroyViewer(); audioPlayer.stop(); };
+  return () => {
+    document.removeEventListener('keydown', onKeyDown);
+    destroyViewer();
+    audioPlayer.stop();
+  };
 }

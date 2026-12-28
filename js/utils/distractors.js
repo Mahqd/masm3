@@ -9,12 +9,36 @@ function normMeaning(s) {
 }
 
 /**
+ * Extract the core gloss of an English meaning for synonym collision detection.
+ * Strips parenthetical notes, takes the first clause before ';' or '.', and removes
+ * leading articles. Preserves full non-parenthetical text when starting with "one of "
+ * so anatomical pairs like Ulna vs Radius remain distinguishable.
+ */
+export function coreGloss(s) {
+  const raw = String(s || '').trim();
+  const withoutParens = raw.replace(/\([^)]*\)/g, ' ');
+  const normFull = normalizeAnswer(withoutParens).replace(/[.;,]+$/g, '');
+  const firstClauseRaw = withoutParens.split(/[;.]/)[0] || '';
+  const firstClause = normalizeAnswer(firstClauseRaw)
+    .replace(/^(the|a|an)\s+/i, '')
+    .replace(/[.;,]+$/g, '')
+    .trim();
+  if (firstClause.startsWith('one of ')) {
+    return normFull.replace(/^(the|a|an)\s+/i, '').trim();
+  }
+  return firstClause || normFull;
+}
+
+/**
  * Pick 3 plausible distractors for Listening Test (English meaning options).
- * Prefers same category & similar meaning length; guarantees unique normalized meanings.
+ * Prefers same category & similar meaning length; guarantees unique normalized meanings
+ * and rejects synonym/coreGloss/audio_id collisions.
  */
 export function pickTermDistractors(target, pool, count = 3) {
   const targetMeaning = normMeaning(target.meaning_en);
+  const targetCore = coreGloss(target.meaning_en);
   const targetTerm = normalizeAnswer(target.term);
+  const targetAudio = target.audio_id || null;
   const targetLen = targetMeaning.length;
 
   const sameCat = [];
@@ -22,11 +46,13 @@ export function pickTermDistractors(target, pool, count = 3) {
 
   for (const item of pool) {
     if (!item || item.id === target.id) continue;
+    if (targetAudio && item.audio_id && item.audio_id === targetAudio) continue;
     const m = normMeaning(item.meaning_en);
+    const c = coreGloss(item.meaning_en);
     if (!m || m === targetMeaning) continue;
+    if (targetCore && c && c === targetCore) continue;
     if (normalizeAnswer(item.term) === targetTerm) continue;
-    // Also exclude abbreviations from term pool collision if identical string
-    const entry = { item, meaning: m, lenDiff: Math.abs(m.length - targetLen) };
+    const entry = { item, meaning: m, core: c, lenDiff: Math.abs(m.length - targetLen) };
     if (item.category === target.category) sameCat.push(entry);
     else otherCat.push(entry);
   }
@@ -38,11 +64,14 @@ export function pickTermDistractors(target, pool, count = 3) {
 
   const chosen = [];
   const usedMeanings = new Set([targetMeaning]);
+  const usedCores = new Set(targetCore ? [targetCore] : []);
 
   for (const candidate of [...rank(sameCat), ...rank(otherCat)]) {
     if (chosen.length >= count) break;
     if (usedMeanings.has(candidate.meaning)) continue;
+    if (candidate.core && usedCores.has(candidate.core)) continue;
     usedMeanings.add(candidate.meaning);
+    if (candidate.core) usedCores.add(candidate.core);
     chosen.push({
       id: candidate.item.id,
       label: candidate.item.meaning_en,

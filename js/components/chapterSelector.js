@@ -1,5 +1,5 @@
 // Reusable multi-chapter selector (with live count, All vs Custom count, persistence)
-// and independent 6-system Anatomical Diagram selector.
+// and independent 8-system Anatomical Diagram selector.
 
 import { getData } from '../dataLoader.js';
 import { store } from '../store.js';
@@ -9,34 +9,63 @@ import { escapeHtml } from '../utils/arabicSearch.js';
 /**
  * Filter pool of listening/quiz items by selected chapters.
  * Excludes the 3 prose rules (Word-Analysis Rule 1/2/3) from quiz pools.
+ * Deduplicates identical spoken terms by audio_id (or normalized term), preferring
+ * primary (non-example_term) entries and merging chapter links.
  */
 export function getListeningPool(selectedChapters) {
   const { terms, abbreviations } = getData();
   const sel = new Set(selectedChapters || []);
   const includeAll = sel.has('all');
   const out = [];
+  const byAudioKey = new Map();
 
   for (const t of terms) {
     if (t.term.startsWith('Word-Analysis Rule')) continue;
-    if (includeAll || t.chapters.some((c) => sel.has(c))) {
-      out.push({
-        id: t.id,
-        kind: 'term',
-        term: t.term,
-        meaning_en: t.meaning_en,
-        meaning_ar: t.meaning_ar,
-        category: t.category,
-        components: t.components || '',
-        pronunciation_guide: t.pronunciation_guide || '',
-        audio_id: t.audio_id,
-        chapters: t.chapters,
-        pdf_page: t.sources?.[0]?.pdf_page || '',
-      });
+    if (!(includeAll || t.chapters.some((c) => sel.has(c)))) continue;
+    const key = t.audio_id || t.term.trim().toLowerCase();
+    const candidate = {
+      id: t.id,
+      kind: 'term',
+      term: t.term,
+      meaning_en: t.meaning_en,
+      meaning_ar: t.meaning_ar,
+      category: t.category,
+      components: t.components || '',
+      pronunciation_guide: t.pronunciation_guide || '',
+      audio_id: t.audio_id,
+      chapters: [...(t.chapters || [])],
+      pdf_page: t.sources?.[0]?.pdf_page || '',
+    };
+    const existingIdx = byAudioKey.get(key);
+    if (existingIdx === undefined) {
+      byAudioKey.set(key, out.length);
+      out.push(candidate);
+    } else {
+      const existing = out[existingIdx];
+      const mergedChapters = Array.from(new Set([...existing.chapters, ...candidate.chapters]));
+      const existingIsExample = existing.category === 'example_term';
+      const candidateIsExample = candidate.category === 'example_term';
+      if (existingIsExample && !candidateIsExample) {
+        candidate.chapters = mergedChapters;
+        out[existingIdx] = candidate;
+      } else {
+        existing.chapters = mergedChapters;
+      }
     }
   }
 
   if (includeAll || sel.has('abbreviations')) {
     for (const a of abbreviations) {
+      const key = a.audio_full_id || a.full_terms.join(' / ').trim().toLowerCase();
+      const existingIdx = byAudioKey.get(key);
+      if (existingIdx !== undefined) {
+        const existing = out[existingIdx];
+        if (!existing.chapters.includes('abbreviations')) {
+          existing.chapters.push('abbreviations');
+        }
+        continue;
+      }
+      byAudioKey.set(key, out.length);
       out.push({
         id: a.id,
         kind: 'abbreviation',

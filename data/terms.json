@@ -132,7 +132,26 @@
     "diagrams": [],
     "audio_id": "a_0004",
     "tts_text": "combining vowel",
-    "examples": []
+    "examples": [
+      {
+        "term": "hematology",
+        "meaning_en": "study of blood",
+        "meaning_ar": "علم الدم",
+        "components": "hemat/o + -logy",
+        "pronunciation_guide": "he-mah-TOL-o-je",
+        "audio_id": "a_0001",
+        "tts_text": "hematology"
+      },
+      {
+        "term": "electrocardiogram",
+        "meaning_en": "record of the electricity in the heart",
+        "meaning_ar": "مخطط كهربية القلب",
+        "components": "electr/o + cardi/o + -gram",
+        "pronunciation_guide": "e-lek-tro-KAR-de-o-gram",
+        "audio_id": "a_0005",
+        "tts_text": "electrocardiogram"
+      }
+    ]
   },
   {
     "id": "t_0005",
@@ -887,7 +906,35 @@
     "diagrams": [],
     "audio_id": "a_0024",
     "tts_text": "prefix",
-    "examples": []
+    "examples": [
+      {
+        "term": "subgastric",
+        "meaning_en": "pertaining to below the stomach",
+        "meaning_ar": "تحت المعدة",
+        "components": "sub- + gastr + -ic",
+        "pronunciation_guide": "sub-GAS-trik",
+        "audio_id": "a_0025",
+        "tts_text": "subgastric"
+      },
+      {
+        "term": "transgastric",
+        "meaning_en": "pertaining to across the stomach",
+        "meaning_ar": "عبر المعدة",
+        "components": "trans- + gastr + -ic",
+        "pronunciation_guide": "tranz-GAS-trik",
+        "audio_id": "a_0026",
+        "tts_text": "transgastric"
+      },
+      {
+        "term": "retrogastric",
+        "meaning_en": "pertaining to behind the stomach",
+        "meaning_ar": "خلف المعدة",
+        "components": "retro- + gastr + -ic",
+        "pronunciation_guide": "reh-tro-GAS-trik",
+        "audio_id": "a_0027",
+        "tts_text": "retrogastric"
+      }
+    ]
   },
   {
     "id": "t_0023",
@@ -16308,7 +16355,7 @@
     "id": "t_0551",
     "term": "periodontist",
     "category": "medical_specialty",
-    "meaning_en": "Gums (PERI- means surrounding)",
+    "meaning_en": "Dental specialist — Area of expertise: Gums (PERI- means surrounding)",
     "meaning_ar": "طبيب أمراض اللثة (PERI- تعني المحيط)",
     "components": "peri- + odont/o + -ist",
     "notes_en": "Dental specialist",
@@ -16331,7 +16378,7 @@
     "id": "t_0552",
     "term": "endodontist",
     "category": "medical_specialty",
-    "meaning_en": "Root canal therapy (the root canal is the inner part of a tooth containing blood vessels and nerves)",
+    "meaning_en": "Dental specialist — Area of expertise: Root canal therapy (the root canal is the inner part of a tooth containing blood vessels and nerves)",
     "meaning_ar": "طبيب علاج جذور الأسنان وعصب السن",
     "components": "endo- + odont/o + -ist",
     "notes_en": "Dental specialist",
@@ -16354,7 +16401,7 @@
     "id": "t_0553",
     "term": "pedodontist",
     "category": "medical_specialty",
-    "meaning_en": "Children (PED/O means child)",
+    "meaning_en": "Dental specialist — Area of expertise: Children (PED/O means child)",
     "meaning_ar": "طبيب أسنان الأطفال",
     "components": "ped/o + odont/o + -ist",
     "notes_en": "Dental specialist",
@@ -16377,7 +16424,7 @@
     "id": "t_0554",
     "term": "prosthodontist",
     "category": "medical_specialty",
-    "meaning_en": "Replacement of missing teeth with artificial appliances (PROSTH/O = artificial replacement)",
+    "meaning_en": "Dental specialist — Area of expertise: Replacement of missing teeth with artificial appliances (PROSTH/O = artificial replacement)",
     "meaning_ar": "طبيب التركيبات السنية (تعويض الأسنان المفقودة بأجهزة صناعية)",
     "components": "prosth/o + odont/o + -ist",
     "notes_en": "Dental specialist",

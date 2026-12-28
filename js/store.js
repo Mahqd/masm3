@@ -12,6 +12,7 @@ const KEYS = {
 const DEFAULT_PREFS = {
   theme: 'light',
   voice: 'us-male',
+  playbackRate: 1,
   libraryToggles: {
     meaningEn: true,
     meaningAr: true,

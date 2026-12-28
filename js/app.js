@@ -2,7 +2,7 @@
 
 import { loadData } from './dataLoader.js';
 import { store } from './store.js';
-import { audioPlayer } from './audioPlayer.js';
+import { audioPlayer, syncSpeedButtons } from './audioPlayer.js';
 import { icon } from './icons.js';
 import { renderHome } from './views/home.js';
 import { renderLibrary } from './views/library.js';
@@ -123,6 +123,14 @@ function initHeader(manifest) {
     voiceSel.value = store.getPrefs().voice || 'us-male';
     voiceSel.addEventListener('change', () => {
       store.updatePrefs({ voice: voiceSel.value });
+    });
+  }
+
+  const speedBtn = document.getElementById('speed-toggle-btn');
+  if (speedBtn) {
+    syncSpeedButtons();
+    speedBtn.addEventListener('click', () => {
+      audioPlayer.toggleSpeed();
     });
   }
 

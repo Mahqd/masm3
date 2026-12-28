@@ -94,7 +94,8 @@ export function renderSettings(container, { onThemeToggle }) {
     try {
       if ('caches' in window) {
         await caches.delete('masm3-diagrams-v1').catch(() => {});
-        const c = await caches.open('masm3-media-v2');
+        await caches.delete('masm3-media-v2').catch(() => {});
+        const c = await caches.open('masm3-media-v3');
         await Promise.all(urls.map((u) => c.add(u).catch(() => {})));
       }
       showToast('تم تخزين جميع الرسومات التشريحية للعمل دون إنترنت.');
